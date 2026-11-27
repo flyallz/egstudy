@@ -5872,6 +5872,119 @@ const CEFR_A1_L20_PRON_EASY: string[] = ["form", "fly", "forty", "four", "Friday
 const CEFR_A1_L20_PRON_MEDIUM: string[] = ["forget", "food", "four", "fourth", "follow", "Friday", "form", "floor"];
 const CEFR_A1_L20_PRON_HARD: string[] = ["fourteen", "football", "fourth", "four", "food", "forget", "flower", "follow", "friend", "free"];
 
+// CEFR A1 第 21、22 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空），
+// 发音三档词表按原站呈现顺序。原站题干与反馈为越南语原文，此处译成中文；英文例句照录原站卡片 ex1；
+// 答案按答案文字定位，不按字母。第 21 课发音三档合起来漏 fruit、grandfather 与 game，第 22 课漏 hate、
+// hand 与 guess（原站词表安排，不补编；grandparent 只在第 22 课困难发音两次中断尝试的首词出现过，未进
+// 最终完成的三档名单，不算覆盖）。三处原站原文照录、不改动：第 21 课 full 的越南语释义全站显示为截断的
+// “đầy; no”，中文释义仍用本地完整释义“满的；饱的”；第 21 课中等第 11 题例句“moved from London”
+// 语义别扭（生于巴黎却“从伦敦搬来”），照原站收录；第 21 课 goodbye 的两个选项分别是简写与完整形式
+// （中文区分作“再见（简写）”与“再见（完整形式）”，正确答案为完整形式）。
+const CEFR_A1_L21_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“grandfather”是什么意思？", ["水果", "前面；正面", "爷爷；外公", "从（地点、时间、来源）"], "爷爷；外公", "“grandfather”的意思是“爷爷；外公”。例句：My grandfather is eighty years old."),
+  matchQM(
+    [["front", "前面；正面"], ["fruit", "水果"], ["full", "满的；饱的"], ["fun", "乐趣；快乐"]],
+    ["满的；饱的", "乐趣；快乐", "水果", "前面；正面"],
+    "front = 前面；正面 · fruit = 水果 · full = 满的；饱的 · fun = 乐趣；快乐",
+  ),
+  fillQM("She was delighted to ___ a birthday present from her best friend.", "She was delighted to get a birthday present from her best friend.", "get", "“get”= 得到；拿到；变得。She was delighted to get a birthday present from her best friend."),
+  chQM("“goodbye”是什么意思？", ["再见（简写）", "花园", "满的；饱的", "再见（完整形式）"], "再见（完整形式）", "“goodbye”的意思是“再见”。例句：He said goodbye and left."),
+  chQM("哪个单词的意思是“给；送”？", ["glass", "good", "give", "go"], "give", "“give”的意思是“给；送”。例句：I give my friend a book every week."),
+  matchQM(
+    [["garden", "花园"], ["geography", "地理（学科）"], ["get", "得到；拿到；变得"], ["girl", "女孩"]],
+    ["地理（学科）", "花园", "女孩", "得到；拿到；变得"],
+    "garden = 花园 · geography = 地理（学科） · get = 得到；拿到；变得 · girl = 女孩",
+  ),
+  fillQM("A young ___ was playing with her toys in the garden.", "A young girl was playing with her toys in the garden.", "girl", "“girl”= 女孩。A young girl was playing with her toys in the garden."),
+  fillQM("She poured some water into a ____ and drank it quickly.", "She poured some water into a glass and drank it quickly.", "glass", "“glass”= 玻璃；杯子。She poured some water into a glass and drank it quickly."),
+  chQM("“funny”是什么意思？", ["愉快的；幽默的", "好笑的；幽默的", "爷爷；外公", "满的；饱的"], "好笑的；幽默的", "“funny”的意思是“好笑的；幽默的”。例句：The funny story made us laugh."),
+  matchQM(
+    [["game", "游戏；比赛"], ["garden", "花园"], ["geography", "地理（学科）"], ["get", "得到；拿到；变得"]],
+    ["地理（学科）", "花园", "游戏；比赛", "得到；拿到；变得"],
+    "game = 游戏；比赛 · garden = 花园 · geography = 地理（学科） · get = 得到；拿到；变得",
+  ),
+  // 原站例句语义别扭（生于巴黎却“从伦敦搬来”），照原站收录。
+  fillQM("She was born in Paris but moved ___ London in 2019.", "She was born in Paris but moved from London in 2019.", "from", "“from”= 从（地点、时间、来源）。She was born in Paris but moved from London in 2019."),
+  chQM("哪个单词的意思是“女朋友”？", ["good", "geography", "girlfriend", "go"], "girlfriend", "“girlfriend”的意思是“女朋友”。例句：His girlfriend is a teacher."),
+  chQM("“fruit”是什么意思？", ["满的；饱的", "水果", "前面；正面", "乐趣；快乐"], "水果", "“fruit”的意思是“水果”。例句：Apples and oranges are my favourite fruits."),
+  matchQM(
+    [["full", "满的；饱的"], ["fun", "乐趣；快乐"], ["funny", "好笑的；幽默的"], ["future", "未来"]],
+    ["满的；饱的", "乐趣；快乐", "未来", "好笑的；幽默的"],
+    "full = 满的；饱的 · fun = 乐趣；快乐 · funny = 好笑的；幽默的 · future = 未来",
+  ),
+  fillQM("I like studying ____ because I enjoy learning about countries and maps.", "I like studying geography because I enjoy learning about countries and maps.", "geography", "“geography”= 地理（学科）。I like studying geography because I enjoy learning about countries and maps."),
+  chQM("“good”是什么意思？", ["去", "游戏；比赛", "给；送", "好的；擅长的"], "好的；擅长的", "“good”的意思是“好的；擅长的”。例句：She is a good student."),
+];
+
+const CEFR_A1_L21_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“front”是什么意思？", ["乐趣；快乐", "水果", "前面；正面", "满的；饱的"], "前面；正面", "“front”的意思是“前面；正面”。例句：The front door is open."),
+  fillQH("He took his ___ to dinner at a nice restaurant.", "He took his girlfriend to dinner at a nice restaurant.", "girlfriend", "“girlfriend”= 女朋友。He took his girlfriend to dinner at a nice restaurant."),
+  chQH("选一个意思是“满的；饱的”的单词完成句子：The box is _____ of books.", ["from", "full", "front", "funny"], "full", "“full”的意思是“满的；饱的”。例句：The box is full of books."),
+  fillQH("I will ___ to market this morning to buy some vegetables.", "I will go to market this morning to buy some vegetables.", "go", "“go”= 去。I will go to market this morning to buy some vegetables."),
+  fillQH("She got all questions right, so the teacher said her work was very ___.", "She got all questions right, so the teacher said her work was very good.", "good", "“good”= 好的；擅长的。She got all questions right, so the teacher said her work was very good."),
+  chQH("“from”是什么意思？", ["游戏；比赛", "再见", "地理（学科）", "从（地点、时间、来源）"], "从（地点、时间、来源）", "“from”的意思是“从（地点、时间、来源）”。例句：I am from Vietnam."),
+  fillQH("Apples and bananas are types of ___.", "Apples and bananas are types of fruit.", "fruit", "“fruit”= 水果。Apples and bananas are types of fruit."),
+  chQH("“goodbye”是什么意思？", ["再见（完整形式）", "再见（简写）", "花园", "满的；饱的"], "再见（完整形式）", "“goodbye”的意思是“再见”。例句：He said goodbye and left."),
+  fillQH("The children played a board ___ with cards and dice.", "The children played a board game with cards and dice.", "game", "“game”= 游戏；比赛。The children played a board game with cards and dice."),
+  chQH("“grandfather”是什么意思？", ["游戏；比赛", "再见", "前面；正面", "爷爷；外公"], "爷爷；外公", "“grandfather”的意思是“爷爷；外公”。例句：My grandfather is eighty years old."),
+];
+
+const CEFR_A1_L21_PRON_EASY: string[] = ["funny", "full", "front", "fun", "from", "girl", "geography"];
+const CEFR_A1_L21_PRON_MEDIUM: string[] = ["give", "get", "funny", "girlfriend", "good", "future", "goodbye", "garden"];
+const CEFR_A1_L21_PRON_HARD: string[] = ["go", "girlfriend", "funny", "fun", "full", "glass", "future", "good", "goodbye", "garden"];
+
+const CEFR_A1_L22_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“grey”是什么意思？", ["猜", "长大；生长；种植", "灰色的", "小组"], "灰色的", "“grey”的意思是“灰色的”。例句：The sky is grey today."),
+  matchQM(
+    [["grow", "长大；生长；种植"], ["guess", "猜"], ["guitar", "吉他"], ["gym", "健身房"]],
+    ["吉他", "长大；生长；种植", "健身房", "猜"],
+    "grow = 长大；生长；种植 · guess = 猜 · guitar = 吉他 · gym = 健身房",
+  ),
+  fillQM("The holiday was ____, and we enjoyed every day of it.", "The holiday was great, and we enjoyed every day of it.", "great", "“great”= 极好的；大的。The holiday was great, and we enjoyed every day of it."),
+  chQM("“happen”是什么意思？", ["开心的；幸福的", "吉他", "小组", "发生"], "发生", "“happen”的意思是“发生”。例句：What happened yesterday?"),
+  chQM("哪个单词的意思是“一半”？", ["猜", "half", "长大；生长；种植", "吉他"], "half", "“half”的意思是“一半”。例句：I ate half of the cake."),
+  matchQM(
+    [["hat", "帽子"], ["hate", "讨厌"], ["have", "有；作助动词"], ["grandmother", "奶奶；外婆"]],
+    ["奶奶；外婆", "讨厌", "有；作助动词", "帽子"],
+    "hat = 帽子 · hate = 讨厌 · have = 有；作助动词 · grandmother = 奶奶；外婆",
+  ),
+  fillQM("She practised the ___ for months before playing a song in public.", "She practised the guitar for months before playing a song in public.", "guitar", "“guitar”= 吉他。She practised the guitar for months before playing a song in public."),
+  fillQM("I do not know the answer, so I will ___ and hope I am right.", "I do not know the answer, so I will guess and hope I am right.", "guess", "“guess”= 猜。I do not know the answer, so I will guess and hope I am right."),
+  chQM("哪个单词的意思是“难的；努力地；硬的”？", ["开心的；幸福的", "小组", "发生", "hard"], "hard", "“hard”的意思是“难的；努力地；硬的”。例句：This question is very hard."),
+  matchQM(
+    [["grandparent", "祖父或祖母"], ["great", "极好的；大的"], ["green", "绿色的"], ["grey", "灰色的"]],
+    ["祖父或祖母", "极好的；大的", "灰色的", "绿色的"],
+    "grandparent = 祖父或祖母 · great = 极好的；大的 · green = 绿色的 · grey = 灰色的",
+  ),
+  fillQM("The child looked ____ when he opened his birthday presents.", "The child looked happy when he opened his birthday presents.", "happy", "“happy”= 开心的；幸福的。The child looked happy when he opened his birthday presents."),
+  chQM("哪个单词的意思是“奶奶；外婆”？", ["小组", "吉他", "grandmother", "难的；努力地；硬的"], "grandmother", "“grandmother”的意思是“奶奶；外婆”。例句：My grandmother makes great cakes."),
+  chQM("“hair”是什么意思？", ["小组", "长大；生长；种植", "吉他", "头发；毛发"], "头发；毛发", "“hair”的意思是“头发；毛发”。例句：She has long black hair."),
+  matchQM(
+    [["have", "有；作助动词"], ["grandmother", "奶奶；外婆"], ["grandparent", "祖父或祖母"], ["great", "极好的；大的"]],
+    ["有；作助动词", "奶奶；外婆", "极好的；大的", "祖父或祖母"],
+    "have = 有；作助动词 · grandmother = 奶奶；外婆 · grandparent = 祖父或祖母 · great = 极好的；大的",
+  ),
+  fillQM("He began to ____ waking up early because he was always tired.", "He began to hate waking up early because he was always tired.", "hate", "“hate”= 讨厌。He began to hate waking up early because he was always tired."),
+  chQM("“group”是什么意思？", ["小组", "猜", "长大；生长；种植", "吉他"], "小组", "“group”的意思是“小组”。例句：A group of students is waiting outside."),
+];
+
+const CEFR_A1_L22_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“hard”是什么意思？", ["讨厌", "有；作助动词", "帽子", "难的；努力地；硬的"], "难的；努力地；硬的", "“hard”的意思是“难的；努力地；硬的”。例句：This question is very hard."),
+  fillQH("A small ____ of tourists gathered outside the museum with their guide.", "A small group of tourists gathered outside the museum with their guide.", "group", "“group”= 小组。A small group of tourists gathered outside the museum with their guide."),
+  chQH("选一个意思是“一半”的单词完成句子：I ate _____ of the cake.", ["have", "half", "hard", "happy"], "half", "“half”的意思是“一半”。例句：I ate half of the cake."),
+  fillQH("He held his little sister's ___ as they crossed the busy street.", "He held his little sister's hand as they crossed the busy street.", "hand", "“hand”= 手。He held his little sister's hand as they crossed the busy street."),
+  fillQH("He put a ____ on his head to protect himself from the sun.", "He put a hat on his head to protect himself from the sun.", "hat", "“hat”= 帽子。He put a hat on his head to protect himself from the sun."),
+  chQH("选一个意思是“开心的；幸福的”的单词完成句子：I am very _____ today.", ["happy", "group", "hard", "guess"], "happy", "“happy”的意思是“开心的；幸福的”。例句：I am very happy today."),
+  fillQH("He played six strings with his fingers while holding his ___ against his body.", "He played six strings with his fingers while holding his guitar against his body.", "guitar", "“guitar”= 吉他。He played six strings with his fingers while holding his guitar against his body."),
+  chQH("哪个单词的意思是“长大；生长；种植”？", ["小组", "吉他", "发生", "grow"], "grow", "“grow”的意思是“长大；生长；种植”。例句：Children grow very fast."),
+  fillQH("The barber cut my ____ because it had grown too long around my face.", "The barber cut my hair because it had grown too long around my face.", "hair", "“hair”= 头发；毛发。The barber cut my hair because it had grown too long around my face."),
+  chQH("“grandparent”是什么意思？", ["小组", "吉他", "发生", "祖父或祖母"], "祖父或祖母", "“grandparent”的意思是“祖父或祖母”。例句：I visit my grandparents every summer."),
+];
+
+const CEFR_A1_L22_PRON_EASY: string[] = ["grey", "green", "gym", "hat", "grow", "hair", "great"];
+const CEFR_A1_L22_PRON_MEDIUM: string[] = ["happy", "group", "hard", "happen", "grandmother", "hair", "have", "hat"];
+const CEFR_A1_L22_PRON_HARD: string[] = ["happen", "grey", "grandmother", "happy", "grow", "gym", "have", "guitar", "half", "hard"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -8862,12 +8975,20 @@ function applyExtractedCefrA1() {
   const l21 = CEFR_LESSONS.find((s) => s.id === "c-a1-21");
   if (l21) {
     l21.words = CEFR_A1_L21_WORDS.map(ewToWord);
-    l21.blurb = "CEFR A1 第 21 课（原站内容）：19 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l21.blurb =
+      "CEFR A1 第 21 课（原站内容）：19 个词。词卡 +35 XP，练习简单 +50 XP / 1 星、听写 +50 XP / 1 星，中等 +65 XP、困难（须满分）+80 XP，发音三档各 1 星（发音通过奖励的 XP 原站未显示，这里不计 XP），满分共 +280 XP、8/10 星。";
     l21.extracted = {
       practiceEasy: CEFR_A1_L21_PRACTICE,
+      practiceMedium: CEFR_A1_L21_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L21_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L21_PRON_EASY,
+      pronMedium: CEFR_A1_L21_PRON_MEDIUM,
+      pronHard: CEFR_A1_L21_PRON_HARD,
       dictationWords: ["funny", "girl", "front", "full", "go", "future", "game", "goodbye", "fruit", "garden"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -8875,12 +8996,20 @@ function applyExtractedCefrA1() {
   const l22 = CEFR_LESSONS.find((s) => s.id === "c-a1-22");
   if (l22) {
     l22.words = CEFR_A1_L22_WORDS.map(ewToWord);
-    l22.blurb = "CEFR A1 第 22 课（原站内容）：19 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l22.blurb =
+      "CEFR A1 第 22 课（原站内容）：19 个词。词卡 +35 XP，练习简单 +50 XP / 1 星、听写 +50 XP / 1 星，中等 +65 XP、困难（须满分）+80 XP，发音三档各 1 星（发音通过奖励的 XP 原站未显示，这里不计 XP），满分共 +280 XP、8/10 星。";
     l22.extracted = {
       practiceEasy: CEFR_A1_L22_PRACTICE,
+      practiceMedium: CEFR_A1_L22_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L22_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L22_PRON_EASY,
+      pronMedium: CEFR_A1_L22_PRON_MEDIUM,
+      pronHard: CEFR_A1_L22_PRON_HARD,
       dictationWords: ["happy", "hand", "half", "grey", "grandmother", "hate", "have", "gym", "great", "happen"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
