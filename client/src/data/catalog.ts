@@ -4981,6 +4981,115 @@ const CEFR_A1_L4_PRON_EASY: string[] = ["aunt", "August", "away", "as", "art", "
 const CEFR_A1_L4_PRON_MEDIUM: string[] = ["ask", "at", "away", "article", "arm", "as", "arrive", "art"];
 const CEFR_A1_L4_PRON_HARD: string[] = ["art", "aunt", "arrive", "as", "ask", "at", "August", "around", "arm", "baby"];
 
+// CEFR A1 第 5、6 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空），
+// 发音三档词表按原站呈现顺序。原站题干与反馈为越南语原文，此处译成中文；英文例句照录原站卡片 ex1；
+// 答案按答案文字定位，不按字母。填空题原站还给出释义提示与字母提示（如 _ a _ a _ a），站内填空题无提示栏，
+// 题干只保留带空句，释义与完整句见解释（与第 1–4 课的译法一致）。
+// 第 5 课发音三档合起来只覆盖 13/14 词，漏 bathroom；第 6 课漏 become（原站词表安排，不补编）。
+const CEFR_A1_L5_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“because”是什么意思？", ["回来；返回；（名词）背；后面", "坏的；糟糕的；差的", "因为（最常用，能回答 Why 的问题）", "包；袋子"], "因为（最常用，能回答 Why 的问题）", "“because”的意思是“因为（最常用，能回答 Why 的问题）”。例句：I stayed home because I was tired."),
+  matchQM(
+    [["bank", "银行；河岸"], ["bar", "酒吧；吧台；条；块"], ["bath", "泡澡；浴缸"], ["bathroom", "浴室；卫生间"]],
+    ["泡澡；浴缸", "酒吧；吧台；条；块", "浴室；卫生间", "银行；河岸"],
+    "bank = 银行；河岸 · bar = 酒吧；吧台；条；块 · bath = 泡澡；浴缸 · bathroom = 浴室；卫生间",
+  ),
+  fillQM("I eat a ____ every morning.", "I eat a banana every morning.", "banana", "“banana”= 香蕉。I eat a banana every morning."),
+  chQM("“be”是什么意思？", ["包；袋子", "是；是……的；在", "坏的；糟糕的；差的", "回来；返回；（名词）背；后面"], "是；是……的；在", "“be”的意思是“是；是……的；在”。例句：I am a student."),
+  chQM("哪个单词的意思是“坏的；糟糕的；差的”？", ["back", "bank", "beautiful", "bad"], "bad", "“bad”的意思是“坏的；糟糕的；差的”。例句：The weather is bad today."),
+  matchQM(
+    [["back", "回来；返回；（名词）背；后面"], ["bad", "坏的；糟糕的；差的"], ["bag", "包；袋子"], ["ball", "球"]],
+    ["包；袋子", "球", "坏的；糟糕的；差的", "回来；返回；（名词）背；后面"],
+    "back = 回来；返回；（名词）背；后面 · bad = 坏的；糟糕的；差的 · bag = 包；袋子 · ball = 球",
+  ),
+  fillQM("She is a ____ girl.", "She is a beautiful girl.", "beautiful", "“beautiful”= 美丽的。She is a beautiful girl."),
+  fillQM("My ____ is very heavy.", "My bag is very heavy.", "bag", "“bag”= 包。My bag is very heavy."),
+  chQM("哪个单词的意思是“海滩”？", ["back", "beautiful", "ball", "beach"], "beach", "“beach”的意思是“海滩”。例句：We spent the whole day at the beach."),
+  matchQM(
+    [["band", "乐队"], ["bank", "银行；河岸"], ["bar", "酒吧；吧台；条；块"], ["bath", "泡澡；浴缸"]],
+    ["泡澡；浴缸", "酒吧；吧台；条；块", "银行；河岸", "乐队"],
+    "band = 乐队 · bank = 银行；河岸 · bar = 酒吧；吧台；条；块 · bath = 泡澡；浴缸",
+  ),
+  fillQM("I have a ____ in the morning.", "I have a bath in the morning.", "bath", "“bath”= 泡澡。I have a bath in the morning."),
+  chQM("哪个单词的意思是“酒吧；吧台；条；块”？", ["bar", "bathroom", "because", "banana"], "bar", "“bar”的意思是“酒吧；吧台；条；块”。例句：We met at a bar last night."),
+  chQM("哪个单词的意思是“浴室；卫生间”？", ["bathroom", "beach", "back", "bad"], "bathroom", "“bathroom”的意思是“浴室；卫生间”。例句：The bathroom is upstairs."),
+  matchQM(
+    [["ball", "球"], ["banana", "香蕉"], ["band", "乐队"], ["bank", "银行；河岸"]],
+    ["乐队", "香蕉", "银行；河岸", "球"],
+    "ball = 球 · banana = 香蕉 · band = 乐队 · bank = 银行；河岸",
+  ),
+  fillQM("I stayed home ____ I was tired.", "I stayed home because I was tired.", "because", "“because”= 因为（最常用，能回答 Why 的问题）。I stayed home because I was tired."),
+  chQM("哪个单词的意思是“银行；河岸”？", ["bathroom", "bank", "back", "bad"], "bank", "“bank”的意思是“银行；河岸”。例句：I need to go to the bank today."),
+];
+
+const CEFR_A1_L5_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“bad”是什么意思？", ["香蕉", "球", "坏的；糟糕的；差的", "包；袋子"], "坏的；糟糕的；差的", "“bad”的意思是“坏的；糟糕的；差的”。例句：The weather is bad today."),
+  fillQH("I want to ____ a doctor when I grow up, not a teacher.", "I want to be a doctor when I grow up, not a teacher.", "be", "“be”= 是。I want to be a doctor when I grow up, not a teacher."),
+  chQH("哪个单词的意思是“泡澡；浴缸”？", ["bath", "bar", "beach", "beautiful"], "bath", "“bath”的意思是“泡澡；浴缸”。例句：I take a bath every evening."),
+  fillQH("He plays the guitar in a ____.", "He plays the guitar in a band.", "band", "“band”= 乐队。He plays the guitar in a band."),
+  fillQH("Please bring the library book ____ tomorrow so others can read it too.", "Please bring the library book back tomorrow so others can read it too.", "back", "“back”= 回来。Please bring the library book back tomorrow so others can read it too."),
+  chQH("哪个单词的意思是“浴室；卫生间”？", ["bathroom", "beach", "banana", "because"], "bathroom", "“bathroom”的意思是“浴室；卫生间”。例句：The bathroom is upstairs."),
+  fillQH("From the top of the hill, we had a ____ view of the river below.", "From the top of the hill, we had a beautiful view of the river below.", "beautiful", "“beautiful”= 美丽的。From the top of the hill, we had a beautiful view of the river below."),
+  chQH("哪个单词的意思是“球”？", ["ball", "banana", "bank", "bar"], "ball", "“ball”的意思是“球”。例句：The children are playing with a ball."),
+  fillQH("Monkeys eat a lot of ____.", "Monkeys eat a lot of bananas.", "banana", "“banana”= 香蕉。Monkeys eat a lot of bananas."),
+  chQH("哪个单词的意思是“包；袋子”？", ["bank", "bar", "bag", "ball"], "bag", "“bag”的意思是“包；袋子”。例句：She put the apples in a bag."),
+];
+
+const CEFR_A1_L5_PRON_EASY: string[] = ["back", "bank", "bath", "beautiful", "bad", "bag", "be"];
+const CEFR_A1_L5_PRON_MEDIUM: string[] = ["banana", "because", "bad", "ball", "band", "beautiful", "be", "bar"];
+const CEFR_A1_L5_PRON_HARD: string[] = ["banana", "band", "back", "ball", "beach", "beautiful", "bad", "because", "be", "bar"];
+
+const CEFR_A1_L6_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“believe”是什么意思？", ["床", "自行车（完整说法）", "相信；信任", "在……下面"], "相信；信任", "“believe”的意思是“相信；信任”。例句：I believe you."),
+  matchQM(
+    [["best", "最好的；最佳的"], ["better", "更好的；好一些的"], ["between", "在（两者）之间"], ["bicycle", "自行车（完整说法）"]],
+    ["在（两者）之间", "自行车（完整说法）", "更好的；好一些的", "最好的；最佳的"],
+    "best = 最好的；最佳的 · better = 更好的；好一些的 · between = 在（两者）之间 · bicycle = 自行车（完整说法）",
+  ),
+  fillQM("The cat is ____ the sofa.", "The cat is behind the sofa.", "behind", "“behind”= 在……后面。The cat is behind the sofa."),
+  chQM("“beginning”是什么意思？", ["开始", "啤酒", "开始；开头；开端", "床"], "开始；开头；开端", "“beginning”的意思是“开始；开头；开端”。例句：At the beginning, I was very nervous."),
+  chQM("哪个单词的意思是“卧室”？", ["become", "bedroom", "behind", "begin"], "bedroom", "“bedroom”的意思是“卧室”。例句：My bedroom is small but cosy."),
+  matchQM(
+    [["begin", "开始"], ["beginning", "开始；开头；开端"], ["behind", "在……后面"], ["believe", "相信；信任"]],
+    ["在……后面", "相信；信任", "开始；开头；开端", "开始"],
+    "begin = 开始 · beginning = 开始；开头；开端 · behind = 在……后面 · believe = 相信；信任",
+  ),
+  fillQM("He drinks a glass of ____ every night.", "He drinks a glass of beer every night.", "beer", "“beer”= 啤酒。He drinks a glass of beer every night."),
+  fillQM("The school is ____ the park and the library.", "The school is between the park and the library.", "between", "“between”= 在（两者）之间。The school is between the park and the library."),
+  chQM("哪个单词的意思是“更好的；好一些的”？", ["before", "behind", "beginning", "better"], "better", "“better”的意思是“更好的；好一些的”。例句：This book is better than that one."),
+  matchQM(
+    [["before", "在……之前"], ["begin", "开始"], ["beginning", "开始；开头；开端"], ["behind", "在……后面"]],
+    ["在……后面", "开始；开头；开端", "开始", "在……之前"],
+    "before = 在……之前 · begin = 开始 · beginning = 开始；开头；开端 · behind = 在……后面",
+  ),
+  fillQM("I go to ____ at 10 p.m.", "I go to bed at 10 p.m.", "bed", "“bed”= 床。I go to bed at 10 p.m."),
+  chQM("哪个单词的意思是“成为；变得”？", ["before", "become", "beer", "begin"], "become", "“become”的意思是“成为；变得”。例句：He wants to become a doctor."),
+  chQM("“bicycle”是什么意思？", ["床", "在……下面", "自行车（完整说法）", "啤酒"], "自行车（完整说法）", "“bicycle”的意思是“自行车（完整说法）”。例句：She rides her bicycle to school."),
+  matchQM(
+    [["below", "在……下面"], ["best", "最好的；最佳的"], ["better", "更好的；好一些的"], ["between", "在（两者）之间"]],
+    ["在（两者）之间", "更好的；好一些的", "最好的；最佳的", "在……下面"],
+    "below = 在……下面 · best = 最好的；最佳的 · better = 更好的；好一些的 · between = 在（两者）之间",
+  ),
+  fillQM("I ____ you. You are telling the truth.", "I believe you. You are telling the truth.", "believe", "“believe”= 相信；信任。I believe you. You are telling the truth."),
+  chQM("哪个单词的意思是“最好的；最佳的”？", ["become", "best", "begin", "behind"], "best", "“best”的意思是“最好的；最佳的”。例句：This is the best day of my life."),
+];
+
+const CEFR_A1_L6_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“before”是什么意思？", ["开始", "在……后面", "在……之前", "在……下面"], "在……之前", "“before”的意思是“在……之前”。例句：Please call me before nine o'clock."),
+  fillQH("At the ____ of the story, the man is very poor.", "At the beginning of the story, the man is very poor.", "beginning", "“beginning”= 开始；开头；开端。At the beginning of the story, the man is very poor."),
+  chQH("哪个单词的意思是“卧室”？", ["bedroom", "become", "between", "bicycle"], "bedroom", "“bedroom”的意思是“卧室”。例句：My bedroom is small but cosy."),
+  fillQH("She goes to ____ early because she is very tired after work.", "She goes to bed early because she is very tired after work.", "bed", "“bed”= 床。She goes to bed early because she is very tired after work."),
+  fillQH("The car stopped ____ the bus, so the driver could not see the road ahead.", "The car stopped behind the bus, so the driver could not see the road ahead.", "behind", "“behind”= 在……后面。The car stopped behind the bus, so the driver could not see the road ahead."),
+  chQH("哪个单词的意思是“在（两者）之间”？", ["behind", "between", "before", "become"], "between", "“between”的意思是“在（两者）之间”。例句：The shop is between the bank and the park."),
+  fillQH("She received the prize for the ____ painting in the whole competition.", "She received the prize for the best painting in the whole competition.", "best", "“best”= 最好的。She received the prize for the best painting in the whole competition."),
+  chQH("哪个单词的意思是“相信；信任”？", ["believe", "before", "behind", "bicycle"], "believe", "“believe”的意思是“相信；信任”。例句：I believe you."),
+  fillQH("The ____ had a bell, pedals and two wheels, and the child rode it to school.", "The bicycle had a bell, pedals and two wheels, and the child rode it to school.", "bicycle", "“bicycle”= 自行车（完整说法）。The bicycle had a bell, pedals and two wheels, and the child rode it to school."),
+  chQH("“become”是什么意思？", ["成为；变得", "开始", "床", "自行车（完整说法）"], "成为；变得", "“become”的意思是“成为；变得”。例句：He wants to become a doctor."),
+];
+
+const CEFR_A1_L6_PRON_EASY: string[] = ["bedroom", "below", "beginning", "bicycle", "beer", "bed", "believe"];
+const CEFR_A1_L6_PRON_MEDIUM: string[] = ["begin", "bed", "before", "bedroom", "better", "between", "behind", "best"];
+const CEFR_A1_L6_PRON_HARD: string[] = ["begin", "before", "behind", "beginning", "better", "bicycle", "below", "between", "beer", "bed"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -7651,12 +7760,19 @@ function applyExtractedCefrA1() {
   const l5 = CEFR_LESSONS.find((s) => s.id === "c-a1-5");
   if (l5) {
     l5.words = CEFR_A1_L5_WORDS.map(ewToWord);
-    l5.blurb = "CEFR A1 第 5 课（原站内容）：14 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l5.blurb = "CEFR A1 第 5 课（原站内容）：14 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l5.extracted = {
       practiceEasy: CEFR_A1_L5_PRACTICE,
+      practiceMedium: CEFR_A1_L5_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L5_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L5_PRON_EASY,
+      pronMedium: CEFR_A1_L5_PRON_MEDIUM,
+      pronHard: CEFR_A1_L5_PRON_HARD,
       dictationWords: ["be", "banana", "bag", "bad", "bar", "bank", "ball", "bathroom", "bath", "because"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -7664,12 +7780,19 @@ function applyExtractedCefrA1() {
   const l6 = CEFR_LESSONS.find((s) => s.id === "c-a1-6");
   if (l6) {
     l6.words = CEFR_A1_L6_WORDS.map(ewToWord);
-    l6.blurb = "CEFR A1 第 6 课（原站内容）：14 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l6.blurb = "CEFR A1 第 6 课（原站内容）：14 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l6.extracted = {
       practiceEasy: CEFR_A1_L6_PRACTICE,
+      practiceMedium: CEFR_A1_L6_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L6_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L6_PRON_EASY,
+      pronMedium: CEFR_A1_L6_PRON_MEDIUM,
+      pronHard: CEFR_A1_L6_PRON_HARD,
       dictationWords: ["bicycle", "between", "bedroom", "begin", "behind", "best", "beer", "better", "below", "beginning"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -8394,6 +8517,108 @@ if (a2l4) {
   a2l4.extracted = {
     practiceEasy: CEFR_A2_L4_PRACTICE,
     dictationWords: ["attack", "asleep", "architecture", "argue", "assistant", "apply", "architect", "arrange", "arrangement", "appearance"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L5_PRACTICE: QuizQuestion[] = [
+  tfQ("“average”的意思是“糟糕的；可怕的”，对还是错？", "错", "“average”的意思是“平均的；普通的”。“糟糕的；可怕的”是“awful”的意思。"),
+  chQ("哪个单词的意思是“可获得的；有空的”？", ["award", "avoid", "available", "average"], "available", "“available”的意思是“可获得的；有空的”。例句：Tickets are still available."),
+  matchQ(
+    [["badly", "糟糕地；严重地"], ["baseball", "棒球"], ["attend", "出席；参加（课程）"], ["attention", "注意；关注"]],
+    ["棒球", "注意；关注", "出席；参加（课程）", "糟糕地；严重地"],
+    "badly = 糟糕地；严重地 · baseball = 棒球 · attend = 出席；参加（课程） · attention = 注意；关注",
+  ),
+  chQ("“audience”是什么意思？", ["奖；奖项", "作者", "观众；听众", "糟糕的"], "观众；听众", "“audience”的意思是“观众；听众”。例句：The audience clapped for a long time."),
+  tfQ("“background”的意思是“背景；经历”，对还是错？", "对", "“background”的意思是“背景；经历”。"),
+  chQ("选一个意思是“作者”的单词完成句子：Who is the _____ of this book?", ["available", "author", "avoid", "average"], "author", "“author”的意思是“作者”。例句：Who is the author of this book?"),
+  chQ("“attention”是什么意思？", ["作者", "注意；关注", "棒球", "音频；录音"], "注意；关注", "“attention”的意思是“注意；关注”。例句：Pay attention to the road signs."),
+  fillQ(
+    "The scientist received an ___ for her important research.",
+    "The scientist received an award for her important research.",
+    "award",
+    "“award” = 奖；奖项。The scientist received an award for her important research.",
+  ),
+  tfQ("“attractive”的意思是“作者”，对还是错？", "错", "“attractive”的意思是“有吸引力的；好看的”。“作者”是“author”的意思。"),
+  chQ("“audio”是什么意思？", ["背景", "注意；关注", "奖；奖项", "音频；录音"], "音频；录音", "“audio”的意思是“音频；录音”。例句：The audio is not clear in this video."),
+  matchQ(
+    [["baseball", "棒球"], ["attend", "出席；参加（课程）"], ["attention", "注意；关注"], ["attractive", "有吸引力的；好看的"]],
+    ["有吸引力的；好看的", "棒球", "注意；关注", "出席；参加（课程）"],
+    "baseball = 棒球 · attend = 出席；参加（课程） · attention = 注意；关注 · attractive = 有吸引力的；好看的",
+  ),
+  chQ("选一个意思是“糟糕的；可怕的”的单词完成句子：That soup tastes _____.", ["baseball", "attend", "awful", "available"], "awful", "“awful”的意思是“糟糕的；可怕的”。例句：That soup tastes awful."),
+  tfQ("“avoid”的意思是“背景；经历”，对还是错？", "错", "“avoid”的意思是“避免”。“背景；经历”是“background”的意思。"),
+  chQ("选一个意思是“出席；参加（课程）”的单词完成句子：All students must _____ the lecture.", ["attractive", "attend", "audience", "audio"], "attend", "“attend”的意思是“出席；参加（课程）”。例句：All students must attend the lecture."),
+  chQ("选一个意思是“平均的；普通的”的单词完成句子：The _____ price is ten dollars.", ["average", "available", "award", "awful"], "average", "“average”的意思是“平均的；普通的”。例句：The average price is ten dollars."),
+  fillQ(
+    "Is the manager ___ to speak now?",
+    "Is the manager available to speak now?",
+    "available",
+    "“available” = 可获得的；有空的。Is the manager available to speak now?",
+  ),
+];
+
+const a2l5 = CEFR_LESSONS.find((s) => s.id === "c-a2-5");
+if (a2l5) {
+  a2l5.blurb = "CEFR A2 第 5 课（原站内容）：14 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l5.extracted = {
+    practiceEasy: CEFR_A2_L5_PRACTICE,
+    dictationWords: ["available", "award", "audience", "average", "awful", "badly", "author", "avoid", "background", "baseball"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+// CEFR A2 第 6 课：2026-11-28 原站逐题提取。Q8 填空的原站接受答案是过去式 behaved（与句中 listened 的时态一致），
+// 此处照原站收录，答案写作 behaved 而非原形 behave；解释中注明过去式。
+const CEFR_A2_L6_PRACTICE: QuizQuestion[] = [
+  tfQ("“bean”的意思是“表现；举止”，对还是错？", "错", "“bean”的意思是“豆；豆子”。“表现；举止”是“behave”的意思。"),
+  chQ("哪个单词的意思是“属于”？", ["based", "behaviour", "belong", "billion"], "belong", "“belong”的意思是“属于”。例句：This bag belongs to me."),
+  matchQ(
+    [["benefit", "好处；益处"], ["billion", "十亿"], ["bin", "垃圾桶"], ["biology", "生物学"]],
+    ["十亿", "生物学", "垃圾桶", "好处；益处"],
+    "benefit = 好处；益处 · billion = 十亿 · bin = 垃圾桶 · biology = 生物学",
+  ),
+  chQ("“bin”是什么意思？", ["熊", "垃圾桶", "豆；豆子", "好处；益处"], "垃圾桶", "“bin”的意思是“垃圾桶”。例句：Put the paper in the bin."),
+  tfQ("“bear”的意思是“熊”，对还是错？", "对", "“bear”的意思是“熊”。"),
+  chQ("选一个意思是“出生；分娩”的单词完成句子：The date of _____ is on the form.", ["belt", "birth", "bean", "beef"], "birth", "“birth”的意思是“出生；分娩”。例句：The date of birth is on the form."),
+  chQ("“biology”是什么意思？", ["牛肉", "腰带；安全带", "生物学", "行为；举止"], "生物学", "“biology”的意思是“生物学”。例句：Biology is my favourite subject."),
+  fillQ(
+    "The students ___ well and listened quietly throughout the trip.",
+    "The students behaved well and listened quietly throughout the trip.",
+    "behaved",
+    "“behave” = 表现；举止（过去式 behaved）。The students behaved well and listened quietly throughout the trip.",
+  ),
+  tfQ("“based”的意思是“熊”，对还是错？", "错", "“based”的意思是“设在……的；基于……的”。“熊”是“bear”的意思。"),
+  chQ("“basketball”是什么意思？", ["行为；举止", "篮球", "棒球", "生物学"], "篮球", "“basketball”的意思是“篮球”。例句：My brother plays basketball at school."),
+  matchQ(
+    [["beef", "牛肉"], ["behave", "表现；举止"], ["behaviour", "行为；举止"], ["belong", "属于"]],
+    ["牛肉", "行为；举止", "表现；举止", "属于"],
+    "beef = 牛肉 · behave = 表现；举止 · behaviour = 行为；举止 · belong = 属于",
+  ),
+  chQ("选一个意思是“腰带；安全带”的单词完成句子：He wears a leather _____.", ["bear", "belt", "bin", "bean"], "belt", "“belt”的意思是“腰带；安全带”。例句：He wears a leather belt."),
+  tfQ("“billion”的意思是“十亿”，对还是错？", "对", "“billion”的意思是“十亿”。"),
+  chQ("选一个意思是“行为；举止”的单词完成句子：His _____ in class has improved.", ["bean", "behave", "behaviour", "belong"], "behaviour", "“behaviour”的意思是“行为；举止”。例句：His behaviour in class has improved."),
+  chQ("哪个单词的意思是“豆；豆子”？", ["belt", "biology", "bin", "bean"], "bean", "“bean”的意思是“豆；豆子”。例句：She cooked rice and beans."),
+  fillQ(
+    "That blue coat must ___ to Jenny – I've seen her wear it before.",
+    "That blue coat must belong to Jenny – I've seen her wear it before.",
+    "belong",
+    "“belong” = 属于。That blue coat must belong to Jenny – I've seen her wear it before.",
+  ),
+];
+
+const a2l6 = CEFR_LESSONS.find((s) => s.id === "c-a2-6");
+if (a2l6) {
+  a2l6.blurb = "CEFR A2 第 6 课（原站内容）：14 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l6.extracted = {
+    practiceEasy: CEFR_A2_L6_PRACTICE,
+    dictationWords: ["belt", "based", "billion", "behaviour", "benefit", "beef", "bean", "basketball", "behave", "belong"],
     cardsXp: 35,
     practiceXp: 50,
     dictationXp: 50,

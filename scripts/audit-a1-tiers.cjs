@@ -1,4 +1,4 @@
-// 核对 CEFR A1 第 1–4 课的中等 / 困难练习与发音三档（2026-11-28 原站提取）：
+// 核对 CEFR A1 第 1–6 课的中等 / 困难练习与发音三档（2026-11-28 原站提取）：
 // 题量、题型分布、难度标注、选择题答案按文字可解、连线右列为配对右值的精确排列、
 // 填空答案为本课词、发音词表为本课词的子集且音标与词卡一致、XP/星数字段、无越南语字符残留。
 const path = require('path');
@@ -28,6 +28,13 @@ const EXPECTED_IPA = {
   art: '/ɑːt/', around: '/əˈraʊnd/', as: '/æz/', baby: '/ˈbeɪbi/', away: '/əˈweɪ/',
   at: '/æt/', aunt: '/ɑːnt/', arrive: '/əˈraɪv/', autumn: '/ˈɔːtəm/', arm: '/ɑːm/',
   ask: '/ɑːsk/', August: '/ˈɔːɡəst/', article: '/ˈɑːtɪkl/',
+  bad: '/bæd/', bank: '/bæŋk/', bar: '/bɑː/', back: '/bæk/', because: '/bɪˈkɒz/',
+  beach: '/biːtʃ/', bag: '/bæɡ/', bath: '/bɑːθ/', ball: '/bɔːl/', be: '/biː/',
+  band: '/bænd/', beautiful: '/ˈbjuːtɪfl/', banana: '/bəˈnɑːnə/', bathroom: '/ˈbɑːθruːm/',
+  beginning: '/bɪˈɡɪnɪŋ/', bicycle: '/ˈbaɪsɪkl/', behind: '/bɪˈhaɪnd/', between: '/bɪˈtwiːn/',
+  beer: '/bɪə/', bed: '/bed/', better: '/ˈbetə/', begin: '/bɪˈɡɪn/', before: '/bɪˈfɔː/',
+  believe: '/bɪˈliːv/', below: '/bɪˈləʊ/', best: '/best/', become: '/bɪˈkʌm/',
+  bedroom: '/ˈbedruːm/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -55,9 +62,10 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
       }
     } else if (kind === 'blank') {
       if (!lessonWords.has((q.answerText ?? '').toLowerCase())) errors.push(`${label} Q${n} fill answer not a lesson word: ${q.answerText}`);
-      // 常规填空：完整句里须含答案词；“按释义打词”题（题干即释义、无英文句）除外
+      // 常规填空：完整句里须含答案词（允许复数形式，如 L5 困难第 9 题句中 bananas 对应 banana）；“按释义打词”题（题干即释义、无英文句）除外
       const sentence = q.sentence ?? '';
-      const hasAnswerToken = sentence.split(/[^A-Za-z'-]+/).some((t) => t.toLowerCase() === (q.answerText ?? '').toLowerCase());
+      const ans = (q.answerText ?? '').toLowerCase();
+      const hasAnswerToken = sentence.split(/[^A-Za-z'-]+/).some((t) => { const tl = t.toLowerCase(); return tl === ans || tl === ans + 's' || tl === ans + 'es'; });
       const isTypeWord = q.q.includes('写出意思是');
       if (!hasAnswerToken && !isTypeWord) errors.push(`${label} Q${n} fill sentence lacks answer word`);
       if (isTypeWord && hasAnswerToken) errors.push(`${label} Q${n} type-word sentence leaks the answer`);
@@ -72,7 +80,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
