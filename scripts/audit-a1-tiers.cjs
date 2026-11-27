@@ -1,4 +1,4 @@
-// 核对 CEFR A1 第 1–10 课的中等 / 困难练习与发音三档（2026-11-28 原站提取）：
+// 核对 CEFR A1 第 1–12 课的中等 / 困难练习与发音三档（2026-11-28 原站提取）：
 // 题量、题型分布、难度标注、选择题答案按文字可解、连线右列为配对右值的精确排列、
 // 填空答案为本课词、发音词表为本课词的子集且音标与词卡一致、XP/星数字段、无越南语字符残留。
 const path = require('path');
@@ -50,6 +50,15 @@ const EXPECTED_IPA = {
   carrot: '/ˈkærət/', cat: '/kæt/', car: '/kɑː/', cheese: '/tʃiːz/',
   change: '/tʃeɪndʒ/', chair: '/tʃeə/', chart: '/tʃɑːt/', century: '/ˈsentʃəri/',
   carry: '/ˈkæri/', career: '/kəˈrɪə/', card: '/kɑːd/',
+  cinema: '/ˈsɪnəmə/', chocolate: '/ˈtʃɒklət/', club: '/klʌb/', clothes: '/kləʊðz/',
+  close: '/kləʊz/', coat: '/kəʊt/', clock: '/klɒk/', coffee: '/ˈkɒfi/',
+  chicken: '/ˈtʃɪkɪn/', class: '/klɑːs/', child: '/tʃaɪld/', climb: '/klaɪm/',
+  choose: '/tʃuːz/', city: '/ˈsɪti/', clean: '/kliːn/', classroom: '/ˈklɑːsruːm/',
+  cost: '/kɒst/', complete: '/kəmˈpliːt/', colour: '/ˈkʌlə/', college: '/ˈkɒlɪdʒ/',
+  compare: '/kəmˈpeə/', cook: '/kʊk/', cooking: '/ˈkʊkɪŋ/', common: '/ˈkɒmən/',
+  company: '/ˈkʌmpəni/', cold: '/kəʊld/', correct: '/kəˈrekt/', come: '/kʌm/',
+  concert: '/ˈkɒnsət/', computer: '/kəmˈpjuːtə/', conversation: '/ˌkɒnvəˈseɪʃn/',
+  cool: '/kuːl/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -95,7 +104,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));

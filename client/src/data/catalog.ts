@@ -5312,6 +5312,118 @@ const CEFR_A1_L10_PRON_EASY: string[] = ["check", "cheese", "cent", "carry", "ch
 const CEFR_A1_L10_PRON_MEDIUM: string[] = ["car", "cheese", "carrot", "card", "centre", "cat", "century", "cent"];
 const CEFR_A1_L10_PRON_HARD: string[] = ["century", "career", "change", "cheese", "car", "card", "carry", "carrot", "cat", "chair"];
 
+// CEFR A1 第 11、12 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空），
+// 发音三档词表按原站呈现顺序。原站题干与反馈为越南语原文，此处译成中文；英文例句照录原站卡片 ex1；
+// 答案按答案文字定位，不按字母。第 11 课发音三档合起来漏 clock，第 12 课漏 cook（原站词表安排，不补编）。
+const CEFR_A1_L11_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“coffee”是什么意思？", ["孩子", "巧克力", "鸡；鸡肉", "咖啡"], "咖啡", "“coffee”的意思是“咖啡”。例句：I drink coffee every morning."),
+  matchQM(
+    [["child", "孩子"], ["chocolate", "巧克力"], ["choose", "选择"], ["cinema", "电影院"]],
+    ["巧克力", "孩子", "电影院", "选择"],
+    "child = 孩子 · chocolate = 巧克力 · choose = 选择 · cinema = 电影院",
+  ),
+  fillQM("He gave her a bar of ____ made from cocoa and sugar.", "He gave her a bar of chocolate made from cocoa and sugar.", "chocolate", "“chocolate”= 巧克力。He gave her a bar of chocolate made from cocoa and sugar."),
+  chQM("哪个单词的意思是“选择”？", ["city", "climb", "choose", "chicken"], "choose", "“choose”的意思是“选择”。例句：You can choose any colour you like."),
+  chQM("哪个单词的意思是“关；近的”？", ["clothes", "close", "club", "coat"], "close", "“close”的意思是“关；近的”。例句：Please close the door."),
+  matchQM(
+    [["coat", "外套；大衣"], ["clothes", "衣服"], ["coffee", "咖啡"], ["club", "俱乐部"]],
+    ["咖啡", "衣服", "俱乐部", "外套；大衣"],
+    "coat = 外套；大衣 · clothes = 衣服 · coffee = 咖啡 · club = 俱乐部",
+  ),
+  fillQM("It was freezing outside, so I put on a thick ____ over my shirt.", "It was freezing outside, so I put on a thick coat over my shirt.", "coat", "“coat”= 外套；大衣。It was freezing outside, so I put on a thick coat over my shirt."),
+  fillQM("There is a big ____ on the wall that tells us the time.", "There is a big clock on the wall that tells us the time.", "clock", "“clock”= 挂钟；座钟。There is a big clock on the wall that tells us the time."),
+  chQM("“club”是什么意思？", ["巧克力", "鸡；鸡肉", "班级；课", "俱乐部"], "俱乐部", "“club”的意思是“俱乐部”。例句：He joined the football club."),
+  matchQM(
+    [["climb", "爬"], ["clock", "挂钟；座钟"], ["close", "关；近的"], ["clothes", "衣服"]],
+    ["关；近的", "挂钟；座钟", "衣服", "爬"],
+    "climb = 爬 · clock = 挂钟；座钟 · close = 关；近的 · clothes = 衣服",
+  ),
+  fillQM("There are twenty students in my English ____ this year.", "There are twenty students in my English class this year.", "class", "“class”= 班级；课。There are twenty students in my English class this year."),
+  chQM("哪个单词的意思是“电影院”？", ["chicken", "clock", "cinema", "clean"], "cinema", "“cinema”的意思是“电影院”。例句：We went to the cinema last night."),
+  chQM("“chicken”是什么意思？", ["选择", "俱乐部", "班级；课", "鸡；鸡肉"], "鸡；鸡肉", "“chicken”的意思是“鸡；鸡肉”。例句：We have chicken for dinner tonight."),
+  matchQM(
+    [["city", "城市"], ["class", "班级；课"], ["clean", "干净的；打扫"], ["climb", "爬"]],
+    ["班级；课", "爬", "干净的；打扫", "城市"],
+    "city = 城市 · class = 班级；课 · clean = 干净的；打扫 · climb = 爬",
+  ),
+  fillQM("The teacher wrote the new words on the board in the ____.", "The teacher wrote the new words on the board in the classroom.", "classroom", "“classroom”= 教室。The teacher wrote the new words on the board in the classroom."),
+  chQM("“clean”是什么意思？", ["鸡；鸡肉", "电影院", "干净的；打扫", "城市"], "干净的；打扫", "“clean”的意思是“干净的；打扫”。例句：Please keep your room clean."),
+];
+
+const CEFR_A1_L11_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“club”是什么意思？", ["外套；大衣", "鸡；鸡肉", "俱乐部", "咖啡"], "俱乐部", "“club”的意思是“俱乐部”。例句：He joined the football club."),
+  // 原站题库重复出题，照原样保留：与本课中等第 8 题同一句。
+  fillQH("There is a big ____ on the wall that tells us the time.", "There is a big clock on the wall that tells us the time.", "clock", "“clock”= 挂钟；座钟。There is a big clock on the wall that tells us the time."),
+  // 原站题库重复出题，照原样保留：与本课中等第 1 题同一题。
+  chQH("“coffee”是什么意思？", ["班级；课", "鸡；鸡肉", "咖啡", "衣服"], "咖啡", "“coffee”的意思是“咖啡”。例句：I drink coffee every morning."),
+  fillQH("Please ____ the window because cold air is coming in.", "Please close the window because cold air is coming in.", "close", "“close”= 关；近的。Please close the window because cold air is coming in."),
+  fillQH("The children like to ____ the big tree in the garden.", "The children like to climb the big tree in the garden.", "climb", "“climb”= 爬。The children like to climb the big tree in the garden."),
+  chQH("哪个单词的意思是“衣服”？", ["clothes", "clean", "coffee", "club"], "clothes", "“clothes”的意思是“衣服”。例句：I need to buy some new clothes."),
+  fillQH("Please ____ the table after dinner, it is dirty.", "Please clean the table after dinner, it is dirty.", "clean", "“clean”= 干净的；打扫。Please clean the table after dinner, it is dirty."),
+  chQH("“class”是什么意思？", ["鸡；鸡肉", "班级；课", "爬", "城市"], "班级；课", "“class”的意思是“班级；课”。例句：There are thirty students in my class."),
+  // 原站题库重复出题，照原样保留：与本课中等第 3 题同一句。
+  fillQH("He gave her a bar of ____ made from cocoa and sugar.", "He gave her a bar of chocolate made from cocoa and sugar.", "chocolate", "“chocolate”= 巧克力。He gave her a bar of chocolate made from cocoa and sugar."),
+  chQH("哪个单词的意思是“城市”？", ["干净的；打扫", "衣服", "城市", "爬"], "城市", "“city”的意思是“城市”。例句：New York is a very big city."),
+];
+
+const CEFR_A1_L11_PRON_EASY: string[] = ["classroom", "close", "cinema", "coffee", "choose", "climb", "city"];
+const CEFR_A1_L11_PRON_MEDIUM: string[] = ["child", "climb", "coat", "coffee", "city", "clean", "clothes", "class"];
+const CEFR_A1_L11_PRON_HARD: string[] = ["child", "climb", "chicken", "coffee", "chocolate", "classroom", "club", "class", "close", "city"];
+
+const CEFR_A1_L12_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“colour”是什么意思？", ["常见的；普通的", "颜色", "来", "公司；陪伴"], "颜色", "“colour”的意思是“颜色”。例句：What is your favourite colour?"),
+  matchQM(
+    [["concert", "音乐会"], ["conversation", "谈话；对话"], ["cook", "做饭；（名词）厨师"], ["cooking", "做饭；烹饪"]],
+    ["做饭；（名词）厨师", "做饭；烹饪", "谈话；对话", "音乐会"],
+    "concert = 音乐会 · conversation = 谈话；对话 · cook = 做饭；（名词）厨师 · cooking = 做饭；烹饪",
+  ),
+  fillQM("The room was pleasantly ____ after we opened the windows and turned on the fan.", "The room was pleasantly cool after we opened the windows and turned on the fan.", "cool", "“cool”= 凉爽的。The room was pleasantly cool after we opened the windows and turned on the fan."),
+  chQM("哪个单词的意思是“完成；完整的”？", ["concert", "cold", "complete", "cook"], "complete", "“complete”的意思是“完成；完整的”。例句：Please complete the form."),
+  chQM("“cooking”是什么意思？", ["音乐会", "来", "做饭；烹饪", "花费；值（多少钱）；（名词）费用；价格"], "做饭；烹饪", "“cooking”的意思是“做饭；烹饪”。例句：I love cooking."),
+  matchQM(
+    [["cold", "冷的"], ["college", "学院；大学"], ["colour", "颜色"], ["come", "来"]],
+    ["颜色", "学院；大学", "冷的", "来"],
+    "cold = 冷的 · college = 学院；大学 · colour = 颜色 · come = 来",
+  ),
+  fillQM("I had a short ____ with the new student and learned that she comes from Brazil.", "I had a short conversation with the new student and learned that she comes from Brazil.", "conversation", "“conversation”= 谈话；对话。I had a short conversation with the new student and learned that she comes from Brazil."),
+  fillQM("After high school, she wants to go to ____ to study medicine.", "After high school, she wants to go to college to study medicine.", "college", "“college”= 学院；大学。After high school, she wants to go to college to study medicine."),
+  chQM("哪个单词的意思是“电脑”？", ["computer", "compare", "company", "come"], "computer", "“computer”的意思是“电脑”。例句：I use a computer at school."),
+  matchQM(
+    [["come", "来"], ["common", "常见的；普通的"], ["company", "公司；陪伴"], ["compare", "比较"]],
+    ["公司；陪伴", "常见的；普通的", "比较", "来"],
+    "come = 来 · common = 常见的；普通的 · company = 公司；陪伴 · compare = 比较",
+  ),
+  fillQM("Traffic jams are ____ in big cities during rush hour.", "Traffic jams are common in big cities during rush hour.", "common", "“common”= 常见的；普通的。Traffic jams are common in big cities during rush hour."),
+  chQM("“correct”是什么意思？", ["正确的", "凉爽的；（口语）酷的；棒的", "完成；完整的", "冷的"], "正确的", "“correct”的意思是“正确的”。例句：That is the correct answer."),
+  chQM("“cook”是什么意思？", ["冷的", "谈话；对话", "做饭；（名词）厨师", "花费；值（多少钱）；（名词）费用；价格"], "做饭；（名词）厨师", "“cook”的意思是“做饭；（名词）厨师”。例句：My mother cooks dinner every evening."),
+  matchQM(
+    [["cost", "花费；值（多少钱）；（名词）费用；价格"], ["cold", "冷的"], ["college", "学院；大学"], ["colour", "颜色"]],
+    ["学院；大学", "花费；值（多少钱）；（名词）费用；价格", "颜色", "冷的"],
+    "cost = 花费；值（多少钱）；（名词）费用；价格 · cold = 冷的 · college = 学院；大学 · colour = 颜色",
+  ),
+  fillQM("Let us ____ the two phones and see which one is better.", "Let us compare the two phones and see which one is better.", "compare", "“compare”= 比较。Let us compare the two phones and see which one is better."),
+  chQM("“company”是什么意思？", ["公司；陪伴", "凉爽的；（口语）酷的；棒的", "冷的", "来"], "公司；陪伴", "“company”的意思是“公司；陪伴”。例句：He works for a big company."),
+];
+
+const CEFR_A1_L12_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“compare”是什么意思？", ["完成；完整的", "音乐会", "电脑", "比较"], "比较", "“compare”的意思是“比较”。例句：Let's compare the two pictures."),
+  fillQH("It does not ____ anything to visit the museum on Sundays; it is free.", "It does not cost anything to visit the museum on Sundays; it is free.", "cost", "“cost”= 花费。It does not cost anything to visit the museum on Sundays; it is free."),
+  chQH("哪个单词的意思是“公司；陪伴”？", ["花费；值（多少钱）；（名词）费用；价格", "完成；完整的", "公司；陪伴", "音乐会"], "公司；陪伴", "“company”的意思是“公司；陪伴”。例句：He works for a big company."),
+  fillQH("Only three students gave the ____ answer to the difficult question.", "Only three students gave the correct answer to the difficult question.", "correct", "“correct”= 正确的。Only three students gave the correct answer to the difficult question."),
+  fillQH("My favourite ____ is green, not blue or red.", "My favourite colour is green, not blue or red.", "colour", "“colour”= 颜色。My favourite colour is green, not blue or red."),
+  chQH("哪个单词的意思是“做饭；（名词）厨师”？", ["音乐会", "花费；值（多少钱）；（名词）费用；价格", "做饭；（名词）厨师", "常见的；普通的"], "做饭；（名词）厨师", "“cook”的意思是“做饭；（名词）厨师”。例句：My mother cooks dinner every evening."),
+  // 原站题库重复出题，照原样保留：与本课中等第 3 题同一句。
+  fillQH("The room was pleasantly ____ after we opened the windows and turned on the fan.", "The room was pleasantly cool after we opened the windows and turned on the fan.", "cool", "“cool”= 凉爽的。The room was pleasantly cool after we opened the windows and turned on the fan."),
+  chQH("哪个单词的意思是“学院；大学”？", ["来", "音乐会", "电脑", "学院；大学"], "学院；大学", "“college”的意思是“学院；大学”。例句：My brother goes to college."),
+  // 原站题库重复出题，照原样保留：与本课中等第 7 题同一句。
+  fillQH("I had a short ____ with the new student and learned that she comes from Brazil.", "I had a short conversation with the new student and learned that she comes from Brazil.", "conversation", "“conversation”= 谈话；对话。I had a short conversation with the new student and learned that she comes from Brazil."),
+  chQH("“come”是什么意思？", ["音乐会", "电脑", "来", "凉爽的；（口语）酷的；棒的"], "来", "“come”的意思是“来”。例句：Please come to my house tonight."),
+];
+
+const CEFR_A1_L12_PRON_EASY: string[] = ["correct", "cost", "colour", "concert", "cool", "cold", "company"];
+const CEFR_A1_L12_PRON_MEDIUM: string[] = ["cooking", "come", "cold", "computer", "compare", "common", "college", "concert"];
+const CEFR_A1_L12_PRON_HARD: string[] = ["computer", "cold", "come", "complete", "compare", "company", "colour", "concert", "conversation", "cool"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -8102,12 +8214,19 @@ function applyExtractedCefrA1() {
   const l11 = CEFR_LESSONS.find((s) => s.id === "c-a1-11");
   if (l11) {
     l11.words = CEFR_A1_L11_WORDS.map(ewToWord);
-    l11.blurb = "CEFR A1 第 11 课（原站内容）：16 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l11.blurb = "CEFR A1 第 11 课（原站内容）：16 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l11.extracted = {
       practiceEasy: CEFR_A1_L11_PRACTICE,
+      practiceMedium: CEFR_A1_L11_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L11_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L11_PRON_EASY,
+      pronMedium: CEFR_A1_L11_PRON_MEDIUM,
+      pronHard: CEFR_A1_L11_PRON_HARD,
       dictationWords: ["coat", "club", "chicken", "city", "choose", "cinema", "clean", "clock", "coffee", "climb"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -8115,12 +8234,19 @@ function applyExtractedCefrA1() {
   const l12 = CEFR_LESSONS.find((s) => s.id === "c-a1-12");
   if (l12) {
     l12.words = CEFR_A1_L12_WORDS.map(ewToWord);
-    l12.blurb = "CEFR A1 第 12 课（原站内容）：16 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l12.blurb = "CEFR A1 第 12 课（原站内容）：16 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l12.extracted = {
       practiceEasy: CEFR_A1_L12_PRACTICE,
+      practiceMedium: CEFR_A1_L12_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L12_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L12_PRON_EASY,
+      pronMedium: CEFR_A1_L12_PRON_MEDIUM,
+      pronHard: CEFR_A1_L12_PRON_HARD,
       dictationWords: ["cold", "conversation", "cool", "colour", "college", "cost", "cooking", "common", "complete", "computer"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
