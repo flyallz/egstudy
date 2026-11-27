@@ -9203,6 +9203,110 @@ if (a2l10) {
   };
 }
 
+// CEFR A2 第 11、12 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题）；第 11 课第一次做题因服务器未保存又重做了一次，
+// 重做版题目不同，不收（见 DATA-PLAN）。第 11 课重做第 8 题原站要求填过去式 competed（先填 compete 被
+// 提示词对、形式不对），该题属重做版、不收，这里只记原站行为。词卡音标按原站改 15 处（原站为准）。
+const CEFR_A2_L11_PRACTICE: QuizQuestion[] = [
+  tfQ("“competition”的意思是“比赛；竞争”，对还是错？", "对", "“competition”的意思是“比赛；竞争”。"),
+  chQ("哪个单词的意思是“会议；研讨会”？", ["connected", "consider", "connect", "conference"], "conference", "“conference”的意思是“会议；研讨会”。例句：She spoke at a medical conference."),
+  matchQ(
+    [["comfortable", "舒适的；自在的"], ["comment", "评论；意见"], ["communicate", "交流；传达"], ["community", "社区；群体"]],
+    ["舒适的；自在的", "交流；传达", "社区；群体", "评论；意见"],
+    "comfortable = 舒适的；自在的 · comment = 评论；意见 · communicate = 交流；传达 · community = 社区；群体",
+  ),
+  chQ("“compete”是什么意思？", ["抱怨；投诉", "竞争；参加比赛", "比赛；竞争", "完全地；彻底地"], "竞争；参加比赛", "“compete”的意思是“竞争；参加比赛”。例句：Small shops compete with supermarkets."),
+  tfQ("“connected”的意思是“语境；背景”，对还是错？", "错", "“connected”的意思是“连接的；有关联的”。“语境；背景”是“context”的意思。"),
+  chQ("选一个意思是“完全地；彻底地”的单词完成句子：I _____ forgot the meeting.", ["completely", "condition", "conference", "connect"], "completely", "“completely”的意思是“完全地；彻底地”。例句：I completely forgot the meeting."),
+  chQ("“complain”是什么意思？", ["状态；条件", "完全地；彻底地", "会议；研讨会", "抱怨；投诉"], "抱怨；投诉", "“complain”的意思是“抱怨；投诉”。例句：She complained about the noise."),
+  fillQ(
+    "This box can ___ up to twenty books.",
+    "This box can contain up to twenty books.",
+    "contain",
+    "“contain” = 含有；装有。This box can contain up to twenty books.",
+  ),
+  tfQ("“consider”的意思是“考虑；斟酌”，对还是错？", "对", "“consider”的意思是“考虑；斟酌”。"),
+  chQ("“condition”是什么意思？", ["喜剧；喜剧作品", "交流；传达", "竞争；参加比赛", "状态；条件"], "状态；条件", "“condition”的意思是“状态；条件”。例句：The car is in good condition."),
+  matchQ(
+    [["comment", "评论；意见"], ["communicate", "交流；传达"], ["community", "社区；群体"], ["compete", "竞争；参加比赛"]],
+    ["社区；群体", "竞争；参加比赛", "交流；传达", "评论；意见"],
+    "comment = 评论；意见 · communicate = 交流；传达 · community = 社区；群体 · compete = 竞争；参加比赛",
+  ),
+  chQ("选一个意思是“连接；联系”的单词完成句子：_____ the printer to the computer.", ["connect", "contain", "consider", "connected"], "connect", "“connect”的意思是“连接；联系”。例句：Connect the printer to the computer."),
+  tfQ("“community”的意思是“抱怨；投诉”，对还是错？", "错", "“community”的意思是“社区；群体”。“抱怨；投诉”是“complain”的意思。"),
+  chQ("哪个单词的意思是“语境；背景”？", ["context", "consider", "connect", "comfortable"], "context", "“context”的意思是“语境；背景”。例句：Guess the meaning from the context."),
+  chQ("哪个单词的意思是“喜剧；喜剧作品”？", ["compete", "comedy", "condition", "conference"], "comedy", "“comedy”的意思是“喜剧；喜剧作品”。例句：We watched a comedy last night."),
+  fillQ(
+    "Even without a shared language, the visitors managed to ___ with gestures.",
+    "Even without a shared language, the visitors managed to communicate with gestures.",
+    "communicate",
+    "“communicate” = 交流；传达。Even without a shared language, the visitors managed to communicate with gestures.",
+  ),
+];
+
+const a2l11 = CEFR_LESSONS.find((s) => s.id === "c-a2-11");
+if (a2l11) {
+  a2l11.blurb = "CEFR A2 第 11 课（原站内容）：16 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l11.extracted = {
+    practiceEasy: CEFR_A2_L11_PRACTICE,
+    dictationWords: ["comment", "conference", "connected", "compete", "comedy", "comfortable", "contain", "consider", "condition", "community"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L12_PRACTICE: QuizQuestion[] = [
+  tfQ("“crowded”的意思是“拥挤的；人多的”，对还是错？", "对", "“crowded”的意思是“拥挤的；人多的”。"),
+  chQ("哪个单词的意思是“穿过；横越”？", ["cross", "control", "crazy", "copy"], "cross", "“cross”的意思是“穿过；横越”。例句：Look both ways before you cross the road."),
+  matchQ(
+    [["creative", "有创造力的；富有创意的"], ["credit", "信用；赞誉；功劳"], ["crime", "犯罪；罪行"], ["criminal", "罪犯；犯罪者"]],
+    ["有创造力的；富有创意的", "信用；赞誉；功劳", "犯罪；罪行", "罪犯；犯罪者"],
+    "creative = 有创造力的；富有创意的 · credit = 信用；赞誉；功劳 · crime = 犯罪；罪行 · criminal = 罪犯；犯罪者",
+  ),
+  chQ("“control”是什么意思？", ["控制；操纵", "犯罪；罪行", "罪犯；犯罪者", "有创造力的；富有创意的"], "控制；操纵", "“control”的意思是“控制；操纵”。例句：She controls the whole department."),
+  tfQ("“count”的意思是“有创造力的；富有创意的”，对还是错？", "错", "“count”的意思是“数数；计数；算数”。“有创造力的；富有创意的”是“creative”的意思。"),
+  chQ("哪个单词的意思是“洲；大陆”？", ["continue", "cooker", "continent", "control"], "continent", "“continent”的意思是“洲；大陆”。例句：Africa is a large continent."),
+  chQ("“cooker”是什么意思？", ["炉灶；炊具", "副本；一份；册", "角；街角", "拥挤的；人多的"], "炉灶；炊具", "“cooker”的意思是“炉灶；炊具”。例句：We bought a new gas cooker."),
+  fillQ(
+    "The film gives ___ to the people who worked behind the camera.",
+    "The film gives credit to the people who worked behind the camera.",
+    "credit",
+    "“credit” = 信用；赞誉；功劳。The film gives credit to the people who worked behind the camera.",
+  ),
+  tfQ("“copy”的意思是“副本；一份；册”，对还是错？", "对", "“copy”的意思是“副本；一份；册”。"),
+  chQ("“crazy”是什么意思？", ["角；街角", "疯狂的；荒唐的；着迷的", "犯罪；罪行", "副本；一份；册"], "疯狂的；荒唐的；着迷的", "“crazy”的意思是“疯狂的；荒唐的；着迷的”。例句：That is a crazy idea."),
+  matchQ(
+    [["corner", "角；街角"], ["correctly", "正确地；准确地"], ["count", "数数；计数；算数"], ["couple", "一对；一双；两三个"]],
+    ["一对；一双；两三个", "正确地；准确地", "角；街角", "数数；计数；算数"],
+    "corner = 角；街角 · correctly = 正确地；准确地 · count = 数数；计数；算数 · couple = 一对；一双；两三个",
+  ),
+  chQ("哪个单词的意思是“罪犯；犯罪者”？", ["cross", "crowd", "criminal", "crowded"], "criminal", "“criminal”的意思是“罪犯；犯罪者”。例句：The criminal was caught at the border."),
+  tfQ("“correctly”的意思是“疯狂的；荒唐的；着迷的”，对还是错？", "错", "“correctly”的意思是“正确地；准确地”。“疯狂的；荒唐的；着迷的”是“crazy”的意思。"),
+  chQ("哪个单词的意思是“人群；一群人”？", ["crowd", "credit", "couple", "creative"], "crowd", "“crowd”的意思是“人群；一群人”。例句：A crowd gathered outside the stadium."),
+  chQ("选一个意思是“犯罪；罪行”的单词完成句子：_____ has fallen in this area.", ["couple", "crime", "criminal", "crowd"], "crime", "“crime”的意思是“犯罪；罪行”。例句：Crime has fallen in this area."),
+  fillQ(
+    "The rain did not stop, so the match could not ___.",
+    "The rain did not stop, so the match could not continue.",
+    "continue",
+    "“continue” = 继续；持续。The rain did not stop, so the match could not continue.",
+  ),
+];
+
+const a2l12 = CEFR_LESSONS.find((s) => s.id === "c-a2-12");
+if (a2l12) {
+  a2l12.blurb = "CEFR A2 第 12 课（原站内容）：17 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l12.extracted = {
+    practiceEasy: CEFR_A2_L12_PRACTICE,
+    dictationWords: ["control", "corner", "correctly", "cooker", "continue", "crowd", "couple", "creative", "crime", "continent"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;
