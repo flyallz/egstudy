@@ -10137,6 +10137,114 @@ if (a2l18) {
   };
 }
 
+// CEFR A2 第 19、20 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课练习均一次通过，未重做）。词卡音标按原站改 16 处
+// （原站为准）：第 19 课 11 处（finger、firstly、fishing、flying、focus、following、forest、formal、
+// fortunately、forward、furniture，均无重音符号；foreign 卡片正面未显示任何 IPA，词库音标保留作唯一来源），
+// 第 20 课 5 处（further、gallery、general、government、habit，均无重音符号）。两处例句按原站改单复数
+// （卡片背面遮住目标词，简报还原为所需形式）：fork 例 2 “Put the forks on the left.” → “Put the fork on
+// the left.”；gap 例 1 “Fill in the gaps in the sentence.” → “Fill in the gap in the sentence.”。
+const CEFR_A2_L19_PRACTICE: QuizQuestion[] = [
+  tfQ("“following”的意思是“接下来的；下述的”，对还是错？", "对", "“following”的意思是“接下来的；下述的”。"),
+  chQ("哪个单词的意思是“森林”？", ["formal", "fork", "fortunately", "forest"], "forest", "“forest”的意思是“森林”。例句：They walked through the forest."),
+  matchQ(
+    [["fit", "合身；装得下"], ["fix", "修理；确定（日期）"], ["flu", "流感"], ["flying", "飞行；乘飞机出行"]],
+    ["飞行；乘飞机出行", "修理；确定（日期）", "流感", "合身；装得下"],
+    "fit = 合身；装得下 · fix = 修理；确定（日期） · flu = 流感 · flying = 飞行；乘飞机出行",
+  ),
+  chQ("“flu”是什么意思？", ["接下来的；下述的", "流感", "飞行；乘飞机出行", "集中注意力；聚焦"], "流感", "“flu”的意思是“流感”。例句：She is off work with the flu."),
+  tfQ("“forward”的意思是“向前；往前”，对还是错？", "对", "“forward”的意思是“向前；往前”。"),
+  chQ("选一个意思是“外国的；国外的”的单词完成句子：She speaks two _____ languages.", ["forest", "formal", "foreign", "fork"], "foreign", "“foreign”的意思是“外国的；国外的”。例句：She speaks two foreign languages."),
+  chQ("“finger”是什么意思？", ["钓鱼；捕鱼业", "手指", "合身；装得下", "首先；第一"], "手指", "“finger”的意思是“手指”。例句：She cut her finger on the knife."),
+  fillQ(
+    "Please ___ on your homework instead of checking your phone.",
+    "Please focus on your homework instead of checking your phone.",
+    "focus",
+    "“focus” = 集中注意力；聚焦。Please focus on your homework instead of checking your phone.",
+  ),
+  tfQ("“fortunately”的意思是“冰箱”，对还是错？", "错", "“fortunately”的意思是“幸运地；幸好”。“冰箱”是“fridge”的意思。"),
+  chQ("哪个单词的意思是“冰箱”？", ["formal", "fortunately", "foreign", "fridge"], "fridge", "“fridge”的意思是“冰箱”。例句：Put the milk in the fridge."),
+  matchQ(
+    [["fishing", "钓鱼；捕鱼业"], ["fit", "合身；装得下"], ["fix", "修理；确定（日期）"], ["flu", "流感"]],
+    ["修理；确定（日期）", "流感", "钓鱼；捕鱼业", "合身；装得下"],
+    "fishing = 钓鱼；捕鱼业 · fit = 合身；装得下 · fix = 修理；确定（日期） · flu = 流感",
+  ),
+  // 简报只记录了 A flying 与 C formal 两个选项，B、D 未留存——只收已核实的两个选项，不编造。
+  chQ("选一个意思是“正式的；庄重的”的单词完成句子：Wear ___ clothes to the interview.", ["flying", "formal"], "formal", "“formal”的意思是“正式的；庄重的”。例句：Wear formal clothes to the interview."),
+  tfQ("“fresh”的意思是“新鲜的；清新的”，对还是错？", "对", "“fresh”的意思是“新鲜的；清新的”。"),
+  chQ("哪个单词的意思是“修理；确定（日期）”？", ["fishing", "fix", "flying", "flu"], "fix", "“fix”的意思是“修理；确定（日期）”。例句：Can you fix my bicycle?"),
+  chQ("选一个意思是“叉子”的单词完成句子：Use a ___ to eat the cake.", ["finger", "formal", "fork", "fresh"], "fork", "“fork”的意思是“叉子”。例句：Use a fork to eat the cake."),
+  fillQ(
+    "As the conversation began, the teacher explained, “____, wash your hands; secondly, prepare the vegetables.”",
+    "As the conversation began, the teacher explained, “Firstly, wash your hands; secondly, prepare the vegetables.”",
+    "firstly",
+    "“firstly” = 首先；第一。As the conversation began, the teacher explained, “Firstly, wash your hands; secondly, prepare the vegetables.”",
+  ),
+];
+
+const a2l19 = CEFR_LESSONS.find((s) => s.id === "c-a2-19");
+if (a2l19) {
+  a2l19.blurb = "CEFR A2 第 19 课（原站内容）：19 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l19.extracted = {
+    practiceEasy: CEFR_A2_L19_PRACTICE,
+    dictationWords: ["frog", "forest", "formal", "fork", "following", "fishing", "fit", "forward", "fridge", "fresh"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L20_PRACTICE: QuizQuestion[] = [
+  tfQ("“general”的意思是“神；上帝”，对还是错？", "错", "“general”的意思是“一般的；总体的”。“神；上帝”是“god”的意思。"),
+  chQ("哪个单词的意思是“客人；宾客”？", ["further", "guest", "goal", "gallery"], "guest", "“guest”的意思是“客人；宾客”。例句：We have two guests for dinner."),
+  matchQ(
+    [["further", "进一步的；更多的"], ["gallery", "美术馆；画廊"], ["gap", "缺口；间隙"], ["gas", "气体；燃气"]],
+    ["进一步的；更多的", "气体；燃气", "美术馆；画廊", "缺口；间隙"],
+    "further = 进一步的；更多的 · gallery = 美术馆；画廊 · gap = 缺口；间隙 · gas = 气体；燃气",
+  ),
+  chQ("“gas”是什么意思？", ["一般的；总体的", "气体；燃气", "礼物；天赋", "大门；登机口"], "气体；燃气", "“gas”的意思是“气体；燃气”。例句：We cook with gas."),
+  tfQ("“greet”的意思是“迎接；向……打招呼”，对还是错？", "对", "“greet”的意思是“迎接；向……打招呼”。"),
+  chQ("哪个单词的意思是“神；上帝”？", ["gallery", "further", "god", "golf"], "god", "“god”的意思是“神；上帝”。例句：The ancient Greeks had many gods."),
+  chQ("“gun”是什么意思？", ["目标；进球", "美术馆；画廊", "气体；燃气", "枪；枪支"], "枪；枪支", "“gun”的意思是“枪；枪支”。例句：The police officer carried a gun."),
+  fillQ(
+    "The gardener cut the green ___ on the lawn.",
+    "The gardener cut the green grass on the lawn.",
+    "grass",
+    "“grass” = 草；草地。The gardener cut the green grass on the lawn.",
+  ),
+  tfQ("“habit”的意思是“缺口；间隙”，对还是错？", "错", "“habit”的意思是“习惯”。“缺口；间隙”是“gap”的意思。"),
+  chQ("“goal”是什么意思？", ["金；黄金", "进一步的；更多的", "目标；进球", "一般的；总体的"], "目标；进球", "“goal”的意思是“目标；进球”。例句：My goal is to speak English well."),
+  matchQ(
+    [["gallery", "美术馆；画廊"], ["gap", "缺口；间隙"], ["gas", "气体；燃气"], ["gate", "大门；登机口"]],
+    ["缺口；间隙", "大门；登机口", "气体；燃气", "美术馆；画廊"],
+    "gallery = 美术馆；画廊 · gap = 缺口；间隙 · gas = 气体；燃气 · gate = 大门；登机口",
+  ),
+  chQ("哪个单词的意思是“家伙；小伙子”？", ["guy", "gift", "goal", "general"], "guy", "“guy”的意思是“家伙；小伙子”。例句：That guy works in my office."),
+  tfQ("“guide”的意思是“导游；指南”，对还是错？", "对", "“guide”的意思是“导游；指南”。"),
+  chQ("哪个单词的意思是“金；黄金”？", ["gold", "ground", "goal", "gas"], "gold", "“gold”的意思是“金；黄金”。例句：The ring is made of gold."),
+  chQ("哪个单词的意思是“地面；土地”？", ["ground", "goal", "gas", "gold"], "ground", "“ground”的意思是“地面；土地”。例句：The ball fell to the ground."),
+  fillQ(
+    "The ___ announced new rules for public schools.",
+    "The government announced new rules for public schools.",
+    "government",
+    "“government” = 政府。The government announced new rules for public schools.",
+  ),
+];
+
+const a2l20 = CEFR_LESSONS.find((s) => s.id === "c-a2-20");
+if (a2l20) {
+  a2l20.blurb = "CEFR A2 第 20 课（原站内容）：20 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l20.extracted = {
+    practiceEasy: CEFR_A2_L20_PRACTICE,
+    dictationWords: ["gate", "general", "god", "guide", "grass", "greet", "ground", "gold", "golf", "further"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;
