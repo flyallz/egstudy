@@ -6639,6 +6639,231 @@ const CEFR_A1_L28_PRON_EASY: string[] = ["member", "May", "meat", "make", "metre
 const CEFR_A1_L28_PRON_MEDIUM: string[] = ["mean", "meat", "map", "man", "many", "member", "me", "March"];
 const CEFR_A1_L28_PRON_HARD: string[] = ["mean", "meeting", "member", "maybe", "man", "metre", "meal", "March", "make", "me"];
 
+// CEFR A1 第 29、30 课：2026-11-28 原站逐题提取——中等 16 题、困难 10 题、发音三档。
+// 只收每课第一遍（两课中等 16/16、困难 10/10，均为任务内首次完整通过；开始前练习对话框已显示此前
+// 有过一次 100%/16/16/1 次完成记录，本次为任务内首次完整通过）。词集与本地文件完全一致（第 29 课
+// 22 词、第 30 课 22 词）。音标 0 处改动：两课发音三档全部 44 个词次的 IPA 均与本地 WORDS 一致。
+// 中等对话框原文另记一版：“Mức Vừa: Trộn đủ bốn dạng: đúng/sai, trắc nghiệm, ghép đôi và tự gõ. Qua
+// màn nhận 2★.”——仍称四种题型含判断题，但两套中等 16 题均无判断题（每套：选择 7 / 连线 4 / 填空 5）；
+// 中等通过百分比门槛站内任何地方均未显示。困难对话框原文已确认 100% 要求：“Mức Khó: Phần lớn câu
+// phải tự gõ hoặc ghép đôi, ít gợi ý để tạo thử thách hơn. Phải đúng 100% mới qua màn: sai một câu là
+// quay lại lộ trình để ôn lại thẻ rồi làm lại. Qua màn nhận 3★.”困难填空题答题前均无释义提示（只有英文
+// 句子；数字题另有“Viết số bằng chữ tiếng Anh.”），释义只在答后反馈中出现；中等填空题则均显示释义提示。
+// 发音：麦克风被拦截，词表逐词跳过查看所得；六档结果页均“CHƯA ĐẠT 80%”、+0 XP，达标数 6/7、7/8、
+// 8/10；发音页首次打开需加载约 230 MB 评分模型（约 60 秒）。路线图星数滞后：做完中等+困难后路线图仍
+// 显示第 29、30 课 3/10 星、练习 1/3 星，以结果页（中等 2/3 星、困难 3/3 星）为准。第 30 课中等第 13
+// 题选项与反馈有轻微差异：选项显示“我的”，反馈写“我的（置于名词前）”——按本地 WORDS 释义收全称；
+// 第 29 课中等第 9 题选项 A 本身就是越南语词“Tháng”（干扰项），照原样收录。第 30 课困难第 1 题加载
+// 画面闪现无关占位卡“learn /lɜːn/”，非本课内容、不收录。
+const CEFR_A1_L29_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“more”是什么意思？", ["大多数", "妈妈", "更多", "早上"], "更多", "“more”的意思是“更多”。例句：Can I have more water?"),
+  matchQM(
+    [["mother", "妈妈"], ["mountain", "山"], ["mouse", "老鼠；电脑鼠标"], ["mouth", "嘴"]],
+    ["老鼠；电脑鼠标", "妈妈", "嘴", "山"],
+    "mother = 妈妈 · mountain = 山 · mouse = 老鼠；电脑鼠标 · mouth = 嘴",
+  ),
+  fillQM(
+    "____ the movie starts at 8 PM.",
+    "The movie starts at 8 PM.",
+    "movie",
+    "“movie” = 电影（美式）。The movie starts at 8 PM.",
+  ),
+  chQM("“mountain”是什么意思？", ["山", "海", "河", "湖"], "山", "“mountain”的意思是“山”。例句：They climbed a high mountain."),
+  chQM("哪个单词的意思是“时刻；一会儿”？", ["minute", "moment", "modern", "mistake"], "moment", "“moment”的意思是“时刻；一会儿”。例句：Wait a moment, please."),
+  matchQM(
+    [["milk", "牛奶"], ["million", "一百万"], ["minute", "分钟"], ["miss", "想念；错过"]],
+    ["想念；错过", "分钟", "一百万", "牛奶"],
+    "milk = 牛奶 · million = 一百万 · minute = 分钟 · miss = 想念；错过",
+  ),
+  fillQM(
+    "The soup was so hot that it burned my ____.",
+    "The soup was so hot that it burned my mouth.",
+    "mouth",
+    "“mouth” = 嘴。The soup was so hot that it burned my mouth.",
+  ),
+  fillQM(
+    "In our town, ____ people travel by bus, while only a few own cars.",
+    "In our town, most people travel by bus, while only a few own cars.",
+    "most",
+    "“most” = 大多数。In our town, most people travel by bus, while only a few own cars.",
+  ),
+  chQM("哪个单词的意思是“月”？", ["Tháng", "month", "Ngày", "Tuần"], "month", "“month”的意思是“月”。例句：There are twelve months in a year."),
+  matchQM(
+    [["move", "移动；搬家"], ["movie", "电影（美式）"], ["midnight", "午夜"], ["mile", "英里"]],
+    ["移动；搬家", "英里", "电影（美式）", "午夜"],
+    "move = 移动；搬家 · movie = 电影（美式） · midnight = 午夜 · mile = 英里",
+  ),
+  fillQM(
+    "On ____, I start my English class at 8 AM.",
+    "On Monday, I start my English class at 8 AM.",
+    "Monday",
+    "“Monday” = 星期一。On Monday, I start my English class at 8 AM.",
+  ),
+  chQM("选一个意思是“午夜”的单词完成句子：The party ended at _____.", ["milk", "midnight", "mile", "million"], "midnight", "“midnight”的意思是“午夜”。例句：The party ended at midnight."),
+  chQM("“million”是什么意思？", ["一百万", "一千", "十亿", "一百"], "一百万", "“million”的意思是“一百万”。例句：The city has two million people."),
+  matchQM(
+    [["mile", "英里"], ["milk", "牛奶"], ["million", "一百万"], ["minute", "分钟"]],
+    ["英里", "分钟", "一百万", "牛奶"],
+    "mile = 英里 · milk = 牛奶 · million = 一百万 · minute = 分钟",
+  ),
+  fillQM(
+    "They live in a ____ house with large windows and new technology.",
+    "They live in a modern house with large windows and new technology.",
+    "modern",
+    "“modern” = 现代的。They live in a modern house with large windows and new technology.",
+  ),
+  chQM("“money”是什么意思？", ["房子", "车", "钱", "书"], "钱", "“money”的意思是“钱”。例句：I don't have much money."),
+];
+
+const CEFR_A1_L29_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“money”是什么意思？", ["手表", "钱", "天", "书"], "钱", "“money”的意思是“钱”。例句：I don't have much money."),
+  fillQH(
+    "The train leaves at ____, so we need to hurry to the station.",
+    "The train leaves at midnight, so we need to hurry to the station.",
+    "midnight",
+    "“midnight” = 午夜。The train leaves at midnight, so we need to hurry to the station.",
+  ),
+  chQH("哪个单词的意思是“一百万”？", ["thousand", "million", "billion", "hundred"], "million", "“million”的意思是“一百万”。例句：The city has two million people."),
+  fillQH(
+    "She realised her ____ when she added the numbers a second time.",
+    "She realised her mistake when she added the numbers a second time.",
+    "mistake",
+    "“mistake” = 错误。She realised her mistake when she added the numbers a second time.",
+  ),
+  fillQH(
+    "The new hospital has ____ equipment that was invented only recently.",
+    "The new hospital has modern equipment that was invented only recently.",
+    "modern",
+    "“modern” = 现代的。The new hospital has modern equipment that was invented only recently.",
+  ),
+  chQH("选一个意思是“嘴”的单词完成句子：Open your ____ and say ‘ah’.", ["mouth", "mother", "minute", "milk"], "mouth", "“mouth”的意思是“嘴”。例句：Open your mouth and say ah."),
+  fillQH(
+    "The architect built a small ____ of the house before starting the real construction.",
+    "The architect built a small model of the house before starting the real construction.",
+    "model",
+    "“model” = 模型；模特。The architect built a small model of the house before starting the real construction.",
+  ),
+  chQH("哪个单词的意思是“英里”？", ["minute", "mountain", "mile", "milk"], "mile", "“mile”的意思是“英里”。例句：We walked three miles today."),
+  fillQH(
+    "There are sixty seconds in one ____.",
+    "There are sixty seconds in one minute.",
+    "minute",
+    "“minute” = 分钟。There are sixty seconds in one minute.",
+  ),
+  chQH("哪个单词的意思是“牛奶”？", ["minute", "milk", "million", "move"], "milk", "“milk”的意思是“牛奶”。例句：I drink a glass of milk every morning."),
+];
+
+const CEFR_A1_L29_PRON_EASY: string[] = ["mouse", "modern", "month", "model", "money", "mile", "most"];
+const CEFR_A1_L29_PRON_MEDIUM: string[] = ["morning", "mouth", "model", "Monday", "mistake", "minute", "moment", "mouse"];
+const CEFR_A1_L29_PRON_HARD: string[] = ["minute", "move", "milk", "most", "million", "more", "moment", "mother", "miss", "morning"];
+// 第 29 课发音三档合起来覆盖 19/22 词，漏 midnight、mountain、movie（系原站词表安排、不补编）。
+
+const CEFR_A1_L30_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“next”是什么意思？", ["九", "好的；宜人的", "夜晚；晚上", "下一个的；接下来的"], "下一个的；接下来的", "“next”的意思是“下一个的；接下来的”。例句：The next bus comes at ten."),
+  matchQM(
+    [["must", "必须"], ["my", "我的（置于名词前）"], ["name", "名字"], ["natural", "自然的"]],
+    ["必须", "名字", "自然的", "我的（置于名词前）"],
+    "must = 必须 · my = 我的（置于名词前） · name = 名字 · natural = 自然的",
+  ),
+  fillQM(
+    "I called my ____ because I wanted to ask my mother for help.",
+    "I called my mum because I wanted to ask my mother for help.",
+    "mum",
+    "“mum” = 妈妈（亲昵称呼）。I called my mum because I wanted to ask my mother for help.",
+  ),
+  chQM("“need”是什么意思？", ["需要", "想要", "有", "喜欢"], "需要", "“need”的意思是“需要”。例句：I need some help."),
+  chQM("哪个单词的意思是“新闻”？", ["news", "newspaper", "next", "nice"], "news", "“news”的意思是“新闻”。例句：I watch the news every evening."),
+  matchQM(
+    [["name", "名字"], ["natural", "自然的"], ["near", "靠近"], ["need", "需要"]],
+    ["靠近", "需要", "自然的", "名字"],
+    "name = 名字 · natural = 自然的 · near = 靠近 · need = 需要",
+  ),
+  fillQM(
+    "There were 22 biscuits and 3 were eaten, leaving ____ biscuits.",
+    "There were 22 biscuits and 3 were eaten, leaving nineteen biscuits.",
+    "nineteen",
+    "“nineteen” = 十九。There were 22 biscuits and 3 were eaten, leaving nineteen biscuits.",
+  ),
+  fillQM(
+    "I heard an owl calling outside in the middle of the ____.",
+    "I heard an owl calling outside in the middle of the night.",
+    "night",
+    "“night” = 夜晚；晚上。I heard an owl calling outside in the middle of the night.",
+  ),
+  chQM("选一个意思是“报纸”的单词完成句子：He reads the _____ every morning.", ["next", "nice", "night", "newspaper"], "newspaper", "“newspaper”的意思是“报纸”。例句：He reads the newspaper every morning."),
+  matchQM(
+    [["near", "靠近"], ["need", "需要"], ["negative", "消极的；否定的"], ["neighbour", "邻居"]],
+    ["靠近", "消极的；否定的", "邻居", "需要"],
+    "near = 靠近 · need = 需要 · negative = 消极的；否定的 · neighbour = 邻居",
+  ),
+  fillQM(
+    "The shop assistant was very ____ and helped me with a smile.",
+    "The shop assistant was very nice and helped me with a smile.",
+    "nice",
+    "“nice” = 好的；宜人的。The shop assistant was very nice and helped me with a smile.",
+  ),
+  chQM("选一个意思是“九”的单词完成句子：I have _____ books.", ["nine", "nineteen", "much", "ninety"], "nine", "“nine”的意思是“九”。例句：I have nine books."),
+  // 第 13 题：原站选项显示“我的”，反馈写“我的（置于名词前）”——按本地 WORDS 释义收全称。
+  chQM("“my”是什么意思？", ["靠近", "自然的", "名字", "我的（置于名词前）"], "我的（置于名词前）", "“my”的意思是“我的（置于名词前）”。例句：This is my book."),
+  matchQM(
+    [["museum", "博物馆"], ["music", "音乐"], ["must", "必须"], ["my", "我的（置于名词前）"]],
+    ["音乐", "我的（置于名词前）", "博物馆", "必须"],
+    "museum = 博物馆 · music = 音乐 · must = 必须 · my = 我的（置于名词前）",
+  ),
+  fillQM(
+    "The woman who lives in the house next door is our ____.",
+    "The woman who lives in the house next door is our neighbour.",
+    "neighbour",
+    "“neighbour” = 邻居。The woman who lives in the house next door is our neighbour.",
+  ),
+  chQM("“negative”是什么意思？", ["消极的；否定的", "博物馆", "音乐", "靠近"], "消极的；否定的", "“negative”的意思是“消极的；否定的”。例句：He gave a negative answer."),
+];
+
+const CEFR_A1_L30_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“new”是什么意思？", ["旧的", "新的", "好的", "美的"], "新的", "“new”的意思是“新的”。例句：I bought a new phone."),
+  fillQH(
+    "If you add 18 and 1, the answer is ____.",
+    "If you add 18 and 1, the answer is nineteen.",
+    "nineteen",
+    "“nineteen” = 十九。If you add 18 and 1, the answer is nineteen.",
+  ),
+  chQH("选一个意思是“许多（与不可数名词连用）”的单词完成句子：How ____ is this book?", ["many", "any", "much", "few"], "much", "“much”的意思是“许多（与不可数名词连用）”。例句：How much is this book?"),
+  fillQH(
+    "The teacher counted 8 pupils, then one more arrived, making ____ pupils.",
+    "The teacher counted 8 pupils, then one more arrived, making nine pupils.",
+    "nine",
+    "“nine” = 九。The teacher counted 8 pupils, then one more arrived, making nine pupils.",
+  ),
+  fillQH(
+    "I have ____ been to Australia, not even once in my life.",
+    "I have never been to Australia, not even once in my life.",
+    "never",
+    "“never” = 从不。I have never been to Australia, not even once in my life.",
+  ),
+  chQH("选一个意思是“好的；宜人的”的单词完成句子：You have a _____ smile.", ["nice", "nineteen", "night", "nine"], "nice", "“nice”的意思是“好的；宜人的”。例句：You have a nice smile."),
+  fillQH(
+    "There was a photo of our school on the front page of the local ____.",
+    "There was a photo of our school on the front page of the local newspaper.",
+    "newspaper",
+    "“newspaper” = 报纸。There was a photo of our school on the front page of the local newspaper.",
+  ),
+  chQH("哪个单词的意思是“消极的；否定的”？", ["new", "negative", "neighbour", "never"], "negative", "“negative”的意思是“消极的；否定的”。例句：He gave a negative answer."),
+  // 与中等第 15 题同一句子（原站题库重复出题，照原样保留）。
+  fillQH(
+    "The woman who lives in the house next door is our ____.",
+    "The woman who lives in the house next door is our neighbour.",
+    "neighbour",
+    "“neighbour” = 邻居。The woman who lives in the house next door is our neighbour.",
+  ),
+  // 与中等第 1 题完全相同，含选项顺序（原站题库重复出题，照原样保留）。
+  chQH("“next”是什么意思？", ["夜晚；晚上", "好的；宜人的", "九", "下一个的；接下来的"], "下一个的；接下来的", "“next”的意思是“下一个的；接下来的”。例句：The next bus comes at ten."),
+];
+
+const CEFR_A1_L30_PRON_EASY: string[] = ["news", "much", "my", "nineteen", "nine", "near", "mum"];
+const CEFR_A1_L30_PRON_MEDIUM: string[] = ["nine", "nice", "next", "music", "natural", "nineteen", "ninety", "new"];
+const CEFR_A1_L30_PRON_HARD: string[] = ["near", "must", "name", "new", "need", "nineteen", "natural", "night", "much", "nine"];
+// 第 30 课发音三档合起来覆盖 17/22 词，漏 neighbour、negative、newspaper、museum、never（系原站词表安排、不补编）。
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -9793,12 +10018,19 @@ function applyExtractedCefrA1() {
   const l29 = CEFR_LESSONS.find((s) => s.id === "c-a1-29");
   if (l29) {
     l29.words = CEFR_A1_L29_WORDS.map(ewToWord);
-    l29.blurb = "CEFR A1 第 29 课（原站内容）：22 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l29.blurb = "CEFR A1 第 29 课（原站内容）：22 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l29.extracted = {
       practiceEasy: CEFR_A1_L29_PRACTICE,
+      practiceMedium: CEFR_A1_L29_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L29_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L29_PRON_EASY,
+      pronMedium: CEFR_A1_L29_PRON_MEDIUM,
+      pronHard: CEFR_A1_L29_PRON_HARD,
       dictationWords: ["milk", "movie", "midnight", "moment", "mistake", "mountain", "million", "most", "model", "mile"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -9806,12 +10038,19 @@ function applyExtractedCefrA1() {
   const l30 = CEFR_LESSONS.find((s) => s.id === "c-a1-30");
   if (l30) {
     l30.words = CEFR_A1_L30_WORDS.map(ewToWord);
-    l30.blurb = "CEFR A1 第 30 课（原站内容）：22 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l30.blurb = "CEFR A1 第 30 课（原站内容）：22 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l30.extracted = {
       practiceEasy: CEFR_A1_L30_PRACTICE,
+      practiceMedium: CEFR_A1_L30_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L30_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L30_PRON_EASY,
+      pronMedium: CEFR_A1_L30_PRON_MEDIUM,
+      pronHard: CEFR_A1_L30_PRON_HARD,
       dictationWords: ["nineteen", "newspaper", "much", "nice", "never", "must", "new", "news", "negative", "neighbour"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };

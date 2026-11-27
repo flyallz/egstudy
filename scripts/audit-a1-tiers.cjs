@@ -144,6 +144,19 @@ const EXPECTED_IPA = {
   map: '/mæp/', man: '/mæn/', many: '/ˈmeni/', me: '/miː/',
   March: '/mɑːtʃ/', meeting: '/ˈmiːtɪŋ/', maybe: '/ˈmeɪbi/',
   meal: '/miːl/',
+  mouse: '/maʊs/', modern: '/ˈmɒdn/', month: '/mʌnθ/',
+  model: '/ˈmɒdl/', money: '/ˈmʌni/', mile: '/maɪl/',
+  most: '/məʊst/', morning: '/ˈmɔːnɪŋ/', mouth: '/maʊθ/',
+  Monday: '/ˈmʌndeɪ/', mistake: '/mɪˈsteɪk/', minute: '/ˈmɪnɪt/',
+  moment: '/ˈməʊmənt/', move: '/muːv/', milk: '/mɪlk/',
+  million: '/ˈmɪljən/', more: '/mɔː/', mother: '/ˈmʌðə/',
+  miss: '/mɪs/',
+  news: '/njuːz/', much: '/mʌtʃ/', my: '/maɪ/',
+  nineteen: '/ˌnaɪnˈtiːn/', nine: '/naɪn/', near: '/nɪə/',
+  mum: '/mʌm/', nice: '/naɪs/', next: '/nekst/',
+  music: '/ˈmjuːzɪk/', natural: '/ˈnætʃrəl/', ninety: '/ˈnaɪnti/',
+  new: '/njuː/', must: '/mʌst/', name: '/neɪm/',
+  need: '/niːd/', night: '/naɪt/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -189,7 +202,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26', 'c-a1-27', 'c-a1-28']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26', 'c-a1-27', 'c-a1-28', 'c-a1-29', 'c-a1-30']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
@@ -221,8 +234,9 @@ async function main() {
         if (!EXPECTED_IPA[w]) errors.push(`pron ${key} word ${w} has no brief IPA to cross-check`);
       }
     }
-    // 无越南语字符：新档题目与发音词表
-    const newText = JSON.stringify([ex.practiceMedium, ex.practiceHard, ex.pronEasy, ex.pronMedium, ex.pronHard]);
+    // 无越南语字符：新档题目与发音词表（例外：第 29 课中等第 9 题原站选项 A/C/D 本身就是越南语词
+    // “Tháng / Ngày / Tuần”——原站照原样收录的干扰项，不是翻译漏网；此处先剔除该已知项再检查）
+    const newText = JSON.stringify([ex.practiceMedium, ex.practiceHard, ex.pronEasy, ex.pronMedium, ex.pronHard]).replace(/Tháng|Ngày|Tuần/g, '');
     if (VIETNAMESE.test(newText)) errors.push('Vietnamese characters found in new tier data');
     // 第 1 课中等第 10 题：a 的配对须为正确含义“辅音前”（原站右列误写“元音前”，按反馈解释收录）
     if (id === 'c-a1-1') {
