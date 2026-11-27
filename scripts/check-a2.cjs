@@ -55,16 +55,35 @@ const EXPECTED_IPA = {
   ourselves: '/ɑːˈselvz/', oven: '/ʌvn/', owner: '/əʊnə/',
   pack: '/pæk/', pain: '/peɪn/', painter: '/peɪntə/',
   palace: '/pæləs/', pants: '/pænts/',
+  parking: '/pɑːkɪŋ/', particular: '/pəˈtɪkjələ/', pass: '/pɑːs/',
+  passenger: '/pæsɪndʒə/', patient: '/peɪʃnt/', pattern: '/pætn/',
+  peace: '/piːs/', penny: '/peni/', per: '/pɜː/',
+  'per cent': '/pə ˈsent/', perform: '/pəˈfɔːm/', perhaps: '/pəˈhæps/',
+  permission: '/pəˈmɪʃn/', personality: '/pɜːsəˈnæləti/',
+  pet: '/pet/', petrol: '/petrəl/', physical: '/fɪzɪkl/',
+  physics: '/fɪzɪks/', pick: '/pɪk/', pilot: '/paɪlət/',
+  planet: '/plænət/', plastic: '/plæstɪk/', plate: '/pleɪt/',
+  platform: '/plætfɔːm/', pleased: '/pliːzd/', pocket: '/pɒkɪt/',
+  polite: '/pəˈlaɪt/', pollution: '/pəˈluːʃn/', pop: '/pɒp/',
+  population: '/pɒpjuˈleɪʃn/', position: '/pəˈzɪʃn/',
+  possession: '/pəˈzeʃn/', possibility: '/pɒsəˈbɪləti/',
+  poster: '/pəʊstə/', power: '/paʊə/', predict: '/prɪˈdɪkt/',
+  president: '/prezɪdənt/', prevent: '/prɪˈvent/', print: '/prɪnt/',
+  printer: '/prɪntə/', prison: '/prɪzn/', prize: '/praɪz/',
+  process: '/prəʊses/', produce: '/prəˈdjuːs/',
+  professional: '/prəˈfeʃənl/', professor: '/prəˈfesə/',
 };
 
 const LESSONS = {
-  'c-a2-27': ['normally', 'nervous', 'narrow', 'necessary', 'none', 'network', 'noisy', 'nature', 'normal', 'myself'],
-  'c-a2-28': ['oil', 'nut', 'palace', 'officer', 'onto', 'painter', 'ourselves', 'pack', 'notice', 'oven'],
+  'c-a2-29': ['pilot', 'peace', 'pick', 'patient', 'particular', 'permission', 'petrol', 'per', 'per cent', 'perhaps'],
+  'c-a2-30': ['platform', 'possession', 'printer', 'prevent', 'produce', 'possibility', 'professor', 'president', 'pop', 'pleased'],
 };
 
 function sentenceHasAnswer(sentence, answer) {
   const s = sentence.toLowerCase();
   const a = answer.toLowerCase();
+  // 多词答案（如 per cent）按短语整体匹配，单字词按词元匹配
+  if (a.includes(' ')) return s.includes(a);
   const tokens = s.replace(/[^a-z' ]/g, ' ').split(/\s+/).map((t) => t.replace(/^'+|'+$/g, ''));
   const forms = [a, a + 's', a + 'es', a + 'd', a + 'ed'];
   return forms.some((f) => tokens.includes(f));

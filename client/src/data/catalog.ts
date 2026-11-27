@@ -11517,6 +11517,126 @@ if (a2l28) {
   };
 }
 
+// CEFR A2 第 29、30 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课练习均一次通过，未重做）。词集与本地文件完全一致：
+// 第 29、30 课各 23 词。音标按原站改 23 处（原站为准）：第 29 课 13 处（personality /ˌpɜːsəˈnæləti/ →
+// /pɜːsəˈnæləti/ 去次重音 ˌ；petrol /ˈpetrəl/ → /petrəl/、penny /ˈpeni/ → /peni/、patient /ˈpeɪʃnt/ →
+// /peɪʃnt/、parking /ˈpɑːkɪŋ/ → /pɑːkɪŋ/、physical /ˈfɪzɪkl/ → /fɪzɪkl/、pilot /ˈpaɪlət/ → /paɪlət/、
+// physics /ˈfɪzɪks/ → /fɪzɪks/、plastic /ˈplæstɪk/ → /plæstɪk/、pattern /ˈpætn/ → /pætn/、passenger
+// /ˈpæsɪndʒə/ → /pæsɪndʒə/ 去 ˈ；planet /ˈplænɪt/ → /plænət/，/ɪ/ → /ə/；per /pə/ → /pɜː/，元音不同；
+// petrol 的无重音写法已用放大截图核实）、第 30 课 10 处（possibility /ˌpɒsəˈbɪləti/ → /pɒsəˈbɪləti/、
+// population /ˌpɒpjuˈleɪʃn/ → /pɒpjuˈleɪʃn/ 去次重音 ˌ；printer /ˈprɪntə/ → /prɪntə/、platform
+// /ˈplætfɔːm/ → /plætfɔːm/、president /ˈprezɪdənt/ → /prezɪdənt/、pocket /ˈpɒkɪt/ → /pɒkɪt/、poster
+// /ˈpəʊstə/ → /pəʊstə/、process /ˈprəʊses/ → /prəʊses/、prison /ˈprɪzn/ → /prɪzn/、power /ˈpaʊə/ →
+// /paʊə/ 去 ˈ；其中 power 一处是核对脚本跑出后才补上的，人工比对时漏了）。例句改 2 处
+// （原站为准）：第 29 课 plate 例 2 “She washed the plates after dinner.” → “She washed the plate after
+// dinner.”（单数）；pick 例 1 “She picked flowers in the garden.” → “She picks flowers in the garden.”
+// （现在时；练习反馈例句用的是 picked，与卡片例句不同，解释仍用卡片例句）。简单练习开场说明本轮写
+// “16 道题，答对 60% 得 1★”（第 23–24 课也是 60%，第 25–26 课写 80%，原站显示不一致，站内简单档通过
+// 仍按 80%）。第 29 课听写 9/10（pick 超时：首次播放转写出一段无关长句、重听时未再播出音频），未重做，
+// 词表照首次播放顺序收录；第 30 课听写 10/10。print 卡背面另有一道填词小测（写出意思是“in”的英文词），
+// 未填写、只记录了卡片内容。听写直接链接打开的是路线图上的听写对话框，未被重定向。原站路线图现为 A2
+// 30/40 课、81/400 星。第 31 课未动。
+const CEFR_A2_L29_PRACTICE: QuizQuestion[] = [
+  tfQ("“pet”的意思是“宠物”，对还是错？", "对", "“pet”的意思是“宠物”。"),
+  chQ("哪个单词的意思是“和平；宁静”？", ["per cent", "penny", "peace", "per"], "peace", "“peace”的意思是“和平；宁静”。例句：The country has lived in peace for years."),
+  matchQ(
+    [["plate", "盘子；碟子"], ["parking", "停车；停车位"], ["particular", "特定的；特别的"], ["pass", "通过（考试）；递给；经过"]],
+    ["通过（考试）；递给；经过", "盘子；碟子", "停车；停车位", "特定的；特别的"],
+    "plate = 盘子；碟子 · parking = 停车；停车位 · particular = 特定的；特别的 · pass = 通过（考试）；递给；经过",
+  ),
+  chQ("“penny”是什么意思？", ["便士；一分钱", "表演；执行", "百分之……；百分比", "每；每一"], "便士；一分钱", "“penny”的意思是“便士；一分钱”。例句：A penny is the smallest British coin."),
+  tfQ("“pilot”的意思是“盘子；碟子”，对还是错？", "错", "“pilot”的意思是“飞行员”。“盘子；碟子”是“plate”的意思。"),
+  chQ("选一个意思是“行星”的单词完成句子：Mars is the fourth _____ from the Sun.", ["plate", "plastic", "planet", "parking"], "planet", "“planet”的意思是“行星”。例句：Mars is the fourth planet from the Sun."),
+  chQ("“particular”是什么意思？", ["乘客；旅客", "特定的；特别的", "病人；患者", "通过（考试）；递给；经过"], "特定的；特别的", "“particular”的意思是“特定的；特别的”。例句：Is there a particular book you want?"),
+  fillQ(
+    "Half of the class is fifty _____ of the students.",
+    "Half of the class is fifty per cent of the students.",
+    "per cent",
+    "“per cent” = 百分之……；百分比。Half of the class is fifty per cent of the students.",
+  ),
+  tfQ("“permission”的意思是“许可；准许”，对还是错？", "对", "“permission”的意思是“许可；准许”。"),
+  chQ("“pick”是什么意思？", ["采摘；挑选；拾起", "塑料", "飞行员", "行星"], "采摘；挑选；拾起", "“pick”的意思是“采摘；挑选；拾起”。例句：She picks flowers in the garden."),
+  matchQ(
+    [["per", "每；每一"], ["per cent", "百分之……；百分比"], ["perform", "表演；执行"], ["perhaps", "也许；可能"]],
+    ["表演；执行", "百分之……；百分比", "也许；可能", "每；每一"],
+    "per = 每；每一 · per cent = 百分之……；百分比 · perform = 表演；执行 · perhaps = 也许；可能",
+  ),
+  chQ("选一个意思是“汽油”的单词完成句子：The car needs _____.", ["physics", "pick", "physical", "petrol"], "petrol", "“petrol”的意思是“汽油”。例句：The car needs petrol."),
+  tfQ("“pass”的意思是“通过（考试）；递给；经过”，对还是错？", "对", "“pass”的意思是“通过（考试）；递给；经过”。"),
+  chQ("哪个单词的意思是“塑料”？", ["plastic", "particular", "parking", "plate"], "plastic", "“plastic”的意思是“塑料”。例句：The bottle is made of plastic."),
+  chQ("选一个意思是“性格；个性”的单词完成句子：He has a warm _____.", ["physical", "personality", "petrol", "pet"], "personality", "“personality”的意思是“性格；个性”。例句：He has a warm personality."),
+  fillQ(
+    "Every ____ on the plane had to fasten a seat belt.",
+    "Every passenger on the plane had to fasten a seat belt.",
+    "passenger",
+    "“passenger” = 乘客；旅客。Every passenger on the plane had to fasten a seat belt.",
+  ),
+];
+
+const a2l29 = CEFR_LESSONS.find((s) => s.id === "c-a2-29");
+if (a2l29) {
+  a2l29.blurb = "CEFR A2 第 29 课（原站内容）：23 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l29.extracted = {
+    practiceEasy: CEFR_A2_L29_PRACTICE,
+    dictationWords: ["pilot", "peace", "pick", "patient", "particular", "permission", "petrol", "per", "per cent", "perhaps"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L30_PRACTICE: QuizQuestion[] = [
+  tfQ("“possibility”的意思是“可能性”，对还是错？", "对", "“possibility”的意思是“可能性”。"),
+  chQ("哪个单词的意思是“专业的；职业的”？", ["pleased", "platform", "professor", "professional"], "professional", "“professional”的意思是“专业的；职业的”。例句：She is a professional dancer."),
+  matchQ(
+    [["pollution", "污染"], ["pop", "流行音乐"], ["population", "人口；人口数量"], ["position", "位置；职位"]],
+    ["污染", "人口；人口数量", "位置；职位", "流行音乐"],
+    "pollution = 污染 · pop = 流行音乐 · population = 人口；人口数量 · position = 位置；职位",
+  ),
+  chQ("“position”是什么意思？", ["可能性", "位置；职位", "所有物；财产", "海报；招贴画"], "位置；职位", "“position”的意思是“位置；职位”。例句：Mark your position on the map."),
+  tfQ("“possession”的意思是“所有物；财产”，对还是错？", "对", "“possession”的意思是“所有物；财产”。"),
+  chQ("选一个意思是“阻止；预防”的单词完成句子：Wash your hands to _____ illness.", ["prevent", "prison", "printer", "print"], "prevent", "“prevent”的意思是“阻止；预防”。例句：Wash your hands to prevent illness."),
+  chQ("“platform”是什么意思？", ["站台；平台；讲台", "衣袋；口袋", "有礼貌的", "高兴的；满意的"], "站台；平台；讲台", "“platform”的意思是“站台；平台；讲台”。例句：The train leaves from platform four."),
+  fillQ(
+    "She put a colourful _____ on her bedroom wall showing her favourite band.",
+    "She put a colourful poster on her bedroom wall showing her favourite band.",
+    "poster",
+    "“poster” = 海报；招贴画。She put a colourful poster on her bedroom wall showing her favourite band.",
+  ),
+  tfQ("“population”的意思是“可能性”，对还是错？", "错", "“population”的意思是“人口；人口数量”。“可能性”是“possibility”的意思。"),
+  chQ("“pop”是什么意思？", ["所有物；财产", "流行音乐", "位置；职位", "人口；人口数量"], "流行音乐", "“pop”的意思是“流行音乐”。例句：She listens to pop all day."),
+  matchQ(
+    [["produce", "生产；产生"], ["professional", "专业的；职业的"], ["professor", "教授"], ["platform", "站台；平台；讲台"]],
+    ["教授", "生产；产生", "站台；平台；讲台", "专业的；职业的"],
+    "produce = 生产；产生 · professional = 专业的；职业的 · professor = 教授 · platform = 站台；平台；讲台",
+  ),
+  chQ("选一个意思是“电力；力量；权力”的单词完成句子：The storm cut off the _____.", ["president", "predict", "power", "prevent"], "power", "“power”的意思是“电力；力量；权力”。例句：The storm cut off the power."),
+  tfQ("“president”的意思是“打印机”，对还是错？", "错", "“president”的意思是“总统；主席；会长”。“打印机”是“printer”的意思。"),
+  chQ("哪个单词的意思是“过程；流程”？", ["professional", "professor", "produce", "process"], "process", "“process”的意思是“过程；流程”。例句：Learning is a slow process."),
+  chQ("选一个意思是“奖品；奖项”的单词完成句子：She won first _____ in the contest.", ["produce", "prize", "professional", "process"], "prize", "“prize”的意思是“奖品；奖项”。例句：She won first prize in the contest."),
+  fillQ(
+    "The university _____ taught advanced mathematics to her students.",
+    "The university professor taught advanced mathematics to her students.",
+    "professor",
+    "“professor” = 教授。The university professor taught advanced mathematics to her students.",
+  ),
+];
+
+const a2l30 = CEFR_LESSONS.find((s) => s.id === "c-a2-30");
+if (a2l30) {
+  a2l30.blurb = "CEFR A2 第 30 课（原站内容）：23 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l30.extracted = {
+    practiceEasy: CEFR_A2_L30_PRACTICE,
+    dictationWords: ["platform", "possession", "printer", "prevent", "produce", "possibility", "professor", "president", "pop", "pleased"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;
