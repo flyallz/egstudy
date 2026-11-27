@@ -9542,6 +9542,114 @@ if (a2l14) {
   };
 }
 
+// CEFR A2 第 15、16 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；第 15 课第一遍 16/16 未被网站保存、重做才记入，
+// 只收第一遍，重做题不收录）。词卡音标按原站改 18 处（原站为准）：第 15 课首音节重读又不标 ˈ
+// （double、drawing、drama、distance、driving、document），与第 13–14 课相反——原站各课并不一致，
+// 按每课实测收录，不套用任何一课的规律；第 16 课 electricity 的次重音 ˌ 原站有显示，照录。
+// 两处例句按原站改时态（原站卡片背面遮住目标词，简报按越南语译文还原为现在时）：earn 例 2
+// “He earned everyone's respect.” → “He earns everyone's respect.”、employ 例 2
+// “They employed her as a translator.” → “They employ her as a translator.”。
+const CEFR_A2_L15_PRACTICE: QuizQuestion[] = [
+  tfQ("“discussion”的意思是“讨论；商议”，对还是错？", "对", "“discussion”的意思是“讨论；商议”。"),
+  chQ("哪个单词的意思是“离婚的”？", ["divorced", "double", "document", "download"], "divorced", "“divorced”的意思是“离婚的”。例句：Her parents are divorced."),
+  matchQ(
+    [["discovery", "发现；发现的事物"], ["discussion", "讨论；商议"], ["disease", "疾病；病症"], ["distance", "距离；间距"]],
+    ["讨论；商议", "疾病；病症", "发现；发现的事物", "距离；间距"],
+    "discovery = 发现；发现的事物 · discussion = 讨论；商议 · disease = 疾病；病症 · distance = 距离；间距",
+  ),
+  chQ("“double”是什么意思？", ["双的；两倍的", "下载", "画作；绘画", "戏剧；风波"], "双的；两倍的", "“double”的意思是“双的；两倍的”。例句：We booked a double room."),
+  tfQ("“document”的意思是“戏剧；风波”，对还是错？", "错", "“document”的意思是“文件；文档”。“戏剧；风波”是“drama”的意思。"),
+  chQ("哪个单词的意思是“挣得；赢得”？", ["earn", "earth", "easily", "discovery"], "earn", "“earn”的意思是“挣得；赢得”。例句：She earns a good salary."),
+  chQ("“dry”是什么意思？", ["地球；土壤", "容易地；轻松地", "干的；干燥的", "挣得；赢得"], "干的；干燥的", "“dry”的意思是“干的；干燥的”。例句：The towel is dry now."),
+  fillQ(
+    "His ___ is to become a pilot and travel around the world.",
+    "His dream is to become a pilot and travel around the world.",
+    "dream",
+    "“dream” = 梦；梦想。His dream is to become a pilot and travel around the world.",
+  ),
+  tfQ("“earth”的意思是“讨论；商议”，对还是错？", "错", "“earth”的意思是“地球；土壤”。“讨论；商议”是“discussion”的意思。"),
+  chQ("“download”是什么意思？", ["下载", "画作；绘画", "梦；梦想", "戏剧；风波"], "下载", "“download”的意思是“下载”。例句：I downloaded the song last night."),
+  matchQ(
+    [["driving", "驾驶；开车"], ["drop", "使落下；下降"], ["drug", "药物；毒品"], ["dry", "干的；干燥的"]],
+    ["使落下；下降", "干的；干燥的", "药物；毒品", "驾驶；开车"],
+    "driving = 驾驶；开车 · drop = 使落下；下降 · drug = 药物；毒品 · dry = 干的；干燥的",
+  ),
+  chQ("哪个单词的意思是“使落下；下降”？", ["drug", "drop", "dry", "earn"], "drop", "“drop”的意思是“使落下；下降”。例句：I dropped my phone on the floor."),
+  tfQ("“distance”的意思是“距离；间距”，对还是错？", "对", "“distance”的意思是“距离；间距”。"),
+  chQ("哪个单词的意思是“疾病；病症”？", ["document", "distance", "disease", "divorced"], "disease", "“disease”的意思是“疾病；病症”。例句：Heart disease is a serious problem."),
+  chQ("选一个意思是“容易地；轻松地”的单词完成句子：She passed the test _____.", ["easily", "disease", "discussion", "discovery"], "easily", "“easily”的意思是“容易地；轻松地”。例句：She passed the test easily."),
+  fillQ(
+    "I enjoy watching ___ because its serious stories make me think.",
+    "I enjoy watching drama because its serious stories make me think.",
+    "drama",
+    "“drama” = 戏剧；风波。I enjoy watching drama because its serious stories make me think.",
+  ),
+];
+
+const a2l15 = CEFR_LESSONS.find((s) => s.id === "c-a2-15");
+if (a2l15) {
+  a2l15.blurb = "CEFR A2 第 15 课（原站内容）：18 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l15.extracted = {
+    practiceEasy: CEFR_A2_L15_PRACTICE,
+    dictationWords: ["drug", "divorced", "drawing", "earth", "easily", "discovery", "distance", "dream", "document", "drama"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L16_PRACTICE: QuizQuestion[] = [
+  tfQ("“empty”的意思是“空的；无人占用的”，对还是错？", "对", "“empty”的意思是“空的；无人占用的”。"),
+  chQ("哪个单词的意思是“影响；效果”？", ["effect", "electric", "either", "electrical"], "effect", "“effect”的意思是“影响；效果”。例句：The medicine had a quick effect."),
+  matchQ(
+    [["environment", "环境；周围条件"], ["education", "教育；受教育程度"], ["effect", "影响；效果"], ["either", "两者中的任意一个；也不"]],
+    ["两者中的任意一个；也不", "教育；受教育程度", "影响；效果", "环境；周围条件"],
+    "environment = 环境；周围条件 · education = 教育；受教育程度 · effect = 影响；效果 · either = 两者中的任意一个；也不",
+  ),
+  chQ("“employer”是什么意思？", ["空的；无人占用的", "结局；结尾", "雇主；用人单位", "能量；精力"], "雇主；用人单位", "“employer”的意思是“雇主；用人单位”。例句：My employer pays for my travel."),
+  tfQ("“engineer”的意思是“工程师”，对还是错？", "对", "“engineer”的意思是“工程师”。"),
+  chQ("选一个意思是“电的；与电有关的”的单词完成句子：There is an _____ fault in the house.", ["electrical", "employ", "electricity", "electronic"], "electrical", "“electrical”的意思是“电的；与电有关的”。例句：There is an electrical fault in the house."),
+  chQ("“enormous”是什么意思？", ["环境；周围条件", "进入；输入（信息）", "巨大的；庞大的", "教育；受教育程度"], "巨大的；庞大的", "“enormous”的意思是“巨大的；庞大的”。例句：They live in an enormous house."),
+  fillQ(
+    "Please ___ your password before opening the account.",
+    "Please enter your password before opening the account.",
+    "enter",
+    "“enter” = 进入；输入（信息）。Please enter your password before opening the account.",
+  ),
+  tfQ("“education”的意思是“教育；受教育程度”，对还是错？", "对", "“education”的意思是“教育；受教育程度”。"),
+  chQ("“employee”是什么意思？", ["雇员；员工", "空的；无人占用的", "结局；结尾", "雇主；用人单位"], "雇员；员工", "“employee”的意思是“雇员；员工”。例句：The company has ten new employees."),
+  matchQ(
+    [["energy", "能量；精力"], ["engine", "发动机；引擎"], ["engineer", "工程师"], ["enormous", "巨大的；庞大的"]],
+    ["工程师", "巨大的；庞大的", "发动机；引擎", "能量；精力"],
+    "energy = 能量；精力 · engine = 发动机；引擎 · engineer = 工程师 · enormous = 巨大的；庞大的",
+  ),
+  chQ("选一个意思是“结局；结尾”的单词完成句子：The film has a happy _____.", ["energy", "engineer", "engine", "ending"], "ending", "“ending”的意思是“结局；结尾”。例句：The film has a happy ending."),
+  tfQ("“either”的意思是“电；电力”，对还是错？", "错", "“either”的意思是“两者中的任意一个；也不”。“电；电力”是“electricity”的意思。"),
+  chQ("哪个单词的意思是“用电的；电动的”？", ["electric", "electronic", "electrical", "electricity"], "electric", "“electric”的意思是“用电的；电动的”。例句：They bought an electric car."),
+  chQ("哪个单词的意思是“雇用；聘请”？", ["employee", "employer", "employ", "empty"], "employ", "“employ”的意思是“雇用；聘请”。例句：The factory employs five hundred people."),
+  fillQ(
+    "The car would not start because its ___ had stopped working.",
+    "The car would not start because its engine had stopped working.",
+    "engine",
+    "“engine” = 发动机；引擎。The car would not start because its engine had stopped working.",
+  ),
+];
+
+const a2l16 = CEFR_LESSONS.find((s) => s.id === "c-a2-16");
+if (a2l16) {
+  a2l16.blurb = "CEFR A2 第 16 课（原站内容）：18 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l16.extracted = {
+    practiceEasy: CEFR_A2_L16_PRACTICE,
+    dictationWords: ["environment", "either", "enormous", "effect", "ending", "engineer", "electric", "energy", "employer", "electrical"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;
