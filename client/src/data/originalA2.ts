@@ -1,4 +1,4 @@
-// A2 第 1–40 课：词条、词性、英文例句按原站 CSV 核对；课次边界按原站每课词数重排；第 1–2 课音标与例句已按原站卡片正面逐张核对（2026-11-28），第 3–8 课音标按原站词库逐张核对，第 9–40 课音标待核。
+// A2 第 1–40 课：词条、词性、英文例句按原站 CSV 核对；课次边界按原站每课词数重排；第 1–10 课音标已按原站卡片正面逐张核对（2026-11-28），第 11–40 课音标待核。
 // 释义与用法译自原站越南语字段。原站学卡顺序每次进入会重排，故这里按词库顺序存储。
 export type OriginalA2Word = [string, string, string, string, string, string, string];
 
@@ -135,44 +135,44 @@ export const A2_EIGHTH_LESSON: OriginalA2Word[] = [
   ["cash", "/kæʃ/", "名词", "现金", "不可数名词；pay in cash = 用现金支付", "I paid in cash.", "Do you have any cash with you?"],
   ["castle", "/kɑːsl/", "名词", "城堡", "可数名词；字母 t 不发音", "We visited an old castle in Scotland.", "The castle stands on a hill."],
 ];
-// 第 9 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 9 课：2026-11-28 原站逐张核对——词集一致；celebrate、certain、certainly、charity、chemistry 音标无重音符（词库有，照原站改）；其余 10 词音标与词库一致（character 的 ˈ 在首音节，原站保留）。
 export const A2_NINTH_LESSON: OriginalA2Word[] = [
   ["catch", "/kætʃ/", "动词", "接住；抓住；赶上（车等）", "不规则动词：catch–caught–caught；catch a train = 赶上火车", "He caught the ball with one hand.", "I need to catch the seven o'clock train."],
   ["cause", "/kɔːz/", "动词", "导致；引起", "及物动词；cause a problem / an accident = 引起问题／事故", "Heavy rain caused the flood.", "Smoking causes serious illness."],
-  ["celebrate", "/ˈselɪbreɪt/", "动词", "庆祝；纪念", "celebrate a birthday / a victory = 庆祝生日／胜利", "We celebrated her birthday at home.", "The city celebrates its founding every year."],
+  ["celebrate", "/seləbreɪt/", "动词", "庆祝；纪念", "celebrate a birthday / a victory = 庆祝生日／胜利", "We celebrated her birthday at home.", "The city celebrates its founding every year."],
   ["celebrity", "/səˈlebrəti/", "名词", "名人；知名人士", "可数名词；复数为 celebrities", "A celebrity opened the new shop.", "She became a celebrity after the film."],
-  ["certain", "/ˈsɜːtn/", "形容词", "确信的；某个特定的", "be certain that = 确信……；a certain person = 某个人", "I am certain that he will come.", "A certain student asked about it."],
-  ["certainly", "/ˈsɜːtnli/", "副词", "当然；肯定", "副词，也可用于礼貌地表示同意", "She is certainly the best player.", "Certainly, I will help you."],
+  ["certain", "/sɜːtn/", "形容词", "确信的；某个特定的", "be certain that = 确信……；a certain person = 某个人", "I am certain that he will come.", "A certain student asked about it."],
+  ["certainly", "/sɜːtnli/", "副词", "当然；肯定", "副词，也可用于礼貌地表示同意", "She is certainly the best player.", "Certainly, I will help you."],
   ["chance", "/tʃɑːns/", "名词", "机会；可能性", "可数名词；have a chance to do something = 有机会做某事", "This is your last chance.", "There is a good chance of rain."],
   ["character", "/ˈkærəktə/", "名词", "人物；角色；性格", "可数名词；可指故事人物或人的性格", "My favourite character dies in the book.", "She has a strong character."],
-  ["charity", "/ˈtʃærəti/", "名词", "慈善机构；慈善事业", "名词；指慈善机构时复数为 charities", "The money went to a children's charity.", "They collect clothes for charity."],
+  ["charity", "/tʃærəti/", "名词", "慈善机构；慈善事业", "名词；指慈善机构时复数为 charities", "The money went to a children's charity.", "They collect clothes for charity."],
   ["chat", "/tʃæt/", "动词", "聊天；闲谈", "chat with somebody about something = 与某人聊某事", "We chatted for an hour.", "She chats online with her cousins."],
   ["chef", "/ʃef/", "名词", "厨师；主厨", "指专业厨师；发音为 /ʃef/", "The chef cooked a special dish for us.", "He trained as a chef in Paris."],
-  ["chemistry", "/ˈkemɪstri/", "名词", "化学", "学科名，不可数", "Chemistry is harder than biology for me.", "We did an experiment in chemistry class."],
+  ["chemistry", "/kemɪstri/", "名词", "化学", "学科名，不可数", "Chemistry is harder than biology for me.", "We did an experiment in chemistry class."],
   ["chip", "/tʃɪp/", "名词", "薯条；芯片", "可数名词；fish and chips = 英式炸鱼薯条", "We had fish and chips for dinner.", "The phone has a very small chip inside."],
   ["choice", "/tʃɔɪs/", "名词", "选择；选择权", "make a choice = 做选择；have no choice = 别无选择", "You have to make a choice now.", "We had no choice but to wait."],
   ["church", "/tʃɜːtʃ/", "名词", "教堂", "可数名词；go to church = 去教堂做礼拜", "The old church is near the square.", "They go to church on Sunday."],
 ];
-// 第 10 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 10 课：2026-11-28 原站逐张核对——词集一致；cigarette（次重音 ˌ 不标）、circle、classical、clearly、clever、climate、clothing、colleague、column 音标无重音符（词库有，照原站改）；其余 7 词音标与词库一致（collect 的 ˈ 在第二音节，原站保留）。
 export const A2_TENTH_LESSON: OriginalA2Word[] = [
-  ["cigarette", "/ˌsɪɡəˈret/", "名词", "一支香烟；卷烟", "可数名词；复数为 cigarettes", "He smokes ten cigarettes a day.", "She put out her cigarette."],
-  ["circle", "/ˈsɜːkl/", "名词", "圆；圆圈", "可数名词；sit in a circle = 围坐成一圈", "Draw a circle on the paper.", "The children sat in a circle."],
-  ["classical", "/ˈklæsɪkl/", "形容词", "古典的；经典的", "classical music = 古典音乐", "She listens to classical music.", "He studies classical literature."],
+  ["cigarette", "/sɪɡəˈret/", "名词", "一支香烟；卷烟", "可数名词；复数为 cigarettes", "He smokes ten cigarettes a day.", "She put out her cigarette."],
+  ["circle", "/sɜːkl/", "名词", "圆；圆圈", "可数名词；sit in a circle = 围坐成一圈", "Draw a circle on the paper.", "The children sat in a circle."],
+  ["classical", "/klæsɪkl/", "形容词", "古典的；经典的", "classical music = 古典音乐", "She listens to classical music.", "He studies classical literature."],
   ["clear", "/klɪə/", "形容词", "清楚的；清澈的", "make something clear = 把某事讲清楚", "The instructions are clear.", "The water in the lake is clear."],
-  ["clearly", "/ˈklɪəli/", "副词", "清楚地；显然", "clear 的副词形式", "Please speak more clearly.", "He clearly did not understand."],
-  ["clever", "/ˈklevə/", "形容词", "聪明的；机灵的", "英式英语较常用，近义词为 smart", "She is clever at solving puzzles.", "That was a clever answer."],
-  ["climate", "/ˈklaɪmət/", "名词", "气候", "气候指一地长期天气状况，区别于每天的 weather", "The climate here is hot and wet.", "Climate change affects farming."],
+  ["clearly", "/klɪəli/", "副词", "清楚地；显然", "clear 的副词形式", "Please speak more clearly.", "He clearly did not understand."],
+  ["clever", "/klevə/", "形容词", "聪明的；机灵的", "英式英语较常用，近义词为 smart", "She is clever at solving puzzles.", "That was a clever answer."],
+  ["climate", "/klaɪmət/", "名词", "气候", "气候指一地长期天气状况，区别于每天的 weather", "The climate here is hot and wet.", "Climate change affects farming."],
   ["closed", "/kləʊzd/", "形容词", "关闭的；歇业的", "与 open 相反", "The shop is closed on Mondays.", "Keep the door closed."],
-  ["clothing", "/ˈkləʊðɪŋ/", "名词", "衣物；服装（统称）", "不可数名词；比 clothes 更正式", "Bring warm clothing for the trip.", "The shop sells children's clothing."],
+  ["clothing", "/kləʊðɪŋ/", "名词", "衣物；服装（统称）", "不可数名词；比 clothes 更正式", "Bring warm clothing for the trip.", "The shop sells children's clothing."],
   ["cloud", "/klaʊd/", "名词", "云；云朵", "可数名词；复数为 clouds", "There is not a cloud in the sky.", "Dark clouds mean rain is coming."],
   ["coach", "/kəʊtʃ/", "名词", "教练；长途客车", "可数名词；依上下文表示人或交通工具", "The coach trains the team every day.", "We took a coach to the airport."],
   ["coast", "/kəʊst/", "名词", "海岸；沿海地区", "可数名词；on the coast = 在海岸边", "They live on the east coast.", "We drove along the coast."],
   ["code", "/kəʊd/", "名词", "代码；密码；编码", "可数名词；postal code = 邮政编码", "Enter your code to open the door.", "Write the postal code on the letter."],
-  ["colleague", "/ˈkɒliːɡ/", "名词", "同事", "指在同一单位工作的人", "My colleague helped me finish the report.", "She invited her colleagues to dinner."],
+  ["colleague", "/kɒliːɡ/", "名词", "同事", "指在同一单位工作的人", "My colleague helped me finish the report.", "She invited her colleagues to dinner."],
   ["collect", "/kəˈlekt/", "动词", "收集；收藏；接（人）", "collect stamps = 集邮；collect a child from school = 去学校接孩子", "He collects old coins.", "I collect my son from school at four."],
-  ["column", "/ˈkɒləm/", "名词", "栏；列；柱子；专栏", "可数名词；可指表格的一列或报刊专栏", "Write the numbers in the first column.", "She writes a weekly column for the paper."],
+  ["column", "/kɒləm/", "名词", "栏；列；柱子；专栏", "可数名词；可指表格的一列或报刊专栏", "Write the numbers in the first column.", "She writes a weekly column for the paper."],
 ];
-// 第 11 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 11 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_ELEVENTH_LESSON: OriginalA2Word[] = [
   ["comedy", "/ˈkɒmədi/", "名词", "喜剧；喜剧作品", "名词；作喜剧作品时可数，复数为 comedies", "We watched a comedy last night.", "He prefers comedy to horror."],
   ["comfortable", "/ˈkʌmftəbl/", "形容词", "舒适的；自在的", "可形容椅子、床、衣物，也可描述人的感觉", "This chair is very comfortable.", "I feel comfortable in this class."],
@@ -191,7 +191,7 @@ export const A2_ELEVENTH_LESSON: OriginalA2Word[] = [
   ["contain", "/kənˈteɪn/", "动词", "含有；装有", "通常不用于进行时", "This drink contains a lot of sugar.", "The box contains old photos."],
   ["context", "/ˈkɒntekst/", "名词", "语境；背景", "in context = 放在上下文中", "Guess the meaning from the context.", "The quote makes sense in context."],
 ];
-// 第 12 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 12 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWELFTH_LESSON: OriginalA2Word[] = [
   ["continent", "/ˈkɒntɪnənt/", "名词", "洲；大陆", "可数名词；世界有七大洲", "Africa is a large continent.", "She has visited four continents."],
   ["continue", "/kənˈtɪnjuː/", "动词", "继续；持续", "后可接 to do 或 V-ing", "The rain continued all day.", "He continued working after dinner."],
@@ -211,7 +211,7 @@ export const A2_TWELFTH_LESSON: OriginalA2Word[] = [
   ["crowd", "/kraʊd/", "名词", "人群；一群人", "可数名词；a crowd = 一群人", "A crowd gathered outside the stadium.", "He disappeared into the crowd."],
   ["crowded", "/ˈkraʊdɪd/", "形容词", "拥挤的；人多的", "描述场所或交通工具里人很多", "The bus was crowded this morning.", "I avoid crowded places."],
 ];
-// 第 13 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 13 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTEENTH_LESSON: OriginalA2Word[] = [
   ["cry", "/kraɪ/", "动词", "哭；大声喊叫", "cry about something = 因某事哭泣", "The baby cried all night.", "She cried when she heard the news."],
   ["cupboard", "/ˈkʌbəd/", "名词", "橱柜；储物柜", "可数名词；字母 p 不发音", "The plates are in the cupboard.", "She opened the kitchen cupboard."],
@@ -231,7 +231,7 @@ export const A2_THIRTEENTH_LESSON: OriginalA2Word[] = [
   ["department", "/dɪˈpɑːtmənt/", "名词", "部门；院系", "可数名词；department store = 百货商店", "She works in the sales department.", "The history department is on the first floor."],
   ["depend", "/dɪˈpend/", "动词", "取决于；依靠", "depend on something/somebody = 取决于某事／依靠某人", "The price depends on the size.", "You can depend on her."],
 ];
-// 第 14 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 14 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_FOURTEENTH_LESSON: OriginalA2Word[] = [
   ["desert", "/ˈdezət/", "名词", "沙漠", "可数名词；重音在第一个音节，区别于 dessert", "The Sahara is the largest hot desert.", "Few plants grow in the desert."],
   ["designer", "/dɪˈzaɪnə/", "名词", "设计师", "指从事设计工作的人", "She is a fashion designer.", "The designer chose a simple shape."],
@@ -251,7 +251,7 @@ export const A2_FOURTEENTH_LESSON: OriginalA2Word[] = [
   ["disaster", "/dɪˈzɑːstə/", "名词", "灾难；惨败", "可数名词；natural disaster = 自然灾害", "The flood was a disaster for the village.", "The party was a complete disaster."],
   ["discover", "/dɪˈskʌvə/", "动词", "发现；查明", "discover a place/the truth = 发现一个地方／查明真相", "Scientists discovered a new planet.", "She discovered that he had lied."],
 ];
-// 第 15 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 15 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_FIFTEENTH_LESSON: OriginalA2Word[] = [
   ["discovery", "/dɪˈskʌvəri/", "名词", "发现；发现的事物", "名词；复数为 discoveries", "The discovery changed medicine.", "They made an important discovery."],
   ["discussion", "/dɪˈskʌʃn/", "名词", "讨论；商议", "可数名词；have a discussion about something = 讨论某事", "We had a long discussion about the plan.", "The discussion lasted two hours."],
@@ -272,7 +272,7 @@ export const A2_FIFTEENTH_LESSON: OriginalA2Word[] = [
   ["earth", "/ɜːθ/", "名词", "地球；土壤", "表示行星时通常写作 Earth", "The Earth goes around the Sun.", "Plant the seeds in soft earth."],
   ["easily", "/ˈiːzɪli/", "副词", "容易地；轻松地", "easy 的副词形式", "She passed the test easily.", "This bag opens easily."],
 ];
-// 第 16 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 16 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_SIXTEENTH_LESSON: OriginalA2Word[] = [
   ["education", "/ˌedʒuˈkeɪʃn/", "名词", "教育；受教育程度", "通常不可数；a good education = 良好的教育", "Education should be free for children.", "She had a good education."],
   ["effect", "/ɪˈfekt/", "名词", "影响；效果", "have an effect on something = 对某事有影响；affect 是动词", "The medicine had a quick effect.", "Noise has a bad effect on sleep."],
@@ -293,7 +293,7 @@ export const A2_SIXTEENTH_LESSON: OriginalA2Word[] = [
   ["enter", "/ˈentə/", "动词", "进入；输入（信息）", "enter a room = 进入房间，不说 enter into a room", "Please knock before you enter the office.", "Enter your name in the first box."],
   ["environment", "/ɪnˈvaɪrənmənt/", "名词", "环境；周围条件", "the environment 常指自然环境", "Plastic harms the environment.", "The office is a quiet working environment."],
 ];
-// 第 17 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 17 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_SEVENTEENTH_LESSON: OriginalA2Word[] = [
   ["equipment", "/ɪˈkwɪpmənt/", "名词", "设备；器材", "不可数名词；一件设备可说 a piece of equipment", "The lab has new equipment.", "Bring your own camping equipment."],
   ["error", "/ˈerə/", "名词", "错误；差错", "可数名词；make an error = 犯错", "There is an error in this calculation.", "The message said there was a system error."],
@@ -314,7 +314,7 @@ export const A2_SEVENTEENTH_LESSON: OriginalA2Word[] = [
   ["explanation", "/ˌekspləˈneɪʃn/", "名词", "解释；说明", "可数名词；an explanation for something = 对某事的解释", "His explanation made sense.", "There is no explanation for the delay."],
   ["express", "/ɪkˈspres/", "动词", "表达；表露", "express an opinion = 发表意见；express yourself = 表达自己", "She expressed her thanks in a letter.", "I cannot express how happy I am."],
 ];
-// 第 18 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 18 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_EIGHTEENTH_LESSON: OriginalA2Word[] = [
   ["expression", "/ɪkˈspreʃn/", "名词", "表达方式；表情", "可数名词", "That is a common English expression.", "His expression showed surprise."],
   ["extreme", "/ɪkˈstriːm/", "形容词", "极端的；严酷的", "extreme weather = 极端天气；extreme sports = 极限运动", "They work in extreme cold.", "He enjoys extreme sports."],
@@ -336,7 +336,7 @@ export const A2_EIGHTEENTH_LESSON: OriginalA2Word[] = [
   ["figure", "/ˈfɪɡə/", "名词", "数字；人影；身形", "可数名词", "The sales figures went up.", "A tall figure stood at the gate."],
   ["finally", "/ˈfaɪnəli/", "副词", "终于；最后", "可表示等待后终于发生，也可引出最后一项", "The bus finally arrived.", "Finally, I want to thank my family."],
 ];
-// 第 19 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 19 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_NINETEENTH_LESSON: OriginalA2Word[] = [
   ["finger", "/ˈfɪŋɡə/", "名词", "手指", "可数名词；脚趾是 toe", "She cut her finger on the knife.", "Count on your fingers."],
   ["firstly", "/ˈfɜːstli/", "副词", "首先；第一", "列举观点时使用", "Firstly, we need more time.", "Firstly, read the question carefully."],
@@ -358,7 +358,7 @@ export const A2_NINETEENTH_LESSON: OriginalA2Word[] = [
   ["frog", "/frɒɡ/", "名词", "青蛙", "可数名词", "A frog jumped into the pond.", "Frogs sing after the rain."],
   ["furniture", "/ˈfɜːnɪtʃə/", "名词", "家具", "不可数名词；一件家具可说 a piece of furniture", "They bought new furniture for the flat.", "The furniture is made of wood."],
 ];
-// 第 20 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 20 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTIETH_LESSON: OriginalA2Word[] = [
   ["further", "/ˈfɜːðə/", "形容词", "进一步的；更多的", "further information = 更多信息；也可表示更远的", "For further information, call this number.", "We need further time to decide."],
   ["gallery", "/ˈɡæləri/", "名词", "美术馆；画廊", "复数为 galleries", "We spent the morning in an art gallery.", "The gallery shows young painters."],
@@ -381,7 +381,7 @@ export const A2_TWENTIETH_LESSON: OriginalA2Word[] = [
   ["guy", "/ɡaɪ/", "名词", "家伙；小伙子", "口语词；guys 也可称呼一群人", "That guy works in my office.", "Hi guys, are you ready?"],
   ["habit", "/ˈhæbɪt/", "名词", "习惯", "可数名词；a good/bad habit = 好／坏习惯", "Reading before bed is a good habit.", "He has a habit of arriving late."],
 ];
-// 第 21 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 21 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_FIRST_LESSON: OriginalA2Word[] = [
   ["hall", "/hɔːl/", "名词", "门厅；走廊；大厅", "可数名词", "Leave your shoes in the hall.", "The concert is in the main hall."],
   ["happily", "/ˈhæpɪli/", "副词", "高兴地；愉快地", "happy 的副词形式", "The children played happily all afternoon.", "She happily agreed to help."],
@@ -404,7 +404,7 @@ export const A2_TWENTY_FIRST_LESSON: OriginalA2Word[] = [
   ["hole", "/həʊl/", "名词", "洞；孔；坑", "可数名词", "There is a hole in my sock.", "The dog dug a hole in the garden."],
   ["huge", "/hjuːdʒ/", "形容词", "巨大的；庞大的", "程度比 big 强", "They have a huge garden.", "The film was a huge success."],
 ];
-// 第 22 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 22 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_SECOND_LESSON: OriginalA2Word[] = [
   ["human", "/ˈhjuːmən/", "形容词", "人的；人类的", "human body = 人体；human rights = 人权", "The human body needs water.", "Human rights must be respected."],
   ["hurt", "/hɜːt/", "动词", "使受伤；疼痛", "不规则动词：hurt–hurt–hurt", "My back hurts today.", "He hurt his knee playing football."],
@@ -427,7 +427,7 @@ export const A2_TWENTY_SECOND_LESSON: OriginalA2Word[] = [
   ["insect", "/ˈɪnsekt/", "名词", "昆虫", "可数名词", "Bees are useful insects.", "Insects bite more in summer."],
   ["inside", "/ˌɪnˈsaɪd/", "介词", "在……里面", "反义词 outside", "Wait inside the building.", "There is a letter inside the box."],
 ];
-// 第 23 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 23 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_THIRD_LESSON: OriginalA2Word[] = [
   ["instead", "/ɪnˈsted/", "副词", "反而；代替", "常放在句尾", "The shop was closed, so we went home instead.", "I did not take the bus; I walked instead."],
   ["instead of", "/ɪnˈsted əv/", "介词", "代替；而不是", "后接名词或 V-ing", "Drink water instead of soda.", "She walked instead of taking a taxi."],
@@ -451,7 +451,7 @@ export const A2_TWENTY_THIRD_LESSON: OriginalA2Word[] = [
   ["journalist", "/ˈdʒɜːnəlɪst/", "名词", "记者；新闻工作者", "指从事新闻报道的人", "A journalist interviewed the mayor.", "She works as a journalist for a daily paper."],
   ["jump", "/dʒʌmp/", "动词", "跳；跃", "jump over something = 跳过某物", "The cat jumped onto the table.", "He jumped over the fence."],
 ];
-// 第 24 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 24 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_FOURTH_LESSON: OriginalA2Word[] = [
   ["kid", "/kɪd/", "名词", "孩子；小孩", "口语词，比 child 更随意", "Their kids go to the same school.", "The kids are playing outside."],
   ["kill", "/kɪl/", "动词", "杀死；使死亡", "及物动词", "The frost killed all the young plants.", "Smoking kills thousands every year."],
@@ -475,7 +475,7 @@ export const A2_TWENTY_FOURTH_LESSON: OriginalA2Word[] = [
   ["least", "/liːst/", "限定词", "最少的；最小的", "at least = 至少", "At least ten people came.", "This is the least expensive option."],
   ["lecture", "/ˈlektʃə/", "名词", "讲座；授课", "可数名词；give/attend a lecture = 做／听讲座", "The lecture starts at nine.", "She gave a lecture on climate."],
 ];
-// 第 25 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 25 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_FIFTH_LESSON: OriginalA2Word[] = [
   ["lemon", "/ˈlemən/", "名词", "柠檬；柠檬味", "可数名词；此处指黄色柠檬", "Add a slice of lemon to your tea.", "The cake tastes of lemon."],
   ["lend", "/lend/", "动词", "借给；贷给", "不规则动词：lend–lent–lent；与 borrow 借入相对", "Can you lend me your pen?", "The bank lent them money for the house."],
@@ -500,7 +500,7 @@ export const A2_TWENTY_FIFTH_LESSON: OriginalA2Word[] = [
   ["male", "/meɪl/", "形容词", "男性的；雄性的", "反义词 female", "A male nurse looked after him.", "The male bird has brighter colours."],
   ["manage", "/ˈmænɪdʒ/", "动词", "管理；设法做到", "manage to do something = 设法做成某事", "She manages a small hotel.", "I managed to finish before the deadline."],
 ];
-// 第 26 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 26 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_SIXTH_LESSON: OriginalA2Word[] = [
   ["manager", "/ˈmænɪdʒə/", "名词", "经理；管理者", "指负责管理的人", "The manager will see you now.", "He became manager after two years."],
   ["manner", "/ˈmænə/", "名词", "方式；态度", "复数 manners 可指礼貌；table manners = 餐桌礼仪", "He spoke in a friendly manner.", "Children learn table manners at home."],
@@ -525,7 +525,7 @@ export const A2_TWENTY_SIXTH_LESSON: OriginalA2Word[] = [
   ["missing", "/ˈmɪsɪŋ/", "形容词", "失踪的；缺少的", "a missing page = 缺失的一页；a missing person = 失踪的人", "A page is missing from this book.", "The police are looking for a missing child."],
   ["mobile", "/ˈməʊbaɪl/", "形容词", "移动的；流动的", "mobile phone = 手机", "Give me your mobile number.", "The clinic has a mobile unit."],
 ];
-// 第 27 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 27 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_SEVENTH_LESSON: OriginalA2Word[] = [
   ["monkey", "/ˈmʌŋki/", "名词", "猴子", "可数名词；复数 monkeys", "Monkeys live in these forests.", "A monkey took the food from his hand."],
   ["moon", "/muːn/", "名词", "月亮", "指地球的月亮时通常说 the moon", "The moon is bright tonight.", "Men first walked on the moon in 1969."],
@@ -550,7 +550,7 @@ export const A2_TWENTY_SEVENTH_LESSON: OriginalA2Word[] = [
   ["normal", "/ˈnɔːml/", "形容词", "正常的；平常的", "反义词 abnormal；back to normal = 恢复正常", "It is normal to feel tired after a flight.", "Her temperature is back to normal."],
   ["normally", "/ˈnɔːməli/", "副词", "通常；一般情况下", "描述平时的习惯或通常情况", "I normally get up at six.", "The shop normally closes at nine."],
 ];
-// 第 28 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 28 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_EIGHTH_LESSON: OriginalA2Word[] = [
   ["notice", "/ˈnəʊtɪs/", "动词", "注意到；察觉", "表示察觉时通常不用进行时", "Did you notice her new haircut?", "I did not notice him leave."],
   ["novel", "/ˈnɒvl/", "名词", "长篇小说", "可数名词", "She wrote her first novel at twenty.", "This novel is based on real events."],
@@ -576,7 +576,7 @@ export const A2_TWENTY_EIGHTH_LESSON: OriginalA2Word[] = [
   ["palace", "/ˈpæləs/", "名词", "宫殿", "可数名词", "The king lived in a huge palace.", "We visited the old palace in Hue."],
   ["pants", "/pænts/", "名词", "裤子（美式）；内裤（英式）", "复数形式；通常与复数动词连用", "These pants are too long.", "He bought a pair of pants."],
 ];
-// 第 29 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 29 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_NINTH_LESSON: OriginalA2Word[] = [
   ["parking", "/ˈpɑːkɪŋ/", "名词", "停车；停车位", "不可数名词", "Parking is free after six.", "There is no parking on this street."],
   ["particular", "/pəˈtɪkjələ/", "形容词", "特定的；特别的", "in particular = 尤其；特别是", "Is there a particular book you want?", "He has no particular reason for leaving."],
@@ -602,7 +602,7 @@ export const A2_TWENTY_NINTH_LESSON: OriginalA2Word[] = [
   ["plastic", "/ˈplæstɪk/", "名词", "塑料", "不可数名词；也可作形容词，如 a plastic bag", "The bottle is made of plastic.", "Plastic takes centuries to break down."],
   ["plate", "/pleɪt/", "名词", "盘子；碟子", "可数名词", "Put the rice on a clean plate.", "She washed the plates after dinner."],
 ];
-// 第 30 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 30 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTIETH_LESSON: OriginalA2Word[] = [
   ["platform", "/ˈplætfɔːm/", "名词", "站台；平台；讲台", "可数名词", "The train leaves from platform four.", "The speaker stood on a small platform."],
   ["pleased", "/pliːzd/", "形容词", "高兴的；满意的", "be pleased with something = 对某事满意", "She was pleased with her results.", "I am pleased to meet you."],
@@ -628,7 +628,7 @@ export const A2_THIRTIETH_LESSON: OriginalA2Word[] = [
   ["professional", "/prəˈfeʃənl/", "形容词", "专业的；职业的", "反义词 amateur", "She is a professional dancer.", "He gave professional advice."],
   ["professor", "/prəˈfesə/", "名词", "教授", "指在大学任教的高级教师", "Professor Lan teaches history.", "The professor published a new book."],
 ];
-// 第 31 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 31 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTY_FIRST_LESSON: OriginalA2Word[] = [
   ["profile", "/ˈprəʊfaɪl/", "名词", "个人资料；侧面轮廓", "可数名词；网站中的 profile 通常指个人资料", "Update your profile with a new photo.", "Her profile shows her work experience."],
   ["program", "/ˈprəʊɡræm/", "名词", "计算机程序", "可数名词；英式英语中电视节目常拼作 programme", "Install the program on your computer.", "The program crashed twice."],
@@ -655,7 +655,7 @@ export const A2_THIRTY_FIRST_LESSON: OriginalA2Word[] = [
   ["reach", "/riːtʃ/", "动词", "到达；够到", "直接说 reach a place，不加 to", "We reached the village at noon.", "She cannot reach the top shelf."],
   ["react", "/riˈækt/", "动词", "反应；回应", "react to something = 对某事作出反应", "How did he react to the news?", "The crowd reacted angrily."],
 ];
-// 第 32 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 32 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTY_SECOND_LESSON: OriginalA2Word[] = [
   ["realize", "/ˈrɪəlaɪz/", "动词", "意识到；明白", "英式英语也拼作 realise", "I did not realize how late it was.", "She realized her mistake too late."],
   ["receive", "/rɪˈsiːv/", "动词", "收到；接到", "比 get 更正式", "I received your letter yesterday.", "She received a prize for her work."],
@@ -682,7 +682,7 @@ export const A2_THIRTY_SECOND_LESSON: OriginalA2Word[] = [
   ["request", "/rɪˈkwest/", "名词", "请求；要求", "可数名词；make a request = 提出请求", "They made a request for more time.", "Your request has been approved."],
   ["research", "/rɪˈsɜːtʃ/", "名词", "研究；调查", "不可数名词；一项研究可说 a piece of research", "She does research on sleep.", "The research took two years."],
 ];
-// 第 33 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 33 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTY_THIRD_LESSON: OriginalA2Word[] = [
   ["researcher", "/rɪˈsɜːtʃə/", "名词", "研究人员", "指从事研究的人", "The researcher interviewed a hundred people.", "Researchers found a new treatment."],
   ["respond", "/rɪˈspɒnd/", "动词", "回答；作出反应", "respond to something = 对某事作出回应", "He responded to my message quickly.", "The patient responded well to treatment."],
@@ -710,7 +710,7 @@ export const A2_THIRTY_THIRD_LESSON: OriginalA2Word[] = [
   ["save", "/seɪv/", "动词", "节省；拯救；保存", "save money = 存钱；save a file = 保存文件", "She saves money every month.", "Save the file before you close it."],
   ["scared", "/skeəd/", "形容词", "害怕的；恐惧的", "be scared of something = 害怕某物", "The child is scared of the dark.", "I was scared when the lights went out."],
 ];
-// 第 34 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 34 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTY_FOURTH_LESSON: OriginalA2Word[] = [
   ["scary", "/ˈskeəri/", "形容词", "吓人的；可怕的", "描述引起恐惧的人或事物", "That was a scary film.", "The road is scary at night."],
   ["scene", "/siːn/", "名词", "场景；现场", "可指电影、戏剧中的一幕，也可指事件发生地点", "My favourite scene is at the end.", "The police arrived at the scene quickly."],
@@ -738,7 +738,7 @@ export const A2_THIRTY_FOURTH_LESSON: OriginalA2Word[] = [
   ["ship", "/ʃɪp/", "名词", "船；轮船", "通常比 boat 大", "The ship sails to Singapore.", "Goods arrive here by ship."],
   ["shoulder", "/ˈʃəʊldə/", "名词", "肩膀", "可数名词", "He carried the bag on his shoulder.", "My shoulder hurts after the match."],
 ];
-// 第 35 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 35 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTY_FIFTH_LESSON: OriginalA2Word[] = [
   ["shout", "/ʃaʊt/", "动词", "喊叫；大声说", "shout at somebody = 冲某人喊", "Do not shout; I can hear you.", "She shouted for help."],
   ["shut", "/ʃʌt/", "动词", "关上；关闭", "不规则变化：shut–shut–shut", "Please shut the window.", "The shop shuts at nine."],
@@ -766,7 +766,7 @@ export const A2_THIRTY_FIFTH_LESSON: OriginalA2Word[] = [
   ["soccer", "/ˈsɒkə/", "名词", "足球", "美式英语；英式英语通常说 football", "He plays soccer after school.", "Soccer is growing in the United States."],
   ["social", "/ˈsəʊʃl/", "形容词", "社会的；社交的", "social media = 社交媒体；social life = 社交生活", "She has a busy social life.", "Social problems need long-term answers."],
 ];
-// 第 36 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 36 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTY_SIXTH_LESSON: OriginalA2Word[] = [
   ["society", "/səˈsaɪəti/", "名词", "社会；社团", "复数 societies", "Education matters to every society.", "She joined a history society."],
   ["sock", "/sɒk/", "名词", "袜子", "可数名词；通常用复数 socks", "I cannot find my other sock.", "He wears thick socks in winter."],
@@ -795,7 +795,7 @@ export const A2_THIRTY_SIXTH_LESSON: OriginalA2Word[] = [
   ["store", "/stɔː/", "名词", "商店；店铺", "美式英语常用 store，英式英语常用 shop", "The store opens at eight.", "She works in a department store."],
   ["storm", "/stɔːm/", "名词", "暴风雨；风暴", "可数名词", "The storm damaged many houses.", "A storm is coming tonight."],
 ];
-// 第 37 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 37 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTY_SEVENTH_LESSON: OriginalA2Word[] = [
   ["straight", "/streɪt/", "形容词", "直的；笔直的", "形容头发时与 curly 相对", "She has long straight hair.", "Draw a straight line."],
   ["strange", "/streɪndʒ/", "形容词", "奇怪的；陌生的", "描述不寻常的事物", "That is a strange noise.", "I had a strange dream."],
@@ -824,7 +824,7 @@ export const A2_THIRTY_SEVENTH_LESSON: OriginalA2Word[] = [
   ["task", "/tɑːsk/", "名词", "任务；工作", "可数名词", "Cleaning the kitchen is my task.", "The task took longer than expected."],
   ["taste", "/teɪst/", "名词", "味道；品味", "a taste of something = 某物的味道", "This soup has a strong taste.", "She has good taste in clothes."],
 ];
-// 第 38 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 38 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTY_EIGHTH_LESSON: OriginalA2Word[] = [
   ["teaching", "/ˈtiːtʃɪŋ/", "名词", "教学；教师工作", "不可数名词", "Teaching is a hard but happy job.", "She went into teaching after university."],
   ["technology", "/tekˈnɒlədʒi/", "名词", "技术；科技", "复数 technologies 可指多种技术", "Technology changes very fast.", "New technology helps farmers."],
@@ -854,7 +854,7 @@ export const A2_THIRTY_EIGHTH_LESSON: OriginalA2Word[] = [
   ["tradition", "/trəˈdɪʃn/", "名词", "传统；惯例", "可数名词", "Giving lucky money is a Tet tradition.", "The village keeps its old traditions."],
   ["traditional", "/trəˈdɪʃənl/", "形容词", "传统的", "traditional food = 传统食物；traditional music = 传统音乐", "She wore a traditional dress.", "This is traditional northern music."],
 ];
-// 第 39 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 39 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_THIRTY_NINTH_LESSON: OriginalA2Word[] = [
   ["trainer", "/ˈtreɪnə/", "名词", "教练；运动鞋", "单数可指教练；复数 trainers 可指运动鞋", "My trainer plans my exercises.", "She bought new trainers for running."],
   ["training", "/ˈtreɪnɪŋ/", "名词", "训练；培训", "不可数名词", "New staff get two weeks of training.", "He is in training for a marathon."],
@@ -884,7 +884,7 @@ export const A2_THIRTY_NINTH_LESSON: OriginalA2Word[] = [
   ["voice", "/vɔɪs/", "名词", "声音；嗓音", "in a loud voice = 大声地", "She has a beautiful singing voice.", "He spoke in a quiet voice."],
   ["war", "/wɔː/", "名词", "战争", "反义词 peace", "The war lasted ten years.", "Many families left during the war."],
 ];
-// 第 40 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 40 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_FORTIETH_LESSON: OriginalA2Word[] = [
   ["washing", "/ˈwɒʃɪŋ/", "名词", "洗衣；待洗或洗好的衣物", "不可数名词；do the washing = 洗衣服", "I do the washing on Sundays.", "Hang the washing in the sun."],
   ["wave", "/weɪv/", "名词", "波浪；挥手致意", "可数名词", "Big waves hit the shore.", "She gave me a wave from the bus."],

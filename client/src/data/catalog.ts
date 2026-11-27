@@ -8849,6 +8849,107 @@ if (a2l8) {
   };
 }
 
+const CEFR_A2_L9_PRACTICE: QuizQuestion[] = [
+  tfQ("“chef”的意思是“选择；选择权”，对还是错？", "错", "“chef”的意思是“厨师；主厨”。“选择；选择权”是“choice”的意思。"),
+  chQ("哪个单词的意思是“确信的；某个特定的”？", ["chance", "certainly", "character", "certain"], "certain", "“certain”的意思是“确信的；某个特定的”。例句：I am certain that he will come."),
+  matchQ(
+    [["chat", "聊天；闲谈"], ["chef", "厨师；主厨"], ["chemistry", "化学"], ["chip", "薯条；芯片"]],
+    ["聊天；闲谈", "厨师；主厨", "薯条；芯片", "化学"],
+    "chat = 聊天；闲谈 · chef = 厨师；主厨 · chemistry = 化学 · chip = 薯条；芯片",
+  ),
+  chQ("“choice”是什么意思？", ["教堂", "导致；引起", "接住；抓住；赶上（车等）", "选择；选择权"], "选择；选择权", "“choice”的意思是“选择；选择权”。例句：You have to make a choice now."),
+  tfQ("“celebrity”的意思是“名人；知名人士”，对还是错？", "对", "“celebrity”的意思是“名人；知名人士”。"),
+  chQ("哪个单词的意思是“导致；引起”？", ["character", "chance", "cause", "certain"], "cause", "“cause”的意思是“导致；引起”。例句：Heavy rain caused the flood."),
+  chQ("“catch”是什么意思？", ["人物；角色；性格", "庆祝；纪念", "慈善机构；慈善事业", "接住；抓住；赶上（车等）"], "接住；抓住；赶上（车等）", "“catch”的意思是“接住；抓住；赶上（车等）”。例句：He caught the ball with one hand."),
+  fillQ(
+    "In ___ class, we learn how substances change when mixed.",
+    "In chemistry class, we learn how substances change when mixed.",
+    "chemistry",
+    "“chemistry” = 化学。In chemistry class, we learn how substances change when mixed.",
+  ),
+  tfQ("“charity”的意思是“慈善机构；慈善事业”，对还是错？", "对", "“charity”的意思是“慈善机构；慈善事业”。"),
+  chQ("“certainly”是什么意思？", ["当然；肯定", "名人；知名人士", "厨师；主厨", "慈善机构；慈善事业"], "当然；肯定", "“certainly”的意思是“当然；肯定”。例句：She is certainly the best player."),
+  matchQ(
+    [["chance", "机会；可能性"], ["character", "人物；角色；性格"], ["charity", "慈善机构；慈善事业"], ["chat", "聊天；闲谈"]],
+    ["聊天；闲谈", "人物；角色；性格", "慈善机构；慈善事业", "机会；可能性"],
+    "chance = 机会；可能性 · character = 人物；角色；性格 · charity = 慈善机构；慈善事业 · chat = 聊天；闲谈",
+  ),
+  chQ("选一个意思是“薯条；芯片”的单词完成句子：We had fish and _____s for dinner.", ["cause", "chip", "chemistry", "catch"], "chip", "“chip”的意思是“薯条；芯片”。例句：We had fish and chips for dinner."),
+  tfQ("“character”的意思是“人物；角色；性格”，对还是错？", "对", "“character”的意思是“人物；角色；性格”。"),
+  chQ("哪个单词的意思是“庆祝；纪念”？", ["character", "church", "certainly", "celebrate"], "celebrate", "“celebrate”的意思是“庆祝；纪念”。例句：We celebrated her birthday at home."),
+  chQ("选一个意思是“教堂”的单词完成句子：The old _____ is near the square.", ["chance", "cause", "celebrate", "church"], "church", "“church”的意思是“教堂”。例句：The old church is near the square."),
+  fillQ(
+    "The restaurant's ____ prepared a special meal for the guests.",
+    "The restaurant's chef prepared a special meal for the guests.",
+    "chef",
+    "“chef” = 厨师；主厨。The restaurant's chef prepared a special meal for the guests.",
+  ),
+];
+
+const a2l9 = CEFR_LESSONS.find((s) => s.id === "c-a2-9");
+if (a2l9) {
+  a2l9.blurb = "CEFR A2 第 9 课（原站内容）：15 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l9.extracted = {
+    practiceEasy: CEFR_A2_L9_PRACTICE,
+    dictationWords: ["catch", "church", "chip", "chance", "choice", "certainly", "charity", "celebrity", "chemistry", "certain"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L10_PRACTICE: QuizQuestion[] = [
+  tfQ("“column”的意思是“栏；列；柱子；专栏”，对还是错？", "对", "“column”的意思是“栏；列；柱子；专栏”。"),
+  chQ("哪个单词的意思是“关闭的；歇业的”？", ["circle", "clever", "closed", "collect"], "closed", "“closed”的意思是“关闭的；歇业的”。例句：The shop is closed on Mondays."),
+  matchQ(
+    [["circle", "圆；圆圈"], ["classical", "古典的；经典的"], ["clear", "清楚的；清澈的"], ["clearly", "清楚地；显然"]],
+    ["清楚地；显然", "清楚的；清澈的", "圆；圆圈", "古典的；经典的"],
+    "circle = 圆；圆圈 · classical = 古典的；经典的 · clear = 清楚的；清澈的 · clearly = 清楚地；显然",
+  ),
+  chQ("“code”是什么意思？", ["代码；密码；编码", "云；云朵", "教练；长途客车", "聪明的；机灵的"], "代码；密码；编码", "“code”的意思是“代码；密码；编码”。例句：Enter your code to open the door."),
+  tfQ("“cloud”的意思是“代码；密码；编码”，对还是错？", "错", "“cloud”的意思是“云；云朵”。“代码；密码；编码”是“code”的意思。"),
+  // 原站显示异常：第 6 题选项 B、C 均显示为 clever，照原站收录。
+  chQ("选一个意思是“聪明的；机灵的”的单词完成句子：She is _____ at solving puzzles.", ["clear", "clever", "clever", "classical"], "clever", "“clever”的意思是“聪明的；机灵的”。例句：She is clever at solving puzzles."),
+  chQ("“collect”是什么意思？", ["同事", "收集；收藏；接（人）", "海岸；沿海地区", "气候"], "收集；收藏；接（人）", "“collect”的意思是“收集；收藏；接（人）”。例句：He collects old coins."),
+  fillQ(
+    "We travelled to the city by ____ with forty other passengers.",
+    "We travelled to the city by coach with forty other passengers.",
+    "coach",
+    "“coach” = 教练；长途客车。We travelled to the city by coach with forty other passengers.",
+  ),
+  tfQ("“coast”的意思是“海岸；沿海地区”，对还是错？", "对", "“coast”的意思是“海岸；沿海地区”。"),
+  chQ("“clothing”是什么意思？", ["气候", "衣物；服装（统称）", "云；云朵", "一支香烟；卷烟"], "衣物；服装（统称）", "“clothing”的意思是“衣物；服装（统称）”。例句：Bring warm clothing for the trip."),
+  matchQ(
+    [["colleague", "同事"], ["collect", "收集；收藏；接（人）"], ["column", "栏；列；柱子；专栏"], ["cigarette", "一支香烟；卷烟"]],
+    ["一支香烟；卷烟", "收集；收藏；接（人）", "同事", "栏；列；柱子；专栏"],
+    "colleague = 同事 · collect = 收集；收藏；接（人） · column = 栏；列；柱子；专栏 · cigarette = 一支香烟；卷烟",
+  ),
+  chQ("选一个意思是“清楚地；显然”的单词完成句子：Please speak more _____.", ["cloud", "classical", "clearly", "clever"], "clearly", "“clearly”的意思是“清楚地；显然”。例句：Please speak more clearly."),
+  tfQ("“cigarette”的意思是“清楚的；清澈的”，对还是错？", "错", "“cigarette”的意思是“一支香烟；卷烟”。“清楚的；清澈的”是“clear”的意思。"),
+  chQ("哪个单词的意思是“清楚的；清澈的”？", ["clever", "clear", "closed", "collect"], "clear", "“clear”的意思是“清楚的；清澈的”。例句：The instructions are clear."),
+  chQ("选一个意思是“古典的；经典的”的单词完成句子：She listens to _____ music.", ["cloud", "clever", "classical", "clear"], "classical", "“classical”的意思是“古典的；经典的”。例句：She listens to classical music."),
+  fillQ(
+    "Scientists study how the ____ changes over many decades.",
+    "Scientists study how the climate changes over many decades.",
+    "climate",
+    "“climate” = 气候。Scientists study how the climate changes over many decades.",
+  ),
+];
+
+const a2l10 = CEFR_LESSONS.find((s) => s.id === "c-a2-10");
+if (a2l10) {
+  a2l10.blurb = "CEFR A2 第 10 课（原站内容）：16 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l10.extracted = {
+    practiceEasy: CEFR_A2_L10_PRACTICE,
+    dictationWords: ["code", "cigarette", "colleague", "clearly", "clothing", "circle", "coach", "clear", "cloud", "column"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;
