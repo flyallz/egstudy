@@ -5199,6 +5199,119 @@ const CEFR_A1_L8_PRON_EASY: string[] = ["bread", "boy", "breakfast", "bottle", "
 const CEFR_A1_L8_PRON_MEDIUM: string[] = ["boyfriend", "boring", "born", "bring", "brown", "build", "breakfast", "bottle"];
 const CEFR_A1_L8_PRON_HARD: string[] = ["boring", "boy", "box", "brown", "bottle", "born", "brother", "building", "build", "break"];
 
+// CEFR A1 第 9、10 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空），
+// 发音三档词表按原站呈现顺序。原站题干与反馈为越南语原文，此处译成中文；英文例句照录原站卡片 ex1；
+// 答案按答案文字定位，不按字母。第 9 课困难只收新标签页干净重做的版本（第一次尝试被原站串入 A2 练习，
+// 题目为 celebrate/chef/character 等 C 字母词组，已作废，不收；那次误触在原站账号上把 A2 路线图记成 10/40，
+// 与本站 A2 数据无关）。第 9 课发音三档合起来覆盖全部 15 词（继第 7 课后第二课全覆盖），
+// 第 10 课漏 cheap 与 chart（原站词表安排，不补编）。
+const CEFR_A1_L9_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“camera”是什么意思？", ["相机；摄像机", "不能", "能；可以", "首都"], "相机；摄像机", "“camera”的意思是“相机；摄像机”。例句：He took a photo with his new camera."),
+  matchQM(
+    [["buy", "买"], ["by", "被；用；旁边"], ["bye", "再见"], ["cafe", "咖啡馆"]],
+    ["买", "再见", "咖啡馆", "被；用；旁边"],
+    "buy = 买 · by = 被；用；旁边 · bye = 再见 · cafe = 咖啡馆",
+  ),
+  fillQM("He spread some yellow ____ on his toast before eating it.", "He spread some yellow butter on his toast before eating it.", "butter", "“butter”= 黄油。He spread some yellow butter on his toast before eating it."),
+  chQM("选一个意思是“首都”的单词完成句子：London is the _____ of England.", ["公共汽车", "生意；工作", "忙的", "首都"], "首都", "“capital”的意思是“首都”。例句：Paris is the capital of France."),
+  chQM("哪个单词的意思是“被；用；旁边”？", ["by", "cafe", "butter", "busy"], "by", "“by”的意思是“被；用；旁边”。例句：This book was written by a famous author."),
+  matchQM(
+    [["call", "打电话；叫"], ["camera", "相机；摄像机"], ["can", "能；可以"], ["cannot", "不能"]],
+    ["能；可以", "相机；摄像机", "不能", "打电话；叫"],
+    "call = 打电话；叫 · camera = 相机；摄像机 · can = 能；可以 · cannot = 不能",
+  ),
+  fillQM("A family usually starts a ____ to sell things and make money.", "A family usually starts a business to sell things and make money.", "business", "“business”= 生意；工作。A family usually starts a business to sell things and make money."),
+  fillQM("He ____ swim very well and won the race.", "He can swim very well and won the race.", "can", "“can”= 能；可以。He can swim very well and won the race."),
+  chQM("选一个意思是“公共汽车”的单词完成句子：I take the _____ to school every morning.", ["bus", "call", "by", "but"], "bus", "“bus”的意思是“公共汽车”。例句：I go to work by bus."),
+  matchQM(
+    [["cake", "蛋糕"], ["call", "打电话；叫"], ["camera", "相机；摄像机"], ["can", "能；可以"]],
+    ["打电话；叫", "能；可以", "蛋糕", "相机；摄像机"],
+    "cake = 蛋糕 · call = 打电话；叫 · camera = 相机；摄像机 · can = 能；可以",
+  ),
+  fillQM("She likes tea ____ she prefers coffee in the morning.", "She likes tea but she prefers coffee in the morning.", "but", "“but”= 但是。She likes tea but she prefers coffee in the morning."),
+  chQM("哪个单词的意思是“再见”？", ["cake", "cannot", "bye", "can"], "bye", "“bye”的意思是“再见”。例句：Bye! See you tomorrow."),
+  chQM("选一个意思是“咖啡馆”的单词完成句子：Let’s meet at the _____ for a cup of tea.", ["咖啡馆", "生意；工作", "首都", "忙的"], "咖啡馆", "“cafe”的意思是“咖啡馆”。例句：Let's meet at the cafe near the station."),
+  matchQM(
+    [["busy", "忙的"], ["but", "但是"], ["butter", "黄油"], ["buy", "买"]],
+    ["买", "黄油", "忙的", "但是"],
+    "busy = 忙的 · but = 但是 · butter = 黄油 · buy = 买",
+  ),
+  fillQM("She ____ go to the party because she was sick.", "She cannot go to the party because she was sick.", "cannot", "“cannot”= 不能。She cannot go to the party because she was sick."),
+  chQM("哪个单词的意思是“买”？", ["but", "buy", "by", "bye"], "buy", "“buy”的意思是“买”。例句：I want to buy a new phone."),
+];
+
+const CEFR_A1_L9_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“cake”是什么意思？", ["蛋糕", "相机；摄像机", "能；可以", "打电话；叫"], "蛋糕", "“cake”的意思是“蛋糕”。例句：She made a delicious chocolate cake."),
+  fillQH("I went to the shop to ____ a new pair of shoes with my birthday money.", "I went to the shop to buy a new pair of shoes with my birthday money.", "buy", "“buy”= 买。I went to the shop to buy a new pair of shoes with my birthday money."),
+  chQH("哪个单词的意思是“黄油”？", ["busy", "call", "butter", "by"], "butter", "“butter”的意思是“黄油”。例句：I put some butter on my bread."),
+  fillQH("When her friends left the party, she waved and said, “____!”.", "When her friends left the party, she waved and said, “bye!”.", "bye", "“bye”= 再见。When her friends left the party, she waved and said, “bye!”."),
+  fillQH("Because I am ill, I ____ go to school today even though I want to.", "Because I am ill, I cannot go to school today even though I want to.", "cannot", "“cannot”= 不能。Because I am ill, I cannot go to school today even though I want to."),
+  chQH("哪个单词的意思是“但是”？", ["by", "buy", "but", "butter"], "but", "“but”的意思是“但是”。例句：I like tea but I don't like coffee."),
+  fillQH("They travelled ____ train rather than taking the plane.", "They travelled by train rather than taking the plane.", "by", "“by”= 被；用；旁边。They travelled by train rather than taking the plane."),
+  chQH("哪个单词的意思是“打电话；叫”？", ["call", "cake", "can", "capital"], "call", "“call”的意思是“打电话；叫”。例句：I will call you tonight."),
+  // 原站句中作“cafe”（带重音符），本站按课内词形统一作 cafe，不改词义。
+  fillQH("The cafe was ____ at lunchtime, with every table occupied.", "The cafe was busy at lunchtime, with every table occupied.", "busy", "“busy”= 忙的。The cafe was busy at lunchtime, with every table occupied."),
+  chQH("“capital”是什么意思？", ["首都", "忙的", "公共汽车", "生意；工作"], "首都", "“capital”的意思是“首都”。例句：Paris is the capital of France."),
+];
+
+const CEFR_A1_L9_PRON_EASY: string[] = ["bye", "cake", "cannot", "can", "busy", "call", "camera"];
+const CEFR_A1_L9_PRON_MEDIUM: string[] = ["can", "cannot", "but", "camera", "bye", "cafe", "capital", "bus"];
+const CEFR_A1_L9_PRON_HARD: string[] = ["call", "by", "butter", "buy", "bus", "can", "but", "cake", "business", "capital"];
+
+const CEFR_A1_L10_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“career”是什么意思？", ["职业；事业", "猫", "拿；提；携带", "胡萝卜"], "职业；事业", "“career”的意思是“职业；事业”。例句：She wants a career in medicine."),
+  matchQM(
+    [["century", "世纪；一百年"], ["chair", "椅子"], ["change", "改变；零钱"], ["chart", "图表"]],
+    ["改变；零钱", "世纪；一百年", "图表", "椅子"],
+    "century = 世纪；一百年 · chair = 椅子 · change = 改变；零钱 · chart = 图表",
+  ),
+  fillQM("He pulled a ____ closer to the desk so he could sit and write.", "He pulled a chair closer to the desk so he could sit and write.", "chair", "“chair”= 椅子。He pulled a chair closer to the desk so he could sit and write."),
+  chQM("“cheap”是什么意思？", ["改变；零钱", "便宜的", "卡片；贺卡", "猫"], "便宜的", "“cheap”的意思是“便宜的”。例句：This shirt is very cheap."),
+  chQM("哪个单词的意思是“改变；零钱”？", ["check", "chart", "cheap", "change"], "change", "“change”的意思是“改变；零钱”。例句：I want to change my plans."),
+  matchQM(
+    [["card", "卡片；贺卡"], ["career", "职业；事业"], ["carrot", "胡萝卜"], ["carry", "拿；提；携带"]],
+    ["胡萝卜", "卡片；贺卡", "拿；提；携带", "职业；事业"],
+    "card = 卡片；贺卡 · career = 职业；事业 · carrot = 胡萝卜 · carry = 拿；提；携带",
+  ),
+  fillQM("The nurse will ____ your temperature and blood pressure during the visit.", "The nurse will check your temperature and blood pressure during the visit.", "check", "“check”= 检查。The nurse will check your temperature and blood pressure during the visit."),
+  fillQM("She put some ____ made from milk inside her sandwich.", "She put some cheese made from milk inside her sandwich.", "cheese", "“cheese”= 奶酪。She put some cheese made from milk inside her sandwich."),
+  chQM("选一个意思是“中心”的单词完成句子：There is a park in the _____ of the city.", ["change", "centre", "chair", "century"], "centre", "“centre”的意思是“中心”。例句：There is a park in the centre of the city."),
+  matchQM(
+    [["carrot", "胡萝卜"], ["carry", "拿；提；携带"], ["cat", "猫"], ["cent", "美分"]],
+    ["拿；提；携带", "猫", "美分", "胡萝卜"],
+    "carrot = 胡萝卜 · carry = 拿；提；携带 · cat = 猫 · cent = 美分",
+  ),
+  fillQM("There are one hundred cents in a dollar, so one ____ is a very small amount.", "There are one hundred cents in a dollar, so one cent is a very small amount.", "cent", "“cent”= 美分。There are one hundred cents in a dollar, so one cent is a very small amount."),
+  chQM("选一个意思是“图表”的单词完成句子：The teacher drew a _____ on the board.", ["cheese", "cheap", "check", "chart"], "chart", "“chart”的意思是“图表”。例句：The teacher drew a chart on the board."),
+  chQM("“cat”是什么意思？", ["猫", "世纪；一百年", "中心", "美分"], "猫", "“cat”的意思是“猫”。例句：The cat is sleeping on the sofa."),
+  matchQM(
+    [["car", "汽车"], ["card", "卡片；贺卡"], ["career", "职业；事业"], ["carrot", "胡萝卜"]],
+    ["卡片；贺卡", "职业；事业", "胡萝卜", "汽车"],
+    "car = 汽车 · card = 卡片；贺卡 · career = 职业；事业 · carrot = 胡萝卜",
+  ),
+  fillQM("The children helped ____ the books from the library to their classroom.", "The children helped carry the books from the library to their classroom.", "carry", "“carry”= 拿；提；携带。The children helped carry the books from the library to their classroom."),
+  chQM("“century”是什么意思？", ["世纪；一百年", "改变；零钱", "椅子", "图表"], "世纪；一百年", "“century”的意思是“世纪；一百年”。例句：This church is over a century old."),
+];
+
+const CEFR_A1_L10_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“cent”是什么意思？", ["中心", "美分", "椅子", "世纪；一百年"], "美分", "“cent”的意思是“美分”。例句：This apple costs fifty cents."),
+  fillQH("We stayed in a ____ hotel because we did not have much money.", "We stayed in a cheap hotel because we did not have much money.", "cheap", "“cheap”= 便宜的。We stayed in a cheap hotel because we did not have much money."),
+  chQH("哪个单词的意思是“胡萝卜”？", ["cheap", "cent", "car", "carrot"], "carrot", "“carrot”的意思是“胡萝卜”。例句：Rabbits love to eat carrots."),
+  fillQH("The weather can ____ quickly, from sunshine to heavy rain in one hour.", "The weather can change quickly, from sunshine to heavy rain in one hour.", "change", "“change”= 改变；零钱。The weather can change quickly, from sunshine to heavy rain in one hour."),
+  fillQH("She plans a ____ in medicine and hopes to work as a doctor for many years.", "She plans a career in medicine and hopes to work as a doctor for many years.", "career", "“career”= 职业；事业。She plans a career in medicine and hopes to work as a doctor for many years."),
+  chQH("哪个单词的意思是“世纪；一百年”？", ["cat", "chair", "century", "check"], "century", "“century”的意思是“世纪；一百年”。例句：This church is over a century old."),
+  // 原站题库重复出题，照原样保留：与本课中等第 8 题同一句、同一答案。
+  fillQH("She put some ____ made from milk inside her sandwich.", "She put some cheese made from milk inside her sandwich.", "cheese", "“cheese”= 奶酪。She put some cheese made from milk inside her sandwich."),
+  chQH("哪个单词的意思是“检查”？", ["chart", "check", "cheap", "change"], "check", "“check”的意思是“检查”。例句：Please check your answers again."),
+  fillQH("Dad drove his ____ to work instead of taking the bus.", "Dad drove his car to work instead of taking the bus.", "car", "“car”= 汽车。Dad drove his car to work instead of taking the bus."),
+  // 原站题库重复出题，照原样保留：与本课中等第 13 题同一题，选项顺序不同。
+  chQH("“cat”是什么意思？", ["世纪；一百年", "中心", "猫", "美分"], "猫", "“cat”的意思是“猫”。例句：The cat is sleeping on the sofa."),
+];
+
+const CEFR_A1_L10_PRON_EASY: string[] = ["check", "cheese", "cent", "carry", "change", "car", "century"];
+const CEFR_A1_L10_PRON_MEDIUM: string[] = ["car", "cheese", "carrot", "card", "centre", "cat", "century", "cent"];
+const CEFR_A1_L10_PRON_HARD: string[] = ["century", "career", "change", "cheese", "car", "card", "carry", "carrot", "cat", "chair"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -7949,12 +8062,19 @@ function applyExtractedCefrA1() {
   const l9 = CEFR_LESSONS.find((s) => s.id === "c-a1-9");
   if (l9) {
     l9.words = CEFR_A1_L9_WORDS.map(ewToWord);
-    l9.blurb = "CEFR A1 第 9 课（原站内容）：15 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l9.blurb = "CEFR A1 第 9 课（原站内容）：15 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l9.extracted = {
       practiceEasy: CEFR_A1_L9_PRACTICE,
+      practiceMedium: CEFR_A1_L9_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L9_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L9_PRON_EASY,
+      pronMedium: CEFR_A1_L9_PRON_MEDIUM,
+      pronHard: CEFR_A1_L9_PRON_HARD,
       dictationWords: ["but", "call", "busy", "cannot", "buy", "butter", "bye", "capital", "business", "cake"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -7962,12 +8082,19 @@ function applyExtractedCefrA1() {
   const l10 = CEFR_LESSONS.find((s) => s.id === "c-a1-10");
   if (l10) {
     l10.words = CEFR_A1_L10_WORDS.map(ewToWord);
-    l10.blurb = "CEFR A1 第 10 课（原站内容）：15 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l10.blurb = "CEFR A1 第 10 课（原站内容）：15 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l10.extracted = {
       practiceEasy: CEFR_A1_L10_PRACTICE,
+      practiceMedium: CEFR_A1_L10_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L10_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L10_PRON_EASY,
+      pronMedium: CEFR_A1_L10_PRON_MEDIUM,
+      pronHard: CEFR_A1_L10_PRON_HARD,
       dictationWords: ["chart", "chair", "carry", "check", "cent", "change", "car", "cheap", "card", "career"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
