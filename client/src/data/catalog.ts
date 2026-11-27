@@ -10245,6 +10245,112 @@ if (a2l20) {
   };
 }
 
+// CEFR A2 第 21、22 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课练习均一次通过，未重做）。词卡音标按原站改 14 处
+// （原站为准）：第 21 课 6 处（happily、headache、heavy、helpful、hero、hockey，均无重音符号；仅 himself 与
+// herself 带 ˈ），第 22 课 9 处（human、illness、image、independent、individual、industry、injury、
+// insect、inside；其中 independent、individual、inside 去掉次重音 ˌ；其余 12 张带 ˈ）。例句无改动。原站重音符号
+// 仍无定式：第 19–20 课卡片正面一律无 ˈ，第 21 课仅 2 张带 ˈ，第 22 课 12 张带 ˈ——各课按实测收录。
+const CEFR_A2_L21_PRACTICE: QuizQuestion[] = [
+  tfQ("“hold”的意思是“门厅；走廊；大厅”，对还是错？", "错", "“hold”的意思是“拿着；握住；举办”。“门厅；走廊；大厅”是“hall”的意思。"),
+  chQ("哪个单词的意思是“她的；属于她的”？", ["hide", "hike", "hers", "herself"], "hers", "“hers”的意思是“她的；属于她的”。例句：This book is hers, not mine."),
+  matchQ(
+    [["helpful", "有帮助的；乐于助人的"], ["hero", "英雄；主角"], ["hers", "她的；属于她的"], ["herself", "她自己；她亲自"]],
+    ["有帮助的；乐于助人的", "英雄；主角", "她自己；她亲自", "她的；属于她的"],
+    "helpful = 有帮助的；乐于助人的 · hero = 英雄；主角 · hers = 她的；属于她的 · herself = 她自己；她亲自",
+  ),
+  chQ("“heavy”是什么意思？", ["有帮助的；乐于助人的", "高度；身高", "重的；猛烈的", "英雄；主角"], "重的；猛烈的", "“heavy”的意思是“重的；猛烈的”。例句：This box is too heavy for me."),
+  tfQ("“heart”的意思是“高度；身高”，对还是错？", "错", "“heart”的意思是“心脏；心；内心”。“高度；身高”是“height”的意思。"),
+  chQ("选一个意思是“她自己；她亲自”的单词完成句子：She hurt _____ while cooking.", ["herself", "hike", "hill", "hide"], "herself", "“herself”的意思是“她自己；她亲自”。例句：She hurt herself while cooking."),
+  chQ("“heat”是什么意思？", ["重的；猛烈的", "有帮助的；乐于助人的", "高度；身高", "热；高温"], "热；高温", "“heat”的意思是“热；高温”。例句：I cannot work in this heat."),
+  fillQ(
+    "In ____, players use sticks to move a ball towards a goal.",
+    "In hockey, players use sticks to move a ball towards a goal.",
+    "hockey",
+    "“hockey” = 曲棍球。In hockey, players use sticks to move a ball towards a goal.",
+  ),
+  tfQ("“height”的意思是“她的；属于她的”，对还是错？", "错", "“height”的意思是“高度；身高”。“她的；属于她的”是“hers”的意思。"),
+  chQ("“hole”是什么意思？", ["高兴地；愉快地", "洞；孔；坑", "巨大的；庞大的", "门厅；走廊；大厅"], "洞；孔；坑", "“hole”的意思是“洞；孔；坑”。例句：There is a hole in my sock."),
+  matchQ(
+    [["hide", "躲藏；藏起"], ["hike", "徒步旅行；远足"], ["hill", "小山；山丘"], ["himself", "他自己；他亲自"]],
+    ["他自己；他亲自", "躲藏；藏起", "小山；山丘", "徒步旅行；远足"],
+    "hide = 躲藏；藏起 · hike = 徒步旅行；远足 · hill = 小山；山丘 · himself = 他自己；他亲自",
+  ),
+  chQ("选一个意思是“头痛”的单词完成句子：I have a bad _____.", ["headache", "heat", "heart", "heavy"], "headache", "“headache”的意思是“头痛”。例句：I have a bad headache."),
+  tfQ("“happily”的意思是“热；高温”，对还是错？", "错", "“happily”的意思是“高兴地；愉快地”。“热；高温”是“heat”的意思。"),
+  chQ("哪个单词的意思是“击打；撞到”？", ["hit", "hockey", "hole", "hold"], "hit", "“hit”的意思是“击打；撞到”。例句：The ball hit the window."),
+  chQ("选一个意思是“他自己；他亲自”的单词完成句子：He cut _____ while shaving.", ["hold", "himself", "hit", "hockey"], "himself", "“himself”的意思是“他自己；他亲自”。例句：He cut himself while shaving."),
+  fillQ(
+    "The children ran up the grassy ____ to see the view.",
+    "The children ran up the grassy hill to see the view.",
+    "hill",
+    "“hill” = 小山；山丘。The children ran up the grassy hill to see the view.",
+  ),
+];
+
+const a2l21 = CEFR_LESSONS.find((s) => s.id === "c-a2-21");
+if (a2l21) {
+  a2l21.blurb = "CEFR A2 第 21 课（原站内容）：20 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l21.extracted = {
+    practiceEasy: CEFR_A2_L21_PRACTICE,
+    dictationWords: ["hole", "helpful", "hide", "hers", "heart", "happily", "heat", "hit", "hockey", "hold"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L22_PRACTICE: QuizQuestion[] = [
+  tfQ("“inside”的意思是“在……里面”，对还是错？", "对", "“inside”的意思是“在……里面”。"),
+  chQ("哪个单词的意思是“伤；损伤”？", ["insect", "human", "injury", "inside"], "injury", "“injury”的意思是“伤；损伤”。例句：He missed the match because of an injury."),
+  matchQ(
+    [["image", "图像；形象"], ["immediately", "立刻；马上"], ["impossible", "不可能的；办不到的"], ["included", "包括在内的；已包含的"]],
+    ["不可能的；办不到的", "立刻；马上", "图像；形象", "包括在内的；已包含的"],
+    "image = 图像；形象 · immediately = 立刻；马上 · impossible = 不可能的；办不到的 · included = 包括在内的；已包含的",
+  ),
+  chQ("“informal”是什么意思？", ["昆虫", "在……里面", "非正式的；随意的", "伤；损伤"], "非正式的；随意的", "“informal”的意思是“非正式的；随意的”。例句：It was an informal meeting."),
+  tfQ("“immediately”的意思是“立刻；马上”，对还是错？", "对", "“immediately”的意思是“立刻；马上”。"),
+  chQ("选一个意思是“认出；确定”的单词完成句子：Can you _____ the man in the photo?", ["image", "ill", "identify", "immediately"], "identify", "“identify”的意思是“认出；确定”。例句：Can you identify the man in the photo?"),
+  chQ("“incredible”是什么意思？", ["工业；行业", "难以置信的；惊人的", "个人；个体", "独立的；自主的"], "难以置信的；惊人的", "“incredible”的意思是“难以置信的；惊人的”。例句：The view from the top is incredible."),
+  fillQ(
+    "Tourism is an important _____ in towns near the coast.",
+    "Tourism is an important industry in towns near the coast.",
+    "industry",
+    "“industry” = 工业；行业。Tourism is an important industry in towns near the coast.",
+  ),
+  tfQ("“increase”的意思是“增加；增长”，对还是错？", "对", "“increase”的意思是“增加；增长”。"),
+  chQ("“insect”是什么意思？", ["昆虫", "在……里面", "人的；人类的", "使受伤；疼痛"], "昆虫", "“insect”的意思是“昆虫”。例句：Bees are useful insects."),
+  matchQ(
+    [["hurt", "使受伤；疼痛"], ["ideal", "理想的；最佳的"], ["identify", "认出；确定"], ["ill", "生病的；不适的"]],
+    ["理想的；最佳的", "认出；确定", "使受伤；疼痛", "生病的；不适的"],
+    "hurt = 使受伤；疼痛 · ideal = 理想的；最佳的 · identify = 认出；确定 · ill = 生病的；不适的",
+  ),
+  chQ("选一个意思是“疾病；患病”的单词完成句子：A long ______ kept him at home.", ["image", "immediately", "impossible", "illness"], "illness", "“illness”的意思是“疾病；患病”。例句：A long illness kept him at home."),
+  tfQ("“ill”的意思是“生病的；不适的”，对还是错？", "对", "“ill”的意思是“生病的；不适的”。"),
+  chQ("哪个单词的意思是“理想的；最佳的”？", ["ill", "image", "identify", "ideal"], "ideal", "“ideal”的意思是“理想的；最佳的”。例句：This is an ideal place for a picnic."),
+  chQ("选一个意思是“独立的；自主的”的单词完成句子：She is very _____ for her age.", ["independent", "individual", "industry", "informal"], "independent", "“independent”的意思是“独立的；自主的”。例句：She is very independent for her age."),
+  fillQ(
+    "Clean drinking water is a basic _____ need.",
+    "Clean drinking water is a basic human need.",
+    "human",
+    "“human” = 人的；人类的。Clean drinking water is a basic human need.",
+  ),
+];
+
+const a2l22 = CEFR_LESSONS.find((s) => s.id === "c-a2-22");
+if (a2l22) {
+  a2l22.blurb = "CEFR A2 第 22 课（原站内容）：20 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l22.extracted = {
+    practiceEasy: CEFR_A2_L22_PRACTICE,
+    dictationWords: ["independent", "injury", "ideal", "insect", "hurt", "incredible", "human", "increase", "image", "individual"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;

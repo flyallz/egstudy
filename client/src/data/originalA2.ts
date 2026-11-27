@@ -381,17 +381,17 @@ export const A2_TWENTIETH_LESSON: OriginalA2Word[] = [
   ["guy", "/ɡaɪ/", "名词", "家伙；小伙子", "口语词；guys 也可称呼一群人", "That guy works in my office.", "Hi guys, are you ready?"],
   ["habit", "/hæbɪt/", "名词", "习惯", "可数名词；a good/bad habit = 好／坏习惯", "Reading before bed is a good habit.", "He has a habit of arriving late."],
 ];
-// 第 21 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
+// 第 21 课：英文内容按原站 CSV 顺序、课次词数重排；音标已按 2026-11-28 原站卡片逐张核对（第 23–40 课音标尚待核对）。
 export const A2_TWENTY_FIRST_LESSON: OriginalA2Word[] = [
   ["hall", "/hɔːl/", "名词", "门厅；走廊；大厅", "可数名词", "Leave your shoes in the hall.", "The concert is in the main hall."],
-  ["happily", "/ˈhæpɪli/", "副词", "高兴地；愉快地", "happy 的副词形式", "The children played happily all afternoon.", "She happily agreed to help."],
-  ["headache", "/ˈhedeɪk/", "名词", "头痛", "可数名词；have a headache = 头痛", "I have a bad headache.", "Loud noise gives me a headache."],
+  ["happily", "/hæpɪli/", "副词", "高兴地；愉快地", "happy 的副词形式", "The children played happily all afternoon.", "She happily agreed to help."],
+  ["headache", "/hedeɪk/", "名词", "头痛", "可数名词；have a headache = 头痛", "I have a bad headache.", "Loud noise gives me a headache."],
   ["heart", "/hɑːt/", "名词", "心脏；心；内心", "可数名词；learn by heart = 背熟", "The doctor listened to my heart.", "She learned the poem by heart."],
   ["heat", "/hiːt/", "名词", "热；高温", "通常不可数", "I cannot work in this heat.", "Cook the rice over a low heat."],
-  ["heavy", "/ˈhevi/", "形容词", "重的；猛烈的", "heavy rain = 大雨；heavy traffic = 交通繁忙", "This box is too heavy for me.", "We drove through heavy rain."],
+  ["heavy", "/hevi/", "形容词", "重的；猛烈的", "heavy rain = 大雨；heavy traffic = 交通繁忙", "This box is too heavy for me.", "We drove through heavy rain."],
   ["height", "/haɪt/", "名词", "高度；身高", "读作 /haɪt/，字母 gh 不发音", "What is your height?", "The height of the tower is sixty metres."],
-  ["helpful", "/ˈhelpfl/", "形容词", "有帮助的；乐于助人的", "可形容人或建议", "The shop assistant was very helpful.", "That was a helpful suggestion."],
-  ["hero", "/ˈhɪərəʊ/", "名词", "英雄；主角", "复数为 heroes", "The firefighter was a real hero.", "He is the hero of the story."],
+  ["helpful", "/helpfl/", "形容词", "有帮助的；乐于助人的", "可形容人或建议", "The shop assistant was very helpful.", "That was a helpful suggestion."],
+  ["hero", "/hɪərəʊ/", "名词", "英雄；主角", "复数为 heroes", "The firefighter was a real hero.", "He is the hero of the story."],
   ["hers", "/hɜːz/", "代词", "她的；属于她的", "名词性物主代词，后面不再接名词", "This book is hers, not mine.", "The red bag is hers."],
   ["herself", "/hɜːˈself/", "代词", "她自己；她亲自", "女性主语对应的反身代词", "She hurt herself while cooking.", "She made the dress herself."],
   ["hide", "/haɪd/", "动词", "躲藏；藏起", "不规则动词：hide–hid–hidden", "Children love to hide behind the curtains.", "He hid the money under the bed."],
@@ -399,33 +399,33 @@ export const A2_TWENTY_FIRST_LESSON: OriginalA2Word[] = [
   ["hill", "/hɪl/", "名词", "小山；山丘", "可数名词；通常比 mountain 矮", "Their house is on a hill.", "We cycled up the hill slowly."],
   ["himself", "/hɪmˈself/", "代词", "他自己；他亲自", "男性主语对应的反身代词", "He cut himself while shaving.", "He built the shelf himself."],
   ["hit", "/hɪt/", "动词", "击打；撞到", "不规则动词：hit–hit–hit", "The ball hit the window.", "She hit her head on the door."],
-  ["hockey", "/ˈhɒki/", "名词", "曲棍球", "不可数名词；ice hockey = 冰球", "They play hockey in winter.", "Ice hockey is popular in Canada."],
+  ["hockey", "/hɒki/", "名词", "曲棍球", "不可数名词；ice hockey = 冰球", "They play hockey in winter.", "Ice hockey is popular in Canada."],
   ["hold", "/həʊld/", "动词", "拿着；握住；举办", "不规则动词：hold–held–held", "Hold my bag for a moment.", "The school holds a concert every year."],
   ["hole", "/həʊl/", "名词", "洞；孔；坑", "可数名词", "There is a hole in my sock.", "The dog dug a hole in the garden."],
   ["huge", "/hjuːdʒ/", "形容词", "巨大的；庞大的", "程度比 big 强", "They have a huge garden.", "The film was a huge success."],
 ];
-// 第 22 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
+// 第 22 课：英文内容按原站 CSV 顺序、课次词数重排；音标已按 2026-11-28 原站卡片逐张核对（第 23–40 课音标尚待核对）。
 export const A2_TWENTY_SECOND_LESSON: OriginalA2Word[] = [
-  ["human", "/ˈhjuːmən/", "形容词", "人的；人类的", "human body = 人体；human rights = 人权", "The human body needs water.", "Human rights must be respected."],
+  ["human", "/hjuːmən/", "形容词", "人的；人类的", "human body = 人体；human rights = 人权", "The human body needs water.", "Human rights must be respected."],
   ["hurt", "/hɜːt/", "动词", "使受伤；疼痛", "不规则动词：hurt–hurt–hurt", "My back hurts today.", "He hurt his knee playing football."],
   ["ideal", "/aɪˈdiːəl/", "形容词", "理想的；最佳的", "the ideal place for something = 做某事的理想地点", "This is an ideal place for a picnic.", "She is the ideal person for the job."],
   ["identify", "/aɪˈdentɪfaɪ/", "动词", "认出；确定", "identify a person/problem = 认出某人／确定问题", "Can you identify the man in the photo?", "We must identify the cause first."],
   ["ill", "/ɪl/", "形容词", "生病的；不适的", "英式英语常用，美式英语也常用 sick", "She has been ill for a week.", "He felt ill after the journey."],
-  ["illness", "/ˈɪlnəs/", "名词", "疾病；患病", "指一种疾病时可数；a serious illness = 重病", "A long illness kept him at home.", "Many illnesses start with a fever."],
-  ["image", "/ˈɪmɪdʒ/", "名词", "图像；形象", "可数名词", "The image on the screen is blurred.", "The company wants a modern image."],
+  ["illness", "/ɪlnəs/", "名词", "疾病；患病", "指一种疾病时可数；a serious illness = 重病", "A long illness kept him at home.", "Many illnesses start with a fever."],
+  ["image", "/ɪmɪdʒ/", "名词", "图像；形象", "可数名词", "The image on the screen is blurred.", "The company wants a modern image."],
   ["immediately", "/ɪˈmiːdiətli/", "副词", "立刻；马上", "近义短语 at once", "Call the doctor immediately.", "She answered immediately."],
   ["impossible", "/ɪmˈpɒsəbl/", "形容词", "不可能的；办不到的", "反义词 possible", "It is impossible to finish today.", "Nothing is impossible if you try."],
   ["included", "/ɪnˈkluːdɪd/", "形容词", "包括在内的；已包含的", "可放在名词后：breakfast included = 含早餐", "The price has breakfast included.", "Service is included in the bill."],
   ["including", "/ɪnˈkluːdɪŋ/", "介词", "包括；连……在内", "放在名词前", "Ten people came, including the teacher.", "The tour costs 50 dollars including lunch."],
   ["increase", "/ɪnˈkriːs/", "动词", "增加；增长", "反义词 decrease", "Prices increased last month.", "Walking increases your energy."],
   ["incredible", "/ɪnˈkredəbl/", "形容词", "难以置信的；惊人的", "形容令人惊讶的事物", "The view from the top is incredible.", "She has an incredible memory."],
-  ["independent", "/ˌɪndɪˈpendənt/", "形容词", "独立的；自主的", "independent of something = 不依赖某事物", "She is very independent for her age.", "The country became independent in 1945."],
-  ["individual", "/ˌɪndɪˈvɪdʒuəl/", "名词", "个人；个体", "指单独的一个人", "Each individual must sign the form.", "The rights of the individual matter."],
-  ["industry", "/ˈɪndəstri/", "名词", "工业；行业", "复数为 industries", "The car industry employs thousands.", "Tourism is a growing industry here."],
+  ["independent", "/ɪndɪˈpendənt/", "形容词", "独立的；自主的", "independent of something = 不依赖某事物", "She is very independent for her age.", "The country became independent in 1945."],
+  ["individual", "/ɪndɪˈvɪdʒuəl/", "名词", "个人；个体", "指单独的一个人", "Each individual must sign the form.", "The rights of the individual matter."],
+  ["industry", "/ɪndəstri/", "名词", "工业；行业", "复数为 industries", "The car industry employs thousands.", "Tourism is a growing industry here."],
   ["informal", "/ɪnˈfɔːml/", "形容词", "非正式的；随意的", "反义词 formal", "It was an informal meeting.", "Use informal language with friends."],
-  ["injury", "/ˈɪndʒəri/", "名词", "伤；损伤", "复数为 injuries", "He missed the match because of an injury.", "The injuries were not serious."],
-  ["insect", "/ˈɪnsekt/", "名词", "昆虫", "可数名词", "Bees are useful insects.", "Insects bite more in summer."],
-  ["inside", "/ˌɪnˈsaɪd/", "介词", "在……里面", "反义词 outside", "Wait inside the building.", "There is a letter inside the box."],
+  ["injury", "/ɪndʒəri/", "名词", "伤；损伤", "复数为 injuries", "He missed the match because of an injury.", "The injuries were not serious."],
+  ["insect", "/ɪnsekt/", "名词", "昆虫", "可数名词", "Bees are useful insects.", "Insects bite more in summer."],
+  ["inside", "/ɪnˈsaɪd/", "介词", "在……里面", "反义词 outside", "Wait inside the building.", "There is a letter inside the box."],
 ];
 // 第 23 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
 export const A2_TWENTY_THIRD_LESSON: OriginalA2Word[] = [
