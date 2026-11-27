@@ -28,7 +28,6 @@ import { A2_SO_SUCH } from "./currentSiteA2SoSuch";
 import { A2_LINKERS } from "./currentSiteA2Linkers";
 import { A2_INDEFINITE } from "./currentSiteA2Indefinite";
 import { A2_QUANTIFIERS } from "./currentSiteA2Quantifiers";
-import { A1_TAIL_LESSONS } from "./a1Tail";
 import { A2_FIRST_LESSON, A2_SECOND_LESSON, A2_THIRD_LESSON, A2_FOURTH_LESSON, A2_FIFTH_LESSON, A2_SIXTH_LESSON, A2_SEVENTH_LESSON, A2_EIGHTH_LESSON, A2_NINTH_LESSON, A2_TENTH_LESSON, A2_ELEVENTH_LESSON, A2_TWELFTH_LESSON, A2_THIRTEENTH_LESSON, A2_FOURTEENTH_LESSON, A2_FIFTEENTH_LESSON, A2_SIXTEENTH_LESSON, A2_SEVENTEENTH_LESSON, A2_EIGHTEENTH_LESSON, A2_NINETEENTH_LESSON, A2_TWENTIETH_LESSON, A2_TWENTY_FIRST_LESSON, A2_TWENTY_SECOND_LESSON, A2_TWENTY_THIRD_LESSON, A2_TWENTY_FOURTH_LESSON, A2_TWENTY_FIFTH_LESSON, A2_TWENTY_SIXTH_LESSON, A2_TWENTY_SEVENTH_LESSON, A2_TWENTY_EIGHTH_LESSON, A2_TWENTY_NINTH_LESSON, A2_THIRTIETH_LESSON, A2_THIRTY_FIRST_LESSON, A2_THIRTY_SECOND_LESSON, A2_THIRTY_THIRD_LESSON, A2_THIRTY_FOURTH_LESSON, A2_THIRTY_FIFTH_LESSON, A2_THIRTY_SIXTH_LESSON, A2_THIRTY_SEVENTH_LESSON, A2_THIRTY_EIGHTH_LESSON, A2_THIRTY_NINTH_LESSON, A2_FORTIETH_LESSON } from "./originalA2";
 import { B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON } from "./originalB1";
 import { B2_FIRST_LESSON, B2_SECOND_LESSON, B2_THIRD_LESSON, B2_FOURTH_LESSON, B2_FIFTH_LESSON, B2_SIXTH_LESSON, B2_SEVENTH_LESSON, B2_EIGHTH_LESSON, B2_NINTH_LESSON, B2_TENTH_LESSON, B2_ELEVENTH_LESSON, B2_TWELFTH_LESSON, B2_THIRTEENTH_LESSON, B2_FOURTEENTH_LESSON, B2_FIFTEENTH_LESSON, B2_SIXTEENTH_LESSON, B2_SEVENTEENTH_LESSON, B2_EIGHTEENTH_LESSON, B2_NINETEENTH_LESSON, B2_TWENTIETH_LESSON, B2_TWENTY_FIRST_LESSON, B2_TWENTY_SECOND_LESSON, B2_TWENTY_THIRD_LESSON, B2_TWENTY_FOURTH_LESSON, B2_TWENTY_FIFTH_LESSON, B2_TWENTY_SIXTH_LESSON, B2_TWENTY_SEVENTH_LESSON } from "./originalB2";
@@ -4368,7 +4367,7 @@ function buildCefrLessons(): VocabSet[] {
 
 export const CEFR_LESSONS: VocabSet[] = buildCefrLessons();
 
-// ---------------- CEFR 词汇 A1 第 1–42 课（原站提取，作者授权翻译） ----------------
+// ---------------- CEFR 词汇 A1 第 1–45 课（原站提取，作者授权翻译） ----------------
 // 内容全部来自原站提取（词卡 / 简单档练习 / 听写），不自编、不保留越南语；
 // 原站词卡只显示英文例句，没有越南语例句译文；这里保留英文，exampleCn 留空。
 // 练习答案一律按答案文字定位（options.indexOf），不按字母；原站重复出题照原样保留，不去重。
@@ -6913,6 +6912,207 @@ const CEFR_A1_L42_PRACTICE: QuizQuestion[] = [
   ),
 ];
 
+const CEFR_A1_L43_WORDS: EW[] = [
+  ["turn", "/tɜːn/", "动词", "转；转动", "turn left/right = 左转/右转；turn on/off = 打开/关掉（灯、机器）。也可以作名词：轮次。", "Turn left at the corner.", "Please turn off the light."],
+  ["waiter", "/weɪtə/", "名词", "服务员", "the waiter brings the food = 服务员送上食物", "The waiter gave us the menu.", "I asked the waiter for some water."],
+  ["vegetable", "/vedʒtəbl/", "名词", "蔬菜", "常用复数 vegetables；eat vegetables = 吃蔬菜", "I eat vegetables every day.", "Carrots are my favourite vegetable."],
+  ["up", "/ʌp/", "副词", "上", "反义词：down；stand up, get up = 站起来，起床", "The children jump up and down.", "The balloon went up into the sky."],
+  ["upstairs", "/ʌpˈsteəz/", "副词", "在楼上", "go upstairs = 上楼；反义词：downstairs", "My room is upstairs.", "She went upstairs to sleep."],
+  ["useful", "/juːsfl/", "形容词", "有用的", "useful for something = 对某事有用", "This book is very useful.", "A map is useful when you are lost."],
+  ["until", "/ənˈtɪl/", "介词", "直到（标准说法，书面语也用）", "既是介词也是连词；wait until = 等到……", "We waited until noon.", "Stay here until I come back."],
+  ["twenty", "/twenti/", "数词", "二十", "数字 20", "She is twenty years old.", "There are twenty students in class."],
+  ["twelve", "/twelv/", "数词", "十二", "数字 12；twelve o'clock = 12 点", "I have twelve pencils.", "The clock shows twelve."],
+  ["visitor", "/vɪzɪtə/", "名词", "访客；游客", "a visitor to a place = 到某地参观的人", "The museum has many visitors on Sunday.", "A visitor is waiting for you outside."],
+  ["understand", "/ʌndəˈstænd/", "动词", "理解；明白", "过去式是 understood；understand something = 理解某事", "I don't understand this word.", "Do you understand the question?"],
+  ["village", "/vɪlɪdʒ/", "名词", "村庄", "live in a village = 住在村里；a small village = 小村庄", "My grandmother lives in a small village.", "There is only one shop in the village."],
+  ["two", "/tuː/", "数词", "二", "数字 2", "I have two sisters.", "Two and two make four."],
+  ["umbrella", "/ʌmˈbrelə/", "名词", "雨伞", "open/close an umbrella = 打开/收起雨伞", "Take an umbrella; it's raining.", "She lost her umbrella on the bus."],
+  ["twice", "/twaɪs/", "副词", "两次", "twice a week = 一周两次", "I eat fish twice a week.", "He called me twice today."],
+  ["wait", "/weɪt/", "动词", "等待", "wait for someone/something = 等待某人/某事", "Please wait for me at the door.", "We wait for the bus every morning."],
+  ["use", "/juːz/", "动词", "使用", "也可以作名词（用途）；use something to do something = 用某物做某事", "He uses a computer at work.", "We use water every day."],
+  ["under", "/ʌndə/", "介词", "在……下面", "反义词：over；under the table = 在桌子下面", "The cat is under the chair.", "My shoes are under the bed."],
+  ["vacation", "/veɪˈkeɪʃn/", "名词", "假期", "假期，美式说法：on vacation；英式说 on holiday；节日两地都叫 holiday。", "We are on vacation in Da Nang.", "Summer vacation starts in June."],
+  ["type", "/taɪp/", "名词", "类型；种类", "主要意思是名词“类型、种类”；也可以作动词“打字”；a type of = 一种……", "What type of music do you like?", "This is a new type of phone."],
+  ["visit", "/vɪzɪt/", "动词", "参观；拜访", "visit someone/somewhere = 拜访某人/参观某地", "We visit our grandparents every summer.", "I want to visit London one day."],
+  ["video", "/vɪdiəʊ/", "名词", "视频", "watch a video = 看视频；make a video = 拍视频", "I watch a video on my phone.", "She made a short video of her cat."],
+  ["us", "/ʌs/", "代词", "我们（宾格）", "we 的宾格；with us, tell us = 和我们一起，告诉我们", "Come with us to the park.", "He gave us some candy."],
+  ["university", "/juːnɪˈvɜːsəti/", "名词", "大学", "go to university = 上大学；study at university = 在大学学习", "She studies at a university.", "My brother is at university now."],
+  ["uncle", "/ʌŋkl/", "名词", "叔叔；舅舅；伯伯", "父母的兄弟，或姑姨的丈夫；加名字称呼：uncle Tom = 汤姆叔叔。", "My uncle lives in Hanoi.", "Uncle Tom is very kind."],
+  ["usually", "/juːʒuəli/", "副词", "通常", "频率副词，放在主要动词前面", "I usually get up early.", "She usually drinks tea in the morning."],
+  ["very", "/veri/", "副词", "非常", "程度副词，放在形容词或副词前面", "This soup is very hot.", "She runs very fast."],
+];
+
+const CEFR_A1_L43_PRACTICE: QuizQuestion[] = [
+  tfQ("“uncle”的意思是“大学”，对还是错？", "错", "“uncle”的意思是“叔叔；舅舅；伯伯”。“大学”是“university”的意思。"),
+  chQ("哪个单词的意思是“两次”？", ["type", "umbrella", "two", "twice"], "twice", "“twice”的意思是“两次”。例句：I eat fish twice a week."),
+  matchQ(
+    [["university", "大学"], ["until", "直到（标准说法，书面语也用）"], ["up", "上"], ["upstairs", "在楼上"]],
+    ["直到（标准说法，书面语也用）", "上", "在楼上", "大学"],
+    "university = 大学 · until = 直到（标准说法，书面语也用） · up = 上 · upstairs = 在楼上",
+  ),
+  chQ("“upstairs”是什么意思？", ["在楼上", "有用的", "使用", "我们（宾格）"], "在楼上", "“upstairs”的意思是“在楼上”。例句：She went upstairs to sleep."),
+  tfQ("“video”的意思是“访客；游客”，对还是错？", "错", "“video”的意思是“视频”。“访客；游客”是“visitor”的意思。"),
+  chQ("选一个意思是“上”的单词完成句子：The children jump _____ and down.", ["use", "upstairs", "up", "us"], "up", "“up”的意思是“上”。例句：The children jump up and down."),
+  chQ("“visit”是什么意思？", ["参观；拜访", "访客；游客", "服务员", "等待"], "参观；拜访", "“visit”的意思是“参观；拜访”。例句：We visit our grandparents every summer."),
+  fillQ(
+    "The exam was ___ difficult, and almost nobody finished on time.",
+    "The exam was very difficult, and almost nobody finished on time.",
+    "very",
+    "“very” = 非常。The exam was very difficult, and almost nobody finished on time.",
+  ),
+  tfQ("“umbrella”的意思是“雨伞”，对还是错？", "对", "“umbrella”的意思是“雨伞”。"),
+  chQ("“type”是什么意思？", ["在……下面", "叔叔；舅舅；伯伯", "雨伞", "类型；种类"], "类型；种类", "“type”的意思是“类型；种类”。例句：What type of music do you like?"),
+  matchQ(
+    [["visitor", "访客；游客"], ["wait", "等待"], ["waiter", "服务员"], ["turn", "转；转动"]],
+    ["服务员", "访客；游客", "等待", "转；转动"],
+    "visitor = 访客；游客 · wait = 等待 · waiter = 服务员 · turn = 转；转动",
+  ),
+  chQ("选一个意思是“我们（宾格）”的单词完成句子：Come with _____ to the park.", ["usually", "us", "use", "useful"], "us", "“us”的意思是“我们（宾格）”。例句：Come with us to the park."),
+  tfQ("“two”的意思是“叔叔；舅舅；伯伯”，对还是错？", "错", "“two”的意思是“二”。“叔叔；舅舅；伯伯”是“uncle”的意思。"),
+  chQ("哪个单词的意思是“理解；明白”？", ["university", "uncle", "until", "understand"], "understand", "“understand”的意思是“理解；明白”。例句：I don't understand this word."),
+  chQ("选一个意思是“在……下面”的单词完成句子：The cat is _____ the chair.", ["under", "understand", "university", "until"], "under", "“under”的意思是“在……下面”。例句：The cat is under the chair."),
+  fillQ(
+    "We should ___ less plastic to protect the environment.",
+    "We should use less plastic to protect the environment.",
+    "use",
+    "“use” = 使用。We should use less plastic to protect the environment.",
+  ),
+];
+
+const CEFR_A1_L44_WORDS: EW[] = [
+  ["who", "/huː/", "代词", "谁", "who = 谁，用于问人", "Who is that man?", "Who are you?"],
+  ["west", "/west/", "名词", "西方；西边", "in the west = 在西方；to the west of = 在……的西边", "The sun goes down in the west.", "They live in the west of the city."],
+  ["water", "/wɔːtə/", "名词", "水", "a glass of water = 一杯水；drink water = 喝水", "Can I have some water, please?", "Fish live in the water."],
+  ["wake", "/weɪk/", "动词", "醒来", "wake up in the morning = 早上醒来", "I wake up at six o'clock.", "The baby wakes up when it is noisy."],
+  ["website", "/websaɪt/", "名词", "网站", "visit a website = 访问网站", "This website has many free lessons.", "I found the news on their website."],
+  ["wash", "/wɒʃ/", "动词", "洗；洗涤", "wash your hands = 洗手；wash the dishes = 洗碗", "I wash my hands before dinner.", "She washes the car on Saturday."],
+  ["what", "/wɒt/", "代词", "什么", "疑问词；What is this? = 这是什么？", "What is this red fruit?", "What is in your bag?"],
+  ["watch", "/wɒtʃ/", "动词", "观看；（名词）手表", "指观看正在进行的东西：watch TV, watch a match = 看电视、看比赛；look at 是把目光投向，see 是看见。名词 a watch = 手表。", "They watch a football game on TV.", "My new watch is black."],
+  ["weekend", "/wiːkˈend/", "名词", "周末", "at the weekend（英式），on the weekend（美式）", "We stay at home on the weekend.", "What do you do at the weekend?"],
+  ["walk", "/wɔːk/", "动词", "步行；散步", "go for a walk = 去散步；walk to somewhere = 步行去某地", "I walk to school every day.", "Let's walk in the park after lunch."],
+  ["when", "/wen/", "副词", "什么时候", "问时间；也可以作连词，意思是“当……时”", "When does the film start?", "When is your birthday?"],
+  ["warm", "/wɔːm/", "形容词", "温暖的", "warm weather = 温暖的天气；warm clothes = 暖和的衣服", "This soup is still warm.", "Wear a warm coat in winter."],
+  ["white", "/waɪt/", "形容词", "白色的", "表示颜色；a white shirt = 白衬衫", "The snow is white.", "I like my white shoes."],
+  ["week", "/wiːk/", "名词", "星期；周", "this week = 这周；next week = 下周", "There are seven days in a week.", "I am very busy this week."],
+  ["well", "/wel/", "副词", "好（副词）；健康（形容词）", "good 的副词形式，修饰动词：She sings well（不说 sings good）；在 be、feel 后面是形容词，意思是“健康”：I don't feel well = 我感觉不舒服。", "She sings very well.", "I don't feel well today."],
+  ["where", "/weə/", "副词", "在哪里", "问地点；Where are you? = 你在哪里？", "Where do you live?", "Where is my bag?"],
+  ["we", "/wiː/", "代词", "我们", "复数主语；we are = 我们是", "We are students in the same class.", "We often eat lunch together."],
+  ["which", "/wɪtʃ/", "限定词", "哪一个", "在几样东西里选择；which one? = 哪一个？", "Which colour do you like?", "Which bus goes to the park?"],
+  ["Wednesday", "/wenzdeɪ/", "名词", "星期三", "永远大写；on Wednesday = 在星期三", "We have English class on Wednesday.", "Next Wednesday is my birthday."],
+  ["want", "/wɒnt/", "动词", "想要", "want to do something = 想要做某事", "I want a cup of tea.", "She wants to learn English."],
+  ["welcome", "/welkəm/", "感叹词", "欢迎", "也可以用作动词；welcome to ... = 欢迎来到……", "Welcome to our school!", "Welcome home, Dad!"],
+  ["why", "/waɪ/", "副词", "为什么", "why ... because ... = 为什么……因为……", "Why are you sad?", "Why is he late?"],
+  ["wife", "/waɪf/", "名词", "妻子", "复数：wives", "His wife is a teacher.", "My wife likes coffee."],
+  ["way", "/weɪ/", "名词", "路；方法", "the way to somewhere = 去某地的路", "Can you show me the way to the station?", "This is the best way to learn."],
+  ["wear", "/weə/", "动词", "穿；戴", "wear clothes, glasses 或 a hat = 穿衣服、戴眼镜或戴帽子；正在穿：I am wearing a blue shirt；习惯：She wears glasses.", "I am wearing a blue shirt today.", "She wears glasses when she reads."],
+  ["weather", "/weðə/", "名词", "天气", "永远单数；How is the weather? = 天气怎么样？", "The weather is cold today.", "What is the weather like in London?"],
+  ["wall", "/wɔːl/", "名词", "墙", "a picture on the wall = 墙上的一幅画", "There is a clock on the wall.", "They painted the wall white."],
+];
+
+const CEFR_A1_L44_PRACTICE: QuizQuestion[] = [
+  tfQ("“when”的意思是“什么时候”，对还是错？", "对", "“when”的意思是“什么时候”。"),
+  chQ("哪个单词的意思是“我们”？", ["west", "we", "what", "when"], "we", "“we”的意思是“我们”。例句：We are students in the same class."),
+  matchQ(
+    [["west", "西方；西边"], ["what", "什么"], ["when", "什么时候"], ["where", "在哪里"]],
+    ["什么", "在哪里", "什么时候", "西方；西边"],
+    "west = 西方；西边 · what = 什么 · when = 什么时候 · where = 在哪里",
+  ),
+  chQ("“welcome”是什么意思？", ["西方；西边", "什么", "欢迎", "好（副词）；健康（形容词）"], "欢迎", "“welcome”的意思是“欢迎”。例句：Welcome to our school!"),
+  tfQ("“who”的意思是“谁”，对还是错？", "对", "“who”的意思是“谁”。"),
+  chQ("选一个意思是“水”的单词完成句子：Can I have some _____, please?", ["wash", "water", "watch", "week"], "water", "“water”的意思是“水”。例句：Can I have some water, please?"),
+  chQ("“warm”是什么意思？", ["温暖的", "白色的", "妻子", "路；方法"], "温暖的", "“warm”的意思是“温暖的”。例句：This soup is still warm."),
+  fillQ(
+    "He did ___ in the exam, getting a higher mark than expected.",
+    "He did well in the exam, getting a higher mark than expected.",
+    "well",
+    "“well” = 好（副词）；健康（形容词）。He did well in the exam, getting a higher mark than expected.",
+  ),
+  tfQ("“Wednesday”的意思是“欢迎”，对还是错？", "错", "“Wednesday”的意思是“星期三”。“欢迎”是“welcome”的意思。"),
+  chQ("“wife”是什么意思？", ["墙", "步行；散步", "醒来", "妻子"], "妻子", "“wife”的意思是“妻子”。例句：His wife is a teacher."),
+  matchQ(
+    [["wear", "穿；戴"], ["weather", "天气"], ["website", "网站"], ["Wednesday", "星期三"]],
+    ["星期三", "天气", "穿；戴", "网站"],
+    "wear = 穿；戴 · weather = 天气 · website = 网站 · Wednesday = 星期三",
+  ),
+  chQ("选一个意思是“步行；散步”的单词完成句子：I _____ to school every day.", ["wall", "warm", "website", "walk"], "walk", "“walk”的意思是“步行；散步”。例句：I walk to school every day."),
+  tfQ("“want”的意思是“观看；（名词）手表”，对还是错？", "错", "“want”的意思是“想要”。“观看；（名词）手表”是“watch”的意思。"),
+  chQ("哪个单词的意思是“为什么”？", ["week", "who", "where", "why"], "why", "“why”的意思是“为什么”。例句：Why are you sad?"),
+  chQ("选一个意思是“路；方法”的单词完成句子：Can you show me the _____ to the station?", ["when", "want", "way", "well"], "way", "“way”的意思是“路；方法”。例句：Can you show me the way to the station?"),
+  fillQ(
+    "A loud noise made the child _____ in the middle of the night.",
+    "A loud noise made the child wake in the middle of the night.",
+    "wake",
+    "“wake” = 醒来。A loud noise made the child wake in the middle of the night.",
+  ),
+];
+
+const CEFR_A1_L45_WORDS: EW[] = [
+  ["with", "/wɪð/", "介词", "和；一起", "with/without = 有/没有", "Come with me.", "I live with my parents."],
+  ["you", "/juː/", "代词", "你；你们", "you 单复数同形", "Can you swim?", "I like you."],
+  ["worker", "/wɜːkə/", "名词", "工人", "factory worker = 工厂工人", "He is a factory worker.", "The workers are tired."],
+  ["young", "/jʌŋ/", "形容词", "年轻的", "young 的反义词是 old", "She is very young.", "Young children need sleep."],
+  ["yourself", "/jɔːˈself/", "代词", "你自己", "by yourself = 独自一人", "Did you do it yourself?", "Be proud of yourself."],
+  ["wine", "/waɪn/", "名词", "葡萄酒", "a glass of wine = 一杯葡萄酒", "She likes red wine.", "They drank wine at dinner."],
+  ["win", "/wɪn/", "动词", "赢；获胜", "win a game/prize = 赢得比赛/奖品", "I hope we win the game.", "He wants to win the race."],
+  ["world", "/wɜːld/", "名词", "世界", "around the world = 世界各地", "English is spoken around the world.", "She wants to see the world."],
+  ["yeah", "/jeə/", "感叹词", "嗯；是啊（口语）", "yeah = yes 的口语说法，更随意", "Yeah, I agree.", "Yeah, that sounds good."],
+  ["your", "/jɔː/", "限定词", "你的", "your = you 的所有格", "Is this your bag?", "I like your shoes."],
+  ["would", "/wʊd/", "情态动词", "会；想要（客气说法）", "would like = 想要，比 want 更客气（I would like a cup of tea）；like 表示一般的喜好（I like tea）。Would you…? 是客气的请求。", "I would like a cup of tea.", "Would you help me, please?"],
+  ["yellow", "/jeləʊ/", "形容词", "黄色的", "表示颜色：黄色", "The sun is yellow.", "She has a yellow dress."],
+  ["woman", "/wʊmən/", "名词", "女人", "复数：women", "The woman is reading a book.", "That woman is my teacher."],
+  ["yes", "/jes/", "感叹词", "是；好的", "yes 比 yeah 更正式", "Yes, I can help you.", "Yes, this is my book."],
+  ["without", "/wɪˈðaʊt/", "介词", "没有", "without = 没有（with 的反义词）", "I can't see without my glasses.", "She left without a word."],
+  ["window", "/wɪndəʊ/", "名词", "窗户", "open/close the window = 打开/关上窗户", "Please open the window.", "The cat is near the window."],
+  ["write", "/raɪt/", "动词", "写", "write a letter/email = 写信/写邮件", "I write a letter to my friend.", "Please write your name here."],
+  ["word", "/wɜːd/", "名词", "单词；话", "a new word = 新单词；in other words = 换句话说", "This word is difficult.", "I learn ten new words a day."],
+  ["work", "/wɜːk/", "动词", "工作", "动词：工作（work in a shop, work hard = 在商店工作、努力工作）。作名词是不可数名词，指工作本身（a lot of work = 很多工作）；具体的一份工作说 a job，不说 a work。", "I work in an office.", "She works every day."],
+  ["winter", "/wɪntə/", "名词", "冬天", "in winter = 在冬天", "It is cold in winter.", "I love the winter snow."],
+  ["year", "/jɪə/", "名词", "年", "this year = 今年；every year = 每年", "My brother is nine years old.", "We meet once a year."],
+  ["writing", "/raɪtɪŋ/", "名词", "写作；文章", "practice writing = 练习写作", "Her writing is very clear.", "I enjoy writing in English."],
+  ["wrong", "/rɒŋ/", "形容词", "错的", "right or wrong = 对还是错", "This answer is wrong.", "You have the wrong number."],
+  ["wonderful", "/wʌndəfl/", "形容词", "极好的；美妙的", "a wonderful day/idea = 美好的一天/绝妙的主意", "We had a wonderful time.", "What a wonderful idea!"],
+  ["will", "/wɪl/", "情态动词", "将；会", "will + 动词原形（将来时）", "We will travel next month.", "She will be happy."],
+  ["writer", "/raɪtə/", "名词", "作家", "a famous writer = 著名作家", "She is a famous writer.", "The writer lives in London."],
+  ["yesterday", "/jestədeɪ/", "副词", "昨天", "yesterday 与过去时连用", "I saw her yesterday.", "We played football yesterday."],
+];
+
+const CEFR_A1_L45_PRACTICE: QuizQuestion[] = [
+  tfQ("“yourself”的意思是“窗户”，对还是错？", "错", "“yourself”的意思是“你自己”。“窗户”是“window”的意思。"),
+  chQ("哪个单词的意思是“写作；文章”？", ["yeah", "year", "wrong", "writing"], "writing", "“writing”的意思是“写作；文章”。例句：Her writing is very clear."),
+  matchQ(
+    [["window", "窗户"], ["wine", "葡萄酒"], ["winter", "冬天"], ["with", "和；一起"]],
+    ["冬天", "窗户", "葡萄酒", "和；一起"],
+    "window = 窗户 · wine = 葡萄酒 · winter = 冬天 · with = 和；一起",
+  ),
+  chQ("“with”是什么意思？", ["女人", "没有", "和；一起", "极好的；美妙的"], "和；一起", "“with”的意思是“和；一起”。例句：Come with me."),
+  tfQ("“world”的意思是“世界”，对还是错？", "对", "“world”的意思是“世界”。"),
+  chQ("选一个意思是“作家”的单词完成句子：She is a famous _____.", ["wrong", "writer", "yeah", "writing"], "writer", "“writer”的意思是“作家”。例句：She is a famous writer."),
+  chQ("“winter”是什么意思？", ["和；一起", "女人", "没有", "冬天"], "冬天", "“winter”的意思是“冬天”。例句：It is cold in winter."),
+  fillQ(
+    "Please ____ your name at the top of the page using a pen.",
+    "Please write your name at the top of the page using a pen.",
+    "write",
+    "“write” = 写。Please write your name at the top of the page using a pen.",
+  ),
+  tfQ("“work”的意思是“会；想要（客气说法）”，对还是错？", "错", "“work”的意思是“工作”。“会；想要（客气说法）”是“would”的意思。"),
+  chQ("“young”是什么意思？", ["你自己", "你的", "年轻的", "将；会"], "年轻的", "“young”的意思是“年轻的”。例句：She is very young."),
+  matchQ(
+    [["woman", "女人"], ["wonderful", "极好的；美妙的"], ["word", "单词；话"], ["work", "工作"]],
+    ["单词；话", "女人", "极好的；美妙的", "工作"],
+    "woman = 女人 · wonderful = 极好的；美妙的 · word = 单词；话 · work = 工作",
+  ),
+  chQ("选一个意思是“葡萄酒”的单词完成句子：She likes red _____.", ["with", "without", "winter", "wine"], "wine", "“wine”的意思是“葡萄酒”。例句：She likes red wine."),
+  tfQ("“would”的意思是“会；想要（客气说法）”，对还是错？", "对", "“would”的意思是“会；想要（客气说法）”。"),
+  chQ("哪个单词的意思是“你的”？", ["win", "will", "your", "yourself"], "your", "“your”的意思是“你的”。例句：Is this your bag?"),
+  chQ("哪个单词的意思是“年（十二个月）”？", ["yesterday", "year", "yellow", "yes"], "year", "“year”的意思是“年”。例句：My brother is nine years old."),
+  fillQ(
+    "When my friend asked if I wanted to join him, I said, '____, of course!'.",
+    "When my friend asked if I wanted to join him, I said, 'yeah, of course!'.",
+    "yeah",
+    "“yeah” = 嗯；是啊（口语）。When my friend asked if I wanted to join him, I said, 'yeah, of course!'.",
+  ),
+];
+
 function applyExtractedCefrA1() {
   const l1 = CEFR_LESSONS.find((s) => s.id === "c-a1-1");
   if (l1) {
@@ -7460,15 +7660,39 @@ function applyExtractedCefrA1() {
       totalStars: 10,
     };
   }
-  for (let lesson = 43; lesson <= 45; lesson++) {
-    const item = CEFR_LESSONS.find((s) => s.id === `c-a1-${lesson}`);
-    const sourceWords = A1_TAIL_LESSONS[lesson - 43];
-    if (!item || !sourceWords) continue;
-    item.words = sourceWords.map(ewToWord);
-    item.blurb = `CEFR A1 第 ${lesson} 课：27 个原站词条。词卡可学，练习、听写和发音题目待补。`;
-    item.extracted = {
-      practiceEasy: [],
-      dictationWords: [],
+  const l43 = CEFR_LESSONS.find((s) => s.id === "c-a1-43");
+  if (l43) {
+    l43.words = CEFR_A1_L43_WORDS.map(ewToWord);
+    l43.blurb = "CEFR A1 第 43 课（原站内容）：27 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l43.extracted = {
+      practiceEasy: CEFR_A1_L43_PRACTICE,
+      dictationWords: ["understand", "use", "university", "upstairs", "twenty", "useful", "wait", "type", "very", "twice"],
+      cardsXp: 35,
+      practiceXp: 50,
+      dictationXp: 50,
+      totalStars: 10,
+    };
+  }
+  const l44 = CEFR_LESSONS.find((s) => s.id === "c-a1-44");
+  if (l44) {
+    l44.words = CEFR_A1_L44_WORDS.map(ewToWord);
+    l44.blurb = "CEFR A1 第 44 课（原站内容）：27 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l44.extracted = {
+      practiceEasy: CEFR_A1_L44_PRACTICE,
+      dictationWords: ["wash", "wake", "west", "we", "when", "what", "why", "welcome", "well", "Wednesday"],
+      cardsXp: 35,
+      practiceXp: 50,
+      dictationXp: 50,
+      totalStars: 10,
+    };
+  }
+  const l45 = CEFR_LESSONS.find((s) => s.id === "c-a1-45");
+  if (l45) {
+    l45.words = CEFR_A1_L45_WORDS.map(ewToWord);
+    l45.blurb = "CEFR A1 第 45 课（原站内容）：27 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l45.extracted = {
+      practiceEasy: CEFR_A1_L45_PRACTICE,
+      dictationWords: ["wonderful", "you", "yellow", "will", "yesterday", "year", "yeah", "your", "worker", "yes"],
       cardsXp: 35,
       practiceXp: 50,
       dictationXp: 50,
