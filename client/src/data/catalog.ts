@@ -5648,6 +5648,117 @@ const CEFR_A1_L16_PRON_EASY: string[] = ["email", "eighteen", "eight", "east", "
 const CEFR_A1_L16_PRON_MEDIUM: string[] = ["during", "elephant", "egg", "driver", "eat", "easy", "eight", "each"];
 const CEFR_A1_L16_PRON_HARD: string[] = ["eight", "driver", "east", "eat", "else", "elephant", "email", "ear", "egg", "during"];
 
+// CEFR A1 第 17、18 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空），
+// 发音三档词表按原站呈现顺序。原站题干与反馈为越南语原文，此处译成中文；英文例句照录原站卡片 ex1；
+// 答案按答案文字定位，不按字母。第 17 课发音三档合起来漏 enjoy、ever 与 even，第 18 课漏 famous、
+// family 与 fact（原站词表安排，不补编）。第 18 课中等第 11 题原站语义有误：“The ___ works in the
+// fields every day.” 句意应填 farmer（人），原站给出的正确答案却是 farm（地点）——照原站收录，
+// 答案与完整句均作 farm，不改动。
+const CEFR_A1_L17_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“even”是什么意思？", ["曾经；从来", "事件；活动", "甚至；就连", "晚上"], "甚至；就连", "“even”的意思是“甚至；就连”。例句：He works every day, even on Sunday."),
+  matchQM(
+    [["exercise", "练习；锻炼"], ["expensive", "贵的；昂贵的"], ["end", "结尾；结束"], ["enjoy", "喜欢；享受"]],
+    ["贵的；昂贵的", "喜欢；享受", "结尾；结束", "练习；锻炼"],
+    "exercise = 练习；锻炼 · expensive = 贵的；昂贵的 · end = 结尾；结束 · enjoy = 喜欢；享受",
+  ),
+  fillQM("I'll give you an ___ of how the machine works.", "I'll give you an example of how the machine works.", "example", "“example”= 例子。I'll give you an example of how the machine works."),
+  chQM("“enjoy”是什么意思？", ["练习；锻炼", "结尾；结束", "喜欢；享受", "晚上"], "喜欢；享受", "“enjoy”的意思是“喜欢；享受”。例句：I enjoy listening to music."),
+  chQM("“end”是什么意思？", ["练习；锻炼", "结尾；结束", "晚上", "事件；活动"], "结尾；结束", "“end”的意思是“结尾；结束”。例句：The shop is at the end of the street."),
+  matchQM(
+    [["event", "事件；活动"], ["ever", "曾经；从来"], ["every", "每个；每个都"], ["everybody", "每个人"]],
+    ["曾经；从来", "每个；每个都", "每个人", "事件；活动"],
+    "event = 事件；活动 · ever = 曾经；从来 · every = 每个；每个都 · everybody = 每个人",
+  ),
+  fillQM("The trip was very ___; we saw many exciting places.", "The trip was very exciting; we saw many exciting places.", "exciting", "“exciting”= 令人兴奋的；刺激的。The trip was very exciting; we saw many exciting places."),
+  fillQM("She was very ___ when she heard the good news.", "She was very excited when she heard the good news.", "excited", "“excited”= 兴奋的；激动的。She was very excited when she heard the good news."),
+  chQM("“everyone”是什么意思？", ["每个人；人人", "一切；所有东西", "每个；每个都", "欧元"], "每个人；人人", "“everyone”的意思是“每个人；人人”。例句：Everyone was happy at the party."),
+  matchQM(
+    [["every", "每个；每个都"], ["everybody", "每个人"], ["everything", "一切；所有东西"], ["exam", "考试"]],
+    ["一切；所有东西", "每个；每个都", "每个人", "考试"],
+    "every = 每个；每个都 · everybody = 每个人 · everything = 一切；所有东西 · exam = 考试",
+  ),
+  fillQM("___ was happy at the party; all the guests were smiling.", "Everybody was happy at the party; all the guests were smiling.", "everybody", "“everybody”= 每个人。Everybody was happy at the party; all the guests were smiling."),
+  chQM("“evening”是什么意思？", ["欧元", "事件；活动", "晚上", "结尾；结束"], "晚上", "“evening”的意思是“晚上”。例句：I watch TV in the evening."),
+  chQM("“expensive”是什么意思？", ["练习；锻炼", "贵的；昂贵的", "考试", "晚上"], "贵的；昂贵的", "“expensive”的意思是“贵的；昂贵的”。例句：This car is very expensive."),
+  matchQM(
+    [["ever", "曾经；从来"], ["every", "每个；每个都"], ["everybody", "每个人"], ["everything", "一切；所有东西"]],
+    ["曾经；从来", "每个；每个都", "每个人", "一切；所有东西"],
+    "ever = 曾经；从来 · every = 每个；每个都 · everybody = 每个人 · everything = 一切；所有东西",
+  ),
+  fillQM("Do you have ___ money to buy the ticket?", "Do you have enough money to buy the ticket?", "enough", "“enough”= 足够的。Do you have enough money to buy the ticket?"),
+  chQM("“euro”是什么意思？", ["欧元", "结尾；结束", "事件；活动", "晚上"], "欧元", "“euro”的意思是“欧元”。例句：This book costs ten euros."),
+];
+
+const CEFR_A1_L17_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“end”是什么意思？", ["晚上", "事件；活动", "练习；锻炼", "结尾；结束"], "结尾；结束", "“end”的意思是“结尾；结束”。例句：The shop is at the end of the street."),
+  fillQH("This watch is very ___; I cannot afford it.", "This watch is very expensive; I cannot afford it.", "expensive", "“expensive”= 贵的；昂贵的。This watch is very expensive; I cannot afford it."),
+  chQH("“enough”是什么意思？", ["结尾；结束", "事件；活动", "足够的", "晚上"], "足够的", "“enough”的意思是“足够的”。例句：We have enough food for everyone."),
+  fillQH("Have you ___ been to Paris?", "Have you ever been to Paris?", "ever", "“ever”= 曾经；从来。Have you ever been to Paris?"),
+  fillQH("He forgot ___; his keys, his wallet, and his phone.", "He forgot everything; his keys, his wallet, and his phone.", "everything", "“everything”= 一切；所有东西。He forgot everything; his keys, his wallet, and his phone."),
+  chQH("“everybody”是什么意思？", ["每个人", "一切；所有东西", "每个；每个都", "欧元"], "每个人", "“everybody”的意思是“每个人”。例句：Everybody likes her."),
+  fillQH("The concert was really ___; the crowd cheered loudly.", "The concert was really exciting; the crowd cheered loudly.", "exciting", "“exciting”= 令人兴奋的；刺激的。The concert was really exciting; the crowd cheered loudly."),
+  chQH("“exam”是什么意思？", ["晚上", "考试", "练习；锻炼", "事件；活动"], "考试", "“exam”的意思是“考试”。例句：I have an English exam tomorrow."),
+  fillQH("I ___ playing football with my friends on Sundays.", "I enjoy playing football with my friends on Sundays.", "enjoy", "“enjoy”= 喜欢；享受。I enjoy playing football with my friends on Sundays."),
+  chQH("“example”是什么意思？", ["例子", "晚上", "练习；锻炼", "事件；活动"], "例子", "“example”的意思是“例子”。例句：Can you give me an example?"),
+];
+
+const CEFR_A1_L17_PRON_EASY: string[] = ["excited", "everything", "expensive", "exam", "event", "every", "end"];
+const CEFR_A1_L17_PRON_MEDIUM: string[] = ["exciting", "event", "everything", "end", "everybody", "example", "expensive", "excited"];
+const CEFR_A1_L17_PRON_HARD: string[] = ["evening", "end", "event", "every", "euro", "example", "everyone", "everything", "enough", "exercise"];
+
+const CEFR_A1_L18_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“fact”是什么意思？", ["家庭", "农场", "事实", "快的（指速度）"], "事实", "“fact”的意思是“事实”。例句：It is a fact that water is wet."),
+  matchQM(
+    [["favourite", "最喜欢的"], ["February", "二月"], ["explain", "解释"], ["extra", "额外的"]],
+    ["解释", "最喜欢的", "额外的", "二月"],
+    "favourite = 最喜欢的 · February = 二月 · explain = 解释 · extra = 额外的",
+  ),
+  fillQM("Can you ___ this word to me? I don't understand it.", "Can you explain this word to me? I don't understand it.", "explain", "“explain”= 解释。Can you explain this word to me? I don't understand it."),
+  chQM("“fast”是什么意思？", ["农民", "快的（指速度）", "胖的", "掉落；跌倒"], "快的（指速度）", "“fast”的意思是“快的（指速度）”。例句：This is a fast car."),
+  chQM("“false”是什么意思？", ["农场", "错的；不正确的", "眼睛", "脸"], "错的；不正确的", "“false”的意思是“错的；不正确的”。例句：This answer is false."),
+  matchQM(
+    [["father", "父亲"], ["favourite", "最喜欢的"], ["February", "二月"], ["explain", "解释"]],
+    ["二月", "解释", "父亲", "最喜欢的"],
+    "father = 父亲 · favourite = 最喜欢的 · February = 二月 · explain = 解释",
+  ),
+  fillQM("I need an ___ chair for the guest who is coming.", "I need an extra chair for the guest who is coming.", "extra", "“extra”= 额外的。I need an extra chair for the guest who is coming."),
+  fillQM("He is too ___ to run fast.", "He is too fat to run fast.", "fat", "“fat”= 胖的。He is too fat to run fast."),
+  chQM("“fantastic”是什么意思？", ["快的（指速度）", "胖的", "极好的", "错的；不正确的"], "极好的", "“fantastic”的意思是“极好的”。例句：We had a fantastic holiday."),
+  matchQM(
+    [["eye", "眼睛"], ["face", "脸"], ["fact", "事实"], ["fall", "掉落；跌倒"]],
+    ["脸", "眼睛", "事实", "掉落；跌倒"],
+    "eye = 眼睛 · face = 脸 · fact = 事实 · fall = 掉落；跌倒",
+  ),
+  // 原站语义有误：句意应填 farmer（人），原站给出的正确答案是 farm（地点），照原站收录。
+  fillQM("The ___ works in the fields every day.", "The farm works in the fields every day.", "farm", "“farm”= 农场。The farm works in the fields every day."),
+  chQM("“famous”是什么意思？", ["快的（指速度）", "胖的", "家庭", "有名的"], "有名的", "“famous”的意思是“有名的”。例句：She is a famous singer."),
+  chQM("“February”是什么意思？", ["快的（指速度）", "家庭", "二月", "有名的"], "二月", "“February”的意思是“二月”。例句：My birthday is in February."),
+  matchQM(
+    [["fall", "掉落；跌倒"], ["false", "错的；不正确的"], ["family", "家庭"], ["famous", "有名的"]],
+    ["家庭", "有名的", "错的；不正确的", "掉落；跌倒"],
+    "fall = 掉落；跌倒 · false = 错的；不正确的 · family = 家庭 · famous = 有名的",
+  ),
+  fillQM("The ___ grows rice and raises chickens on his land.", "The farmer grows rice and raises chickens on his land.", "farmer", "“farmer”= 农民。The farmer grows rice and raises chickens on his land."),
+  chQM("“face”是什么意思？", ["脸", "快的（指速度）", "胖的", "掉落；跌倒"], "脸", "“face”的意思是“脸”。例句：He has a happy face."),
+];
+
+const CEFR_A1_L18_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“extra”是什么意思？", ["家庭", "额外的", "眼睛", "脸"], "额外的", "“extra”的意思是“额外的”。例句：I need some extra money."),
+  fillQH("She closed one ___ and looked through the telescope with the other.", "She closed one eye and looked through the telescope with the other.", "eye", "“eye”= 眼睛。She closed one eye and looked through the telescope with the other."),
+  chQH("“fantastic”是什么意思？", ["农场", "眼睛", "脸", "极好的"], "极好的", "“fantastic”的意思是“极好的”。例句：We had a fantastic holiday."),
+  fillQH("My ___ works as a teacher at the local school.", "My father works as a teacher at the local school.", "father", "“father”= 父亲。My father works as a teacher at the local school."),
+  fillQH("Her ___ lit up with joy when she saw the gift.", "Her face lit up with joy when she saw the gift.", "face", "“face”= 脸。Her face lit up with joy when she saw the gift."),
+  chQH("“farm”是什么意思？", ["快的（指速度）", "胖的", "家庭", "农场"], "农场", "“farm”的意思是“农场”。例句：They live on a farm."),
+  fillQH("Could you ___ how this machine works?", "Could you explain how this machine works?", "explain", "“explain”= 解释。Could you explain how this machine works?"),
+  chQH("“fast”是什么意思？", ["农场", "眼睛", "快的（指速度）", "脸"], "快的（指速度）", "“fast”的意思是“快的（指速度）”。例句：This is a fast car."),
+  fillQH("The museum displays works by several ___ artists whose paintings are known worldwide.", "The museum displays works by several famous artists whose paintings are known worldwide.", "famous", "“famous”= 有名的。The museum displays works by several famous artists whose paintings are known worldwide."),
+  chQH("“family”是什么意思？", ["快的（指速度）", "家庭", "胖的", "掉落；跌倒"], "家庭", "“family”的意思是“家庭”。例句：I have a big family."),
+];
+
+const CEFR_A1_L18_PRON_EASY: string[] = ["farmer", "father", "eye", "false", "farm", "far", "fall"];
+const CEFR_A1_L18_PRON_MEDIUM: string[] = ["favourite", "fall", "fat", "February", "fantastic", "far", "face", "father"];
+const CEFR_A1_L18_PRON_HARD: string[] = ["fantastic", "explain", "face", "extra", "father", "farm", "eye", "fast", "favourite", "February"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -8558,12 +8669,19 @@ function applyExtractedCefrA1() {
   const l17 = CEFR_LESSONS.find((s) => s.id === "c-a1-17");
   if (l17) {
     l17.words = CEFR_A1_L17_WORDS.map(ewToWord);
-    l17.blurb = "CEFR A1 第 17 课（原站内容）：18 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l17.blurb = "CEFR A1 第 17 课（原站内容）：18 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l17.extracted = {
       practiceEasy: CEFR_A1_L17_PRACTICE,
+      practiceMedium: CEFR_A1_L17_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L17_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L17_PRON_EASY,
+      pronMedium: CEFR_A1_L17_PRON_MEDIUM,
+      pronHard: CEFR_A1_L17_PRON_HARD,
       dictationWords: ["everything", "everybody", "every", "evening", "end", "excited", "euro", "everyone", "expensive", "exam"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -8571,12 +8689,19 @@ function applyExtractedCefrA1() {
   const l18 = CEFR_LESSONS.find((s) => s.id === "c-a1-18");
   if (l18) {
     l18.words = CEFR_A1_L18_WORDS.map(ewToWord);
-    l18.blurb = "CEFR A1 第 18 课（原站内容）：18 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l18.blurb = "CEFR A1 第 18 课（原站内容）：18 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l18.extracted = {
       practiceEasy: CEFR_A1_L18_PRACTICE,
+      practiceMedium: CEFR_A1_L18_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L18_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L18_PRON_EASY,
+      pronMedium: CEFR_A1_L18_PRON_MEDIUM,
+      pronHard: CEFR_A1_L18_PRON_HARD,
       dictationWords: ["explain", "eye", "father", "fast", "face", "fantastic", "favourite", "famous", "extra", "false"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
