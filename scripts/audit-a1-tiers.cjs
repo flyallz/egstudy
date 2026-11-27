@@ -157,6 +157,20 @@ const EXPECTED_IPA = {
   music: '/ˈmjuːzɪk/', natural: '/ˈnætʃrəl/', ninety: '/ˈnaɪnti/',
   new: '/njuː/', must: '/mʌst/', name: '/neɪm/',
   need: '/niːd/', night: '/naɪt/',
+  now: '/naʊ/', of: '/ɒv/', north: '/nɔːθ/',
+  October: '/ɒkˈtəʊbə/', November: '/nəʊˈvembə/',
+  one: '/wʌn/', not: '/nɒt/', nobody: '/ˈnəʊbədi/',
+  number: '/ˈnʌmbə/', nothing: '/ˈnʌθɪŋ/',
+  often: '/ˈɒfn/', nose: '/nəʊz/', object: '/ˈɒbdʒɪkt/',
+  office: '/ˈɒfɪs/', OK: '/ˌəʊˈkeɪ/', once: '/wʌns/',
+  on: '/ɒn/', oh: '/əʊ/',
+  our: '/ˈaʊə/', out: '/aʊt/', park: '/pɑːk/',
+  only: '/ˈəʊnli/', open: '/ˈəʊpən/', order: '/ˈɔːdə/',
+  orange: '/ˈɒrɪndʒ/', or: '/ɔː/', own: '/əʊn/',
+  online: '/ˌɒnˈlaɪn/', over: '/ˈəʊvə/',
+  onion: '/ˈʌnjən/', opinion: '/əˈpɪnjən/',
+  paragraph: '/ˈpærəɡrɑːf/', paper: '/ˈpeɪpə/',
+  parent: '/ˈpeərənt/', opposite: '/ˈɒpəzɪt/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -202,7 +216,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26', 'c-a1-27', 'c-a1-28', 'c-a1-29', 'c-a1-30']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26', 'c-a1-27', 'c-a1-28', 'c-a1-29', 'c-a1-30', 'c-a1-31', 'c-a1-32']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));

@@ -6864,6 +6864,235 @@ const CEFR_A1_L30_PRON_MEDIUM: string[] = ["nine", "nice", "next", "music", "nat
 const CEFR_A1_L30_PRON_HARD: string[] = ["near", "must", "name", "new", "need", "nineteen", "natural", "night", "much", "nine"];
 // 第 30 课发音三档合起来覆盖 17/22 词，漏 neighbour、negative、newspaper、museum、never（系原站词表安排、不补编）。
 
+// CEFR A1 第 31、32 课：2026-11-28 原站逐题提取——中等 16 题、困难 10 题、发音三档。
+// 只收每课第一遍（两课中等 16/16、困难 10/10）。词集与本地文件完全一致（两课各 23 词；两课全部
+// 5 档并集恰好等于预期词表，无站外词、无缺词；单看练习中+难：第 31 课未出现 nose（仅见于发音困难
+// 档），第 32 课未出现 only、orange（均见于发音容易档））。音标 0 处改动：两课发音三档全部 50 个
+// 词次的 IPA 均与本地 WORDS 一致。中等说明原文又一版：“Mức Vừa. Trộn đủ bốn dạng: đúng/sai,
+// trắc nghiệm, ghép đôi và tự gõ. Qua màn nhận 2★.”——仍称四种题型含判断题，但两套中等 16 题均无
+// 判断题（每套：选择 7 / 连线 4 / 填空 5）；中等流程中未显示任何百分比过关阈值。困难说明原文同前
+// （100% 要求）。练习弹窗顶部统计（“100% / 16/16 / 1 次完成 / 100%”）在中等开考前已是如此、
+// 切换难度不变，看似是最近一次练习总成绩（此前简单档）而非分档统计。发音：麦克风被拦截，词表逐词
+// 跳过查看所得；六档结果页均“CHƯA ĐẠT 80%”、+0 XP，达标数 6/7、7/8、8/10。路线图星数滞后：
+// 全部 10 档结束后路线图仍显示第 31、32 课 3/10 星、练习 1/3 星、发音 0/3 星、总计 154/450 星，
+// 与结果页（中等 2/3 星、困难 3/3 星）不符——按惯例以结果页为准，首轮照常入站，未重做。
+// 第 31 课中等第 1 题：原站选项 C 为“没有人（一词连写）”（括号为站内原话），照原样收录，解释
+// 用本地 WORDS 释义“没有人”。困难填空数字题再现“Viết số bằng chữ tiếng Anh.”提示（第 31 课困难
+// 第 7 题 one）。重复题照原样保留：31 难 Q2 = 中 Q8、31 难 Q5 = 中 Q3、31 难 Q6 = 中 Q9、
+// 32 难 Q2 = 中 Q7、32 难 Q6 = 中 Q9、32 难 Q10 = 中 Q4。
+const CEFR_A1_L31_PRACTICE_MEDIUM: QuizQuestion[] = [
+  // 原站选项 C 为“没有人（一词连写）”（括号为站内原话），照原样收录。
+  chQM("“nobody”是什么意思？", ["不（用于否定）", "鼻子", "没有人（一词连写）", "北方；北"], "没有人（一词连写）", "“nobody”的意思是“没有人”。例句：Nobody is at home."),
+  matchQM(
+    [["nurse", "护士"], ["object", "物品"], ["October", "十月"], ["of", "的"]],
+    ["护士", "的", "十月", "物品"],
+    "nurse = 护士 · object = 物品 · October = 十月 · of = 的",
+  ),
+  fillQM(
+    "She bought a bottle ____ water for the journey.",
+    "She bought a bottle of water for the journey.",
+    "of",
+    "“of” = 的。She bought a bottle of water for the journey.",
+  ),
+  chQM("“nothing”是什么意思？", ["没有什么", "现在", "数字；号码", "十一月"], "没有什么", "“nothing”的意思是“没有什么”。例句：There is nothing in the box."),
+  chQM("哪个单词的意思是“好的；行”？", ["once", "old", "OK", "on"], "OK", "“OK”的意思是“好的；行”。例句：OK, let us go now."),
+  matchQM(
+    [["often", "经常"], ["oh", "哦"], ["OK", "好的；行"], ["old", "老的；旧的"]],
+    ["经常", "哦", "好的；行", "老的；旧的"],
+    "often = 经常 · oh = 哦 · OK = 好的；行 · old = 老的；旧的",
+  ),
+  fillQM(
+    "The manager called all the staff into her ____ for a short meeting.",
+    "The manager called all the staff into her office for a short meeting.",
+    "office",
+    "“office” = 办公室。The manager called all the staff into her office for a short meeting.",
+  ),
+  fillQM(
+    "Seven is an odd ____, and eight is an even one.",
+    "Seven is an odd number, and eight is an even one.",
+    "number",
+    "“number” = 数字；号码。Seven is an odd number, and eight is an even one.",
+  ),
+  chQM("选一个意思是“十一月”的单词完成句子：My birthday is in _____.", ["November", "number", "now", "nurse"], "November", "“November”的意思是“十一月”。例句：My birthday is in November."),
+  matchQM(
+    [["old", "老的；旧的"], ["on", "在……上面；在（某天）"], ["once", "一次；曾经"], ["one", "一；一个（代替名词）"]],
+    ["在……上面；在（某天）", "一；一个（代替名词）", "老的；旧的", "一次；曾经"],
+    "old = 老的；旧的 · on = 在……上面；在（某天） · once = 一次；曾经 · one = 一；一个（代替名词）",
+  ),
+  fillQM(
+    "There is ____ milk in the fridge, so we need to go shopping.",
+    "There is no milk in the fridge, so we need to go shopping.",
+    "no",
+    "“no” = 没有。There is no milk in the fridge, so we need to go shopping.",
+  ),
+  chQM("选一个意思是“一；一个（代替名词）”的单词完成句子：I have _____ brother and two sisters.", ["nobody", "one", "north", "no"], "one", "“one”的意思是“一；一个（代替名词）”。例句：I have one brother and two sisters."),
+  chQM("“off”是什么意思？", ["办公室", "经常", "关掉；离开", "哦"], "关掉；离开", "“off”的意思是“关掉；离开”。例句：Please turn off the lights."),
+  matchQM(
+    [["on", "在……上面；在（某天）"], ["once", "一次；曾经"], ["one", "一；一个（代替名词）"], ["no", "没有"]],
+    ["一次；曾经", "在……上面；在（某天）", "一；一个（代替名词）", "没有"],
+    "on = 在……上面；在（某天） · once = 一次；曾经 · one = 一；一个（代替名词） · no = 没有",
+  ),
+  fillQM(
+    "The student wrote a quick ____ in her notebook to remember the homework.",
+    "The student wrote a quick note in her notebook to remember the homework.",
+    "note",
+    "“note” = 笔记；便条。The student wrote a quick note in her notebook to remember the homework.",
+  ),
+  chQM("“not”是什么意思？", ["没有什么", "不", "笔记；便条", "十一月"], "不", "“not”的意思是“不”。例句：I am not tired."),
+];
+
+const CEFR_A1_L31_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“office”是什么意思？", ["办公室", "经常", "好的；行", "哦"], "办公室", "“office”的意思是“办公室”。例句：My father works in an office."),
+  // 与中等第 8 题同句（原站题库重复出题，照原样保留）。
+  fillQH(
+    "Seven is an odd ____, and eight is an even one.",
+    "Seven is an odd number, and eight is an even one.",
+    "number",
+    "“number” = 数字；号码。Seven is an odd number, and eight is an even one.",
+  ),
+  chQH("选一个意思是“北方”的单词完成句子：The birds fly to the _____ in summer.", ["nose", "note", "not", "north"], "north", "“north”的意思是“北方”。例句：The birds fly to the north in summer."),
+  fillQH(
+    "I have visited Paris only ____, not two or three times.",
+    "I have visited Paris only once, not two or three times.",
+    "once",
+    "“once” = 一次；曾经。I have visited Paris only once, not two or three times.",
+  ),
+  // 与中等第 3 题同句（原站题库重复出题，照原样保留）。
+  fillQH(
+    "She bought a bottle ____ water for the journey.",
+    "She bought a bottle of water for the journey.",
+    "of",
+    "“of” = 的。She bought a bottle of water for the journey.",
+  ),
+  // 与中等第 9 题同题（原站题库重复出题，照原样保留）。
+  chQH("选一个意思是“十一月”的单词完成句子：My birthday is in _____.", ["November", "number", "now", "nurse"], "November", "“November”的意思是“十一月”。例句：My birthday is in November."),
+  fillQH(
+    "If you add 1 and 0, the answer is ____.",
+    "If you add 1 and 0, the answer is one.",
+    "one",
+    "“one” = 一；一个（代替名词）。If you add 1 and 0, the answer is one.",
+  ),
+  chQH("哪个单词的意思是“笔记；便条”？", ["November", "now", "nothing", "note"], "note", "“note”的意思是“笔记；便条”。例句：She left a note on the table."),
+  fillQH(
+    "The computer is switched ____, so its screen is completely dark.",
+    "The computer is switched off, so its screen is completely dark.",
+    "off",
+    "“off” = 关掉；离开。The computer is switched off, so its screen is completely dark.",
+  ),
+  chQH("“now”是什么意思？", ["物品", "数字；号码", "护士", "现在"], "现在", "“now”的意思是“现在”。例句：We need to leave now."),
+];
+
+const CEFR_A1_L31_PRON_EASY: string[] = ["not", "OK", "November", "object", "once", "of", "number"];
+const CEFR_A1_L31_PRON_MEDIUM: string[] = ["oh", "office", "October", "object", "once", "one", "number", "now"];
+const CEFR_A1_L31_PRON_HARD: string[] = ["on", "nose", "now", "nobody", "not", "often", "nothing", "north", "OK", "of"];
+// 第 31 课发音三档合起来覆盖 18/23 词，漏 old、off、note、nurse、no（系原站词表安排、不补编）。
+
+const CEFR_A1_L32_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“paragraph”是什么意思？", ["段落", "洋葱", "父母；家长", "公园"], "段落", "“paragraph”的意思是“段落”。例句：Read the first paragraph aloud."),
+  matchQM(
+    [["painting", "画"], ["pair", "一双；一对"], ["paper", "纸；报纸"], ["paragraph", "段落"]],
+    ["一双；一对", "画", "段落", "纸；报纸"],
+    "painting = 画 · pair = 一双；一对 · paper = 纸；报纸 · paragraph = 段落",
+  ),
+  fillQM(
+    "The children played on swings and ran across the grass in the public ____.",
+    "The children played on swings and ran across the grass in the public park.",
+    "park",
+    "“park” = 公园。The children played on swings and ran across the grass in the public park.",
+  ),
+  chQM("“paint”是什么意思？", ["纸；报纸", "油漆；画画", "画", "一双；一对"], "油漆；画画", "“paint”的意思是“油漆；画画”。例句：They want to paint the wall blue."),
+  chQM("哪个单词的意思是“一双；一对”？", ["parent", "paragraph", "pair", "paper"], "pair", "“pair”的意思是“一双；一对”。例句：I need a new pair of shoes."),
+  matchQM(
+    [["parent", "父母；家长"], ["park", "公园"], ["onion", "洋葱"], ["online", "在线的"]],
+    ["公园", "在线的", "父母；家长", "洋葱"],
+    "parent = 父母；家长 · park = 公园 · onion = 洋葱 · online = 在线的",
+  ),
+  fillQM(
+    "This shoe is for my left foot; where is the ____ shoe for my right foot?",
+    "This shoe is for my left foot; where is the other shoe for my right foot?",
+    "other",
+    "“other” = 其他的；剩下的。This shoe is for my left foot; where is the other shoe for my right foot?",
+  ),
+  fillQM(
+    "She placed an ____ for a new laptop and waited for the delivery.",
+    "She placed an order for a new laptop and waited for the delivery.",
+    "order",
+    "“order” = 点菜；顺序。She placed an order for a new laptop and waited for the delivery.",
+  ),
+  chQM("选一个意思是“我们的（放在名词前面）”的单词完成句子：This is _____ new house.", ["over", "own", "our", "out"], "our", "“our”的意思是“我们的（放在名词前面）”。例句：This is our new house."),
+  matchQM(
+    [["outside", "在外面"], ["over", "在……上面；越过"], ["own", "自己的"], ["page", "页"]],
+    ["在外面", "页", "自己的", "在……上面；越过"],
+    "outside = 在外面 · over = 在……上面；越过 · own = 自己的 · page = 页",
+  ),
+  fillQM(
+    "The shop is ____ now; the door is unlocked and customers can go in.",
+    "The shop is open now; the door is unlocked and customers can go in.",
+    "open",
+    "“open” = 开着的。The shop is open now; the door is unlocked and customers can go in.",
+  ),
+  chQM("选一个意思是“在……上面；越过”的单词完成句子：There is a lamp _____ the table.", ["own", "over", "page", "paint"], "over", "“over”的意思是“在……上面；越过”。例句：There is a lamp over the table."),
+  chQM("“opinion”是什么意思？", ["橙子；橙色", "意见；看法", "对面的；相反的", "或者"], "意见；看法", "“opinion”的意思是“意见；看法”。例句：In my opinion, this film is boring."),
+  matchQM(
+    [["own", "自己的"], ["page", "页"], ["paint", "油漆；画画"], ["painting", "画"]],
+    ["画", "油漆；画画", "页", "自己的"],
+    "own = 自己的 · page = 页 · paint = 油漆；画画 · painting = 画",
+  ),
+  fillQM(
+    "Would you like tea ____ coffee for your afternoon drink?",
+    "Would you like tea or coffee for your afternoon drink?",
+    "or",
+    "“or” = 或者。Would you like tea or coffee for your afternoon drink?",
+  ),
+  chQM("“online”是什么意思？", ["只；唯一", "意见；看法", "开着的", "在线的"], "在线的", "“online”的意思是“在线的”。例句：I buy clothes online."),
+];
+
+const CEFR_A1_L32_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“open”是什么意思？", ["意见；看法", "对面的；相反的", "或者", "开着的"], "开着的", "“open”的意思是“开着的”。例句：The window is open."),
+  // 与中等第 7 题同句（原站题库重复出题，照原样保留）。
+  fillQH(
+    "This shoe is for my left foot; where is the ____ shoe for my right foot?",
+    "This shoe is for my left foot; where is the other shoe for my right foot?",
+    "other",
+    "“other” = 其他的；剩下的。This shoe is for my left foot; where is the other shoe for my right foot?",
+  ),
+  chQH("选一个意思是“在外面”的单词完成句子：The children are playing _____.", ["over", "outside", "page", "own"], "outside", "“outside”的意思是“在外面”。例句：The children are playing outside."),
+  fillQH(
+    "I have my ____ desk in my bedroom, and nobody else uses it.",
+    "I have my own desk in my bedroom, and nobody else uses it.",
+    "own",
+    "“own” = 自己的。I have my own desk in my bedroom, and nobody else uses it.",
+  ),
+  fillQH(
+    "We heard a noise and went ____ to see what was happening in the street.",
+    "We heard a noise and went out to see what was happening in the street.",
+    "out",
+    "“out” = 出去；外面。We heard a noise and went out to see what was happening in the street.",
+  ),
+  // 与中等第 9 题同题（原站题库重复出题，照原样保留）。
+  chQH("选一个意思是“我们的（放在名词前面）”的单词完成句子：This is _____ new house.", ["our", "out", "own", "over"], "our", "“our”的意思是“我们的（放在名词前面）”。例句：This is our new house."),
+  fillQH(
+    "A bridge stretched ____ the river, allowing people to cross without getting wet.",
+    "A bridge stretched over the river, allowing people to cross without getting wet.",
+    "over",
+    "“over” = 在……上面；越过。A bridge stretched over the river, allowing people to cross without getting wet.",
+  ),
+  chQH("哪个单词的意思是“对面的；相反的”？", ["opposite", "orange", "or", "order"], "opposite", "“opposite”的意思是“对面的；相反的”。例句：The bank is opposite the school."),
+  fillQH(
+    "People were walking their dogs and feeding ducks in the ____ beside the lake.",
+    "People were walking their dogs and feeding ducks in the park beside the lake.",
+    "park",
+    "“park” = 公园。People were walking their dogs and feeding ducks in the park beside the lake.",
+  ),
+  // 与中等第 4 题同题（原站题库重复出题，照原样保留）。
+  chQH("“paint”是什么意思？", ["纸；报纸", "一双；一对", "油漆；画画", "画"], "油漆；画画", "“paint”的意思是“油漆；画画”。例句：They want to paint the wall blue."),
+];
+
+const CEFR_A1_L32_PRON_EASY: string[] = ["our", "out", "park", "only", "open", "order", "orange"];
+const CEFR_A1_L32_PRON_MEDIUM: string[] = ["order", "out", "or", "own", "online", "over", "onion", "orange"];
+const CEFR_A1_L32_PRON_HARD: string[] = ["park", "onion", "opinion", "paragraph", "order", "paper", "parent", "open", "opposite", "out"];
+// 第 32 课发音三档合起来覆盖 17/23 词，漏 other、paint、outside、pair、painting、page（系原站词表安排、不补编）。
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -10058,12 +10287,19 @@ function applyExtractedCefrA1() {
   const l31 = CEFR_LESSONS.find((s) => s.id === "c-a1-31");
   if (l31) {
     l31.words = CEFR_A1_L31_WORDS.map(ewToWord);
-    l31.blurb = "CEFR A1 第 31 课（原站内容）：23 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l31.blurb = "CEFR A1 第 31 课（原站内容）：23 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l31.extracted = {
       practiceEasy: CEFR_A1_L31_PRACTICE,
+      practiceMedium: CEFR_A1_L31_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L31_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L31_PRON_EASY,
+      pronMedium: CEFR_A1_L31_PRON_MEDIUM,
+      pronHard: CEFR_A1_L31_PRON_HARD,
       dictationWords: ["north", "no", "often", "off", "object", "oh", "on", "October", "nose", "OK"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -10071,12 +10307,19 @@ function applyExtractedCefrA1() {
   const l32 = CEFR_LESSONS.find((s) => s.id === "c-a1-32");
   if (l32) {
     l32.words = CEFR_A1_L32_WORDS.map(ewToWord);
-    l32.blurb = "CEFR A1 第 32 课（原站内容）：23 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l32.blurb = "CEFR A1 第 32 课（原站内容）：23 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l32.extracted = {
       practiceEasy: CEFR_A1_L32_PRACTICE,
+      practiceMedium: CEFR_A1_L32_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L32_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L32_PRON_EASY,
+      pronMedium: CEFR_A1_L32_PRON_MEDIUM,
+      pronHard: CEFR_A1_L32_PRON_HARD,
       dictationWords: ["open", "opinion", "paper", "page", "opposite", "painting", "other", "orange", "outside", "only"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
