@@ -5534,6 +5534,120 @@ const CEFR_A1_L14_PRON_EASY: string[] = ["decide", "dictionary", "diet", "daught
 const CEFR_A1_L14_PRON_MEDIUM: string[] = ["describe", "dictionary", "dialogue", "dark", "desk", "design", "die", "daughter"];
 const CEFR_A1_L14_PRON_HARD: string[] = ["daughter", "description", "December", "diet", "design", "die", "day", "describe", "decide", "desk"];
 
+// CEFR A1 第 15、16 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空），
+// 发音三档词表按原站呈现顺序。原站题干与反馈为越南语原文，此处译成中文；英文例句照录原站卡片 ex1；
+// 答案按答案文字定位，不按字母。第 15 课发音三档合起来漏 downstairs、door 与 do（door 在中等、困难、
+// 发音三档中一次都未出现，可能只在未提的简单档中），第 16 课漏 eleven、eighty 与 early（原站词表安排，
+// 不补编）。第 15 课困难第 7 题原站接受复数 dollars 填入，完整句为 “A ticket for the museum costs
+// twenty dollars for adults.”，答案按课内词形收 dollar（与第 5 课 bananas 同类）。
+const CEFR_A1_L15_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“dollar”是什么意思？", ["门", "美元", "在楼下；下楼", "向下；在下面"], "美元", "“dollar”的意思是“美元”。例句：This book costs ten dollars."),
+  matchQM(
+    [["difficult", "难的；困难的"], ["dinner", "晚餐"], ["dirty", "脏的"], ["discuss", "讨论"]],
+    ["脏的", "讨论", "难的；困难的", "晚餐"],
+    "difficult = 难的；困难的 · dinner = 晚餐 · dirty = 脏的 · discuss = 讨论",
+  ),
+  fillQM("She likes to ___ pictures of animals using coloured pencils.", "She likes to draw pictures of animals using coloured pencils.", "draw", "“draw”= 画画。She likes to draw pictures of animals using coloured pencils."),
+  chQM("“dog”是什么意思？", ["美元", "狗", "门", "医生"], "狗", "“dog”的意思是“狗”。例句：They have a big black dog."),
+  chQM("选一个意思是“医生”的单词完成句子：My mother is a _____. She works at a big hospital.", ["dress", "doctor", "dollar", "door"], "doctor", "“doctor”的意思是“医生”。例句：You should see a doctor about your cough."),
+  // 简报左列第一项误写 difficult，但其配对与右列 “làm”（做）对应的是 do，照配对收录。
+  matchQM(
+    [["do", "做"], ["doctor", "医生"], ["dog", "狗"], ["dollar", "美元"]],
+    ["做", "医生", "狗", "美元"],
+    "do = 做 · doctor = 医生 · dog = 狗 · dollar = 美元",
+  ),
+  fillQM("Please put the bags ___ on the floor — the lift is out of order.", "Please put the bags down on the floor — the lift is out of order.", "down", "“down”= 向下；在下面。Please put the bags down on the floor — the lift is out of order."),
+  fillQM("The bathroom is ___ , so the children have to go there to wash their hands.", "The bathroom is downstairs, so the children have to go there to wash their hands.", "downstairs", "“downstairs”= 在楼下；下楼。The bathroom is downstairs, so the children have to go there to wash their hands."),
+  chQM("“discuss”是什么意思？", ["做", "讨论", "门", "狗"], "讨论", "“discuss”的意思是“讨论”。例句：Let's discuss the problem together."),
+  matchQM(
+    [["difference", "差别"], ["different", "不同的"], ["difficult", "难的；困难的"], ["dinner", "晚餐"]],
+    ["难的；困难的", "差别", "晚餐", "不同的"],
+    "difference = 差别 · different = 不同的 · difficult = 难的；困难的 · dinner = 晚餐",
+  ),
+  fillQM("We have ___ at seven o'clock every evening.", "We have dinner at seven o'clock every evening.", "dinner", "“dinner”= 晚餐。We have dinner at seven o'clock every evening."),
+  chQM("“different”是什么意思？", ["门", "不同的", "菜；盘子", "做"], "不同的", "“different”的意思是“不同的”。例句：My sister and I like different music."),
+  chQM("“drink”是什么意思？", ["喝", "脏的", "难的；困难的", "门"], "喝", "“drink”的意思是“喝”。例句：I drink a lot of water every day."),
+  matchQM(
+    [["dress", "连衣裙"], ["drink", "喝"], ["difference", "差别"], ["different", "不同的"]],
+    ["不同的", "差别", "喝", "连衣裙"],
+    "dress = 连衣裙 · drink = 喝 · difference = 差别 · different = 不同的",
+  ),
+  fillQM("She put the food on a clean ___ and brought it to the table.", "She put the food on a clean dish and brought it to the table.", "dish", "“dish”= 菜；盘子。She put the food on a clean dish and brought it to the table."),
+  chQM("“dirty”是什么意思？", ["做", "脏的", "狗", "门"], "脏的", "“dirty”的意思是“脏的”。例句：Your hands are dirty. Go and wash them."),
+];
+
+const CEFR_A1_L15_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“dish”是什么意思？", ["狗", "做", "菜；盘子", "医生"], "菜；盘子", "“dish”的意思是“菜；盘子”。例句：She put the food on a clean dish."),
+  fillQH("We will ___ the problem together and find a good answer.", "We will discuss the problem together and find a good answer.", "discuss", "“discuss”= 讨论。We will discuss the problem together and find a good answer."),
+  chQH("“downstairs”是什么意思？", ["在楼下；下楼", "向下；在下面", "菜；盘子", "门"], "在楼下；下楼", "“downstairs”的意思是“在楼下；下楼”。例句：The bathroom is downstairs."),
+  fillQH("This English test is very ___ ; I need more time to finish it.", "This English test is very difficult; I need more time to finish it.", "difficult", "“difficult”= 难的；困难的。This English test is very difficult; I need more time to finish it."),
+  fillQH("Could you ___ the washing-up, please? I'm busy cooking dinner.", "Could you do the washing-up, please? I'm busy cooking dinner.", "do", "“do”= 做。Could you do the washing-up, please? I'm busy cooking dinner."),
+  chQH("选一个意思是“喝”的单词完成句子：I _____ a lot of water every day.", ["difference", "drink", "difficult", "different"], "drink", "“drink”的意思是“喝”。例句：I drink a lot of water every day."),
+  // 原站接受复数 dollars 填入（反馈引用 “dollars”），答案按课内词形收 dollar，完整句保留 dollars。
+  fillQH("A ticket for the museum costs twenty ___ for adults.", "A ticket for the museum costs twenty dollars for adults.", "dollar", "“dollar”= 美元。A ticket for the museum costs twenty dollars for adults."),
+  chQH("选一个意思是“不同的”的单词完成句子：Her dress is _____ from mine.", ["different", "difficult", "drink", "dinner"], "different", "“different”的意思是“不同的”。例句：Her dress is different from mine."),
+  fillQH("The ___ listened to my heart and said I was healthy.", "The doctor listened to my heart and said I was healthy.", "doctor", "“doctor”= 医生。The doctor listened to my heart and said I was healthy."),
+  chQH("选一个意思是“晚餐”的单词完成句子：We had _____ with friends at seven o'clock.", ["dinner", "different", "difficult", "dress"], "dinner", "“dinner”的意思是“晚餐”。例句：We had dinner with friends at seven o'clock."),
+];
+
+const CEFR_A1_L15_PRON_EASY: string[] = ["draw", "discuss", "dinner", "dirty", "dress", "drink", "dish"];
+const CEFR_A1_L15_PRON_MEDIUM: string[] = ["dog", "down", "different", "draw", "doctor", "difficult", "drink", "difference"];
+const CEFR_A1_L15_PRON_HARD: string[] = ["dog", "dinner", "discuss", "drink", "dress", "dirty", "difficult", "dollar", "draw", "doctor"];
+
+const CEFR_A1_L16_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“eight”是什么意思？", ["大象", "八十（80）", "十八（18）", "八（8）"], "八（8）", "“eight”的意思是“八（8）”。例句：There are eight people in my family."),
+  matchQM(
+    [["ear", "耳朵"], ["early", "早；提前"], ["east", "东方；东边"], ["easy", "容易的"]],
+    ["容易的", "早；提前", "东方；东边", "耳朵"],
+    "ear = 耳朵 · early = 早；提前 · east = 东方；东边 · easy = 容易的",
+  ),
+  fillQM("The question was ___ , so I answered it correctly without help.", "The question was easy, so I answered it correctly without help.", "easy", "“easy”= 容易的。The question was easy, so I answered it correctly without help."),
+  chQM("“email”是什么意思？", ["八（8）", "十八（18）", "鸡蛋", "电子邮件"], "电子邮件", "“email”的意思是“电子邮件”。例句：Please send me an email."),
+  // 简报把选项记成了越南语释义，照第 9–10 课先例换成对应的单词、顺序不变。
+  chQM("选一个意思是“早；提前”的单词完成句子：We got up _____ this morning to catch the first bus.", ["ear", "during", "elephant", "early"], "early", "“early”的意思是“早；提前”。例句：We got up early this morning to catch the first bus."),
+  matchQM(
+    [["each", "每个"], ["ear", "耳朵"], ["early", "早；提前"], ["east", "东方；东边"]],
+    ["早；提前", "耳朵", "每个", "东方；东边"],
+    "each = 每个 · ear = 耳朵 · early = 早；提前 · east = 东方；东边",
+  ),
+  fillQM("I was hungry, so I wanted to ___ a sandwich for lunch.", "I was hungry, so I wanted to eat a sandwich for lunch.", "eat", "“eat”= 吃。I was hungry, so I wanted to eat a sandwich for lunch."),
+  fillQM("The teacher counted 79 pupils, then one more arrived, making ___ pupils.", "The teacher counted 79 pupils, then one more arrived, making eighty pupils.", "eighty", "“eighty”= 八十（80）。The teacher counted 79 pupils, then one more arrived, making eighty pupils."),
+  chQM("“eleven”是什么意思？", ["八（8）", "鸡蛋", "十一（11）", "十八（18）"], "十一（11）", "“eleven”的意思是“十一（11）”。例句：There are eleven players in a football team."),
+  matchQM(
+    [["during", "在……期间"], ["each", "每个"], ["ear", "耳朵"], ["early", "早；提前"]],
+    ["耳朵", "每个", "早；提前", "在……期间"],
+    "during = 在……期间 · each = 每个 · ear = 耳朵 · early = 早；提前",
+  ),
+  fillQM("The sun rises in the ___ and sets in the west.", "The sun rises in the east and sets in the west.", "east", "“east”= 东方；东边。The sun rises in the east and sets in the west."),
+  chQM("“driver”是什么意思？", ["开车", "鸡蛋", "司机", "耳朵"], "司机", "“driver”的意思是“司机”。例句：The driver stopped the bus."),
+  chQM("“drive”是什么意思？", ["鸡蛋", "十八（18）", "开车", "耳朵"], "开车", "“drive”的意思是“开车”。例句：I can drive a car."),
+  matchQM(
+    [["elephant", "大象"], ["eleven", "十一（11）"], ["else", "其他；另外"], ["email", "电子邮件"]],
+    ["十一（11）", "其他；另外", "电子邮件", "大象"],
+    "elephant = 大象 · eleven = 十一（11） · else = 其他；另外 · email = 电子邮件",
+  ),
+  fillQM("The hen laid an ___ , which the farmer collected for breakfast.", "The hen laid an egg, which the farmer collected for breakfast.", "egg", "“egg”= 鸡蛋。The hen laid an egg, which the farmer collected for breakfast."),
+  chQM("“eighteen”是什么意思？", ["十八（18）", "八十（80）", "十一（11）", "大象"], "十八（18）", "“eighteen”的意思是“十八（18）”。例句：My brother is eighteen years old."),
+];
+
+const CEFR_A1_L16_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“each”是什么意思？", ["耳朵", "早；提前", "东方；东边", "每个"], "每个", "“each”的意思是“每个”。例句：Each student has a book."),
+  fillQH("Nobody was allowed to talk ___ the exam while students were writing.", "Nobody was allowed to talk during the exam while students were writing.", "during", "“during”= 在……期间。Nobody was allowed to talk during the exam while students were writing."),
+  chQH("“elephant”是什么意思？", ["早；提前", "在……期间", "大象", "十八（18）"], "大象", "“elephant”的意思是“大象”。例句：An elephant is a very big animal."),
+  fillQH("She learned to ___ when she was eighteen and passed her test.", "She learned to drive when she was eighteen and passed her test.", "drive", "“drive”= 开车。She learned to drive when she was eighteen and passed her test."),
+  fillQH("Ten plus eight equals ____, not sixteen or twenty.", "Ten plus eight equals eighteen, not sixteen or twenty.", "eighteen", "“eighteen”= 十八（18）。Ten plus eight equals eighteen, not sixteen or twenty."),
+  chQH("“eight”是什么意思？", ["十一（11）", "八十（80）", "鸡蛋", "八（8）"], "八（8）", "“eight”的意思是“八（8）”。例句：There are eight pens on the desk."),
+  // 原站题库重复出题，照原样保留：与本课中等第 7 题逐字相同。
+  fillQH("I was hungry, so I wanted to ___ a sandwich for lunch.", "I was hungry, so I wanted to eat a sandwich for lunch.", "eat", "“eat”= 吃。I was hungry, so I wanted to eat a sandwich for lunch."),
+  chQH("“ear”是什么意思？", ["鸡蛋", "耳朵", "开车", "大象"], "耳朵", "“ear”的意思是“耳朵”。例句：I can hear with my ears."),
+  fillQH("I have bought the bread and milk; do we need anything ___ from the shop?", "I have bought the bread and milk; do we need anything else from the shop?", "else", "“else”= 其他；另外。I have bought the bread and milk; do we need anything else from the shop?"),
+  chQH("“early”是什么意思？", ["大象", "早；提前", "耳朵", "十八（18）"], "早；提前", "“early”的意思是“早；提前”。例句：She gets up early every morning."),
+];
+
+const CEFR_A1_L16_PRON_EASY: string[] = ["email", "eighteen", "eight", "east", "ear", "elephant", "drive"];
+const CEFR_A1_L16_PRON_MEDIUM: string[] = ["during", "elephant", "egg", "driver", "eat", "easy", "eight", "each"];
+const CEFR_A1_L16_PRON_HARD: string[] = ["eight", "driver", "east", "eat", "else", "elephant", "email", "ear", "egg", "during"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -8404,12 +8518,19 @@ function applyExtractedCefrA1() {
   const l15 = CEFR_LESSONS.find((s) => s.id === "c-a1-15");
   if (l15) {
     l15.words = CEFR_A1_L15_WORDS.map(ewToWord);
-    l15.blurb = "CEFR A1 第 15 课（原站内容）：17 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l15.blurb = "CEFR A1 第 15 课（原站内容）：17 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l15.extracted = {
       practiceEasy: CEFR_A1_L15_PRACTICE,
+      practiceMedium: CEFR_A1_L15_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L15_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L15_PRON_EASY,
+      pronMedium: CEFR_A1_L15_PRON_MEDIUM,
+      pronHard: CEFR_A1_L15_PRON_HARD,
       dictationWords: ["downstairs", "door", "discuss", "dirty", "draw", "drink", "dollar", "difference", "do", "dinner"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -8417,12 +8538,19 @@ function applyExtractedCefrA1() {
   const l16 = CEFR_LESSONS.find((s) => s.id === "c-a1-16");
   if (l16) {
     l16.words = CEFR_A1_L16_WORDS.map(ewToWord);
-    l16.blurb = "CEFR A1 第 16 课（原站内容）：17 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l16.blurb = "CEFR A1 第 16 课（原站内容）：17 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l16.extracted = {
       practiceEasy: CEFR_A1_L16_PRACTICE,
+      practiceMedium: CEFR_A1_L16_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L16_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L16_PRON_EASY,
+      pronMedium: CEFR_A1_L16_PRON_MEDIUM,
+      pronHard: CEFR_A1_L16_PRON_HARD,
       dictationWords: ["eight", "easy", "eighteen", "ear", "each", "email", "elephant", "else", "eighty", "drive"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };

@@ -69,6 +69,16 @@ const EXPECTED_IPA = {
   dictionary: '/ˈdɪkʃənri/', design: '/dɪˈzaɪn/', date: '/deɪt/',
   description: '/dɪˈskrɪpʃn/', detail: '/ˈdiːteɪl/', daughter: '/ˈdɔːtə/',
   diet: '/ˈdaɪət/', day: '/deɪ/', die: '/daɪ/', dear: '/dɪə/', desk: '/desk/',
+  downstairs: '/ˌdaʊnˈsteəz/', dish: '/dɪʃ/', difficult: '/ˈdɪfɪkəlt/',
+  drink: '/drɪŋk/', doctor: '/ˈdɒktə/', down: '/daʊn/', dirty: '/ˈdɜːti/',
+  dress: '/dres/', door: '/dɔː/', dinner: '/ˈdɪnə/', dog: '/dɒɡ/',
+  dollar: '/ˈdɒlə/', do: '/duː/', different: '/ˈdɪfrənt/', draw: '/drɔː/',
+  difference: '/ˈdɪfrəns/', discuss: '/dɪˈskʌs/',
+  each: '/iːtʃ/', east: '/iːst/', easy: '/ˈiːzi/', drive: '/draɪv/',
+  eight: '/eɪt/', email: '/ˈiːmeɪl/', elephant: '/ˈelɪfənt/',
+  eleven: '/ɪˈlevn/', eat: '/iːt/', during: '/ˈdjʊərɪŋ/', eighty: '/ˈeɪti/',
+  egg: '/eɡ/', ear: '/ɪə/', eighteen: '/ˌeɪˈtiːn/', driver: '/ˈdraɪvə/',
+  early: '/ˈɜːli/', else: '/els/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -114,7 +124,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
