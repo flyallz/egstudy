@@ -99,41 +99,41 @@ export const A2_SIXTH_LESSON: OriginalA2Word[] = [
   ["biology", "/baɪˈɒlədʒi/", "名词", "生物学", "学科名称，不可数", "Biology is my favourite subject.", "She teaches biology at a high school."],
   ["birth", "/bɜːθ/", "名词", "出生；分娩", "give birth to = 生下", "The date of birth is on the form.", "She gave birth to a healthy boy."],
 ];
-// 第 7 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 7 课：2026-11-28 原站逐张核对——词集一致；biscuit、borrow、bottom、brilliant 音标无重音符（词库有，照原站改）；其余 11 词音标与词库一致。
 export const A2_SEVENTH_LESSON: OriginalA2Word[] = [
-  ["biscuit", "/ˈbɪskɪt/", "名词", "饼干", "可数名词；英式英语用 biscuit，美式英语常用 cookie", "Would you like a biscuit with your tea?", "He ate three biscuits."],
+  ["biscuit", "/bɪskɪt/", "名词", "饼干", "可数名词；英式英语用 biscuit，美式英语常用 cookie", "Would you like a biscuit with your tea?", "He ate three biscuits."],
   ["bit", "/bɪt/", "名词", "一点；一小块", "名词；a bit 表示一点儿", "I am a bit tired today.", "There is still a bit of bread left."],
   ["blood", "/blʌd/", "名词", "血；血液", "不可数名词", "He lost a lot of blood.", "The doctor took a blood sample."],
   ["blow", "/bləʊ/", "动词", "吹；吹动", "不规则动词：blow—blew—blown", "The wind blew all night.", "She blew out the candles."],
   ["board", "/bɔːd/", "名词", "板；委员会；董事会", "可数名词；on board 表示在船、飞机等交通工具上", "The teacher wrote on the board.", "The board met to discuss the budget."],
   ["boil", "/bɔɪl/", "动词", "煮沸；水煮", "动词；常说 boil water、boil eggs", "Boil the water for five minutes.", "She boiled two eggs for breakfast."],
   ["bone", "/bəʊn/", "名词", "骨头；骨骼", "可数名词", "He broke a bone in his arm.", "The dog is chewing a bone."],
-  ["borrow", "/ˈbɒrəʊ/", "动词", "借入；借用", "borrow something from somebody = 向某人借某物；与 lend 相对", "Can I borrow your pen?", "She borrowed two books from the library."],
+  ["borrow", "/bɒrəʊ/", "动词", "借入；借用", "borrow something from somebody = 向某人借某物；与 lend 相对", "Can I borrow your pen?", "She borrowed two books from the library."],
   ["boss", "/bɒs/", "名词", "老板；上司", "指管理他人的人", "My boss is very friendly.", "I asked my boss for a day off."],
-  ["bottom", "/ˈbɒtəm/", "名词", "底部；最下端", "at the bottom of = 在……底部；与 top 相对", "Sign your name at the bottom of the page.", "The keys were at the bottom of my bag."],
+  ["bottom", "/bɒtəm/", "名词", "底部；最下端", "at the bottom of = 在……底部；与 top 相对", "Sign your name at the bottom of the page.", "The keys were at the bottom of my bag."],
   ["bowl", "/bəʊl/", "名词", "碗；钵", "可数名词", "She ate a bowl of soup.", "Put the fruit in the bowl."],
   ["brain", "/breɪn/", "名词", "大脑；头脑", "可数名词", "The brain needs rest to work well.", "He has a sharp brain for numbers."],
   ["bridge", "/brɪdʒ/", "名词", "桥", "可数名词；cross a bridge = 过桥", "We walked across the old bridge.", "The new bridge opened last month."],
   ["bright", "/braɪt/", "形容词", "明亮的；聪明的", "形容词；可说 bright colours、a bright student", "The room is bright in the morning.", "She is a bright student."],
-  ["brilliant", "/ˈbrɪliənt/", "形容词", "绝妙的；杰出的", "英式英语中常用于强烈称赞", "That was a brilliant idea.", "He is a brilliant pianist."],
+  ["brilliant", "/brɪliənt/", "形容词", "绝妙的；杰出的", "英式英语中常用于强烈称赞", "That was a brilliant idea.", "He is a brilliant pianist."],
 ];
-// 第 8 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 8 课：2026-11-28 原站逐张核对——词集一致；broken、businessman、button、camping、careful、carefully、carpet、castle 音标无重音符（词库有，照原站改）；其余 7 词音标与词库一致（cartoon 的 ˈ 在第二音节，原站保留）。burn 的用法说明中 burnt/burned 的顺序为简报推断（原站卡片背面遮住），本站用法说明只列两种形式、不声称原站顺序。
 export const A2_EIGHTH_LESSON: OriginalA2Word[] = [
-  ["broken", "/ˈbrəʊkən/", "形容词", "坏掉的；断裂的", "break 的过去分词，也可作形容词", "The window is broken.", "She has a broken leg."],
+  ["broken", "/brəʊkən/", "形容词", "坏掉的；断裂的", "break 的过去分词，也可作形容词", "The window is broken.", "She has a broken leg."],
   ["brush", "/brʌʃ/", "动词", "刷；梳理", "brush your teeth = 刷牙；brush your hair = 梳头", "Brush your teeth before bed.", "She brushed her hair quickly."],
   ["burn", "/bɜːn/", "动词", "燃烧；烧伤；烫伤", "过去式和过去分词可用 burned 或 burnt", "The fire burned all night.", "I burned my hand on the pan."],
-  ["businessman", "/ˈbɪznəsmæn/", "名词", "商人；男企业家", "指男性商人；复数为 businessmen", "The businessman travels every week.", "He became a successful businessman."],
-  ["button", "/ˈbʌtn/", "名词", "按钮；纽扣", "可数名词；press a button = 按按钮", "Press this button to start.", "A button came off my shirt."],
+  ["businessman", "/bɪznəsmæn/", "名词", "商人；男企业家", "指男性商人；复数为 businessmen", "The businessman travels every week.", "He became a successful businessman."],
+  ["button", "/bʌtn/", "名词", "按钮；纽扣", "可数名词；press a button = 按按钮", "Press this button to start.", "A button came off my shirt."],
   ["camp", "/kæmp/", "名词", "营地；露营地", "可数名词；summer camp = 夏令营", "We set up camp near the river.", "She goes to summer camp every year."],
-  ["camping", "/ˈkæmpɪŋ/", "名词", "露营；野营", "不可数名词；go camping = 去露营", "We go camping every summer.", "Camping in the rain is no fun."],
+  ["camping", "/kæmpɪŋ/", "名词", "露营；野营", "不可数名词；go camping = 去露营", "We go camping every summer.", "Camping in the rain is no fun."],
   ["care", "/keə/", "动词", "关心；在意", "care about something = 关心某事", "She cares about the environment.", "I do not care what they say."],
-  ["careful", "/ˈkeəfl/", "形容词", "小心的；仔细的", "be careful with something = 小心对待某物", "Be careful with that hot pan.", "He is a careful driver."],
-  ["carefully", "/ˈkeəfəli/", "副词", "小心地；仔细地", "careful 的副词形式", "Read the question carefully.", "She carried the glass carefully."],
-  ["carpet", "/ˈkɑːpɪt/", "名词", "地毯", "可数名词", "There is a red carpet in the hall.", "We cleaned the carpet yesterday."],
+  ["careful", "/keəfl/", "形容词", "小心的；仔细的", "be careful with something = 小心对待某物", "Be careful with that hot pan.", "He is a careful driver."],
+  ["carefully", "/keəfəli/", "副词", "小心地；仔细地", "careful 的副词形式", "Read the question carefully.", "She carried the glass carefully."],
+  ["carpet", "/kɑːpɪt/", "名词", "地毯", "可数名词", "There is a red carpet in the hall.", "We cleaned the carpet yesterday."],
   ["cartoon", "/kɑːˈtuːn/", "名词", "动画片；漫画", "可数名词", "Children love watching cartoons.", "The newspaper printed a funny cartoon."],
   ["case", "/keɪs/", "名词", "情况；案件", "可数名词；in that case = 如果是那样", "In that case, we should leave early.", "The police are working on the case."],
   ["cash", "/kæʃ/", "名词", "现金", "不可数名词；pay in cash = 用现金支付", "I paid in cash.", "Do you have any cash with you?"],
-  ["castle", "/ˈkɑːsl/", "名词", "城堡", "可数名词；字母 t 不发音", "We visited an old castle in Scotland.", "The castle stands on a hill."],
+  ["castle", "/kɑːsl/", "名词", "城堡", "可数名词；字母 t 不发音", "We visited an old castle in Scotland.", "The castle stands on a hill."],
 ];
 // 第 9 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
 export const A2_NINTH_LESSON: OriginalA2Word[] = [

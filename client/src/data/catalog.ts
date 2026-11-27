@@ -8626,6 +8626,106 @@ if (a2l6) {
   };
 }
 
+const CEFR_A2_L7_PRACTICE: QuizQuestion[] = [
+  tfQ("“blood”的意思是“血；血液”，对还是错？", "对", "“blood”的意思是“血；血液”。"),
+  chQ("哪个单词的意思是“吹；吹动”？", ["board", "bone", "blow", "boil"], "blow", "“blow”的意思是“吹；吹动”。例句：The wind blew all night."),
+  matchQ(
+    [["brain", "大脑；头脑"], ["bridge", "桥"], ["bright", "明亮的；聪明的"], ["brilliant", "绝妙的；杰出的"]],
+    ["大脑；头脑", "桥", "明亮的；聪明的", "绝妙的；杰出的"],
+    "brain = 大脑；头脑 · bridge = 桥 · bright = 明亮的；聪明的 · brilliant = 绝妙的；杰出的",
+  ),
+  chQ("“board”是什么意思？", ["血", "吹；吹动", "板；委员会；董事会", "一点；一小块"], "板；委员会；董事会", "“board”的意思是“板；委员会；董事会”。例句：The teacher wrote on the board."),
+  tfQ("“boil”的意思是“老板；上司”，对还是错？", "错", "“boil”的意思是“煮沸；水煮”。“老板；上司”是“boss”的意思。"),
+  chQ("选一个意思是“底部；最下端”的单词完成句子：Sign your name at the _____ of the page.", ["bottom", "bridge", "bowl", "brain"], "bottom", "“bottom”的意思是“底部；最下端”。例句：Sign your name at the bottom of the page."),
+  chQ("“borrow”是什么意思？", ["老板；上司", "借入；借用", "板；委员会；董事会", "吹；吹动"], "借入；借用", "“borrow”的意思是“借入；借用”。例句：Can I borrow your pen?"),
+  fillQ(
+    "Cars drove over the ___ while boats passed underneath it.",
+    "Cars drove over the bridge while boats passed underneath it.",
+    "bridge",
+    "“bridge” = 桥。Cars drove over the bridge while boats passed underneath it.",
+  ),
+  tfQ("“bit”的意思是“板；委员会；董事会”，对还是错？", "错", "“bit”的意思是“一点；一小块”。“板；委员会；董事会”是“board”的意思。"),
+  chQ("“boss”是什么意思？", ["老板；上司", "借入；借用", "板；委员会；董事会", "吹；吹动"], "老板；上司", "“boss”的意思是“老板；上司”。例句：My boss is very friendly."),
+  matchQ(
+    [["biscuit", "饼干"], ["bit", "一点；一小块"], ["blood", "血；血液"], ["blow", "吹；吹动"]],
+    ["饼干", "一点；一小块", "血；血液", "吹；吹动"],
+    "biscuit = 饼干 · bit = 一点；一小块 · blood = 血；血液 · blow = 吹；吹动",
+  ),
+  chQ("选一个意思是“绝妙的；杰出的”的单词完成句子：That was a _____ idea.", ["blood", "bit", "biscuit", "brilliant"], "brilliant", "“brilliant”的意思是“绝妙的；杰出的”。例句：That was a brilliant idea."),
+  tfQ("“bowl”的意思是“明亮的；聪明的”，对还是错？", "错", "“bowl”的意思是“碗；钵”。“明亮的；聪明的”是“bright”的意思。"),
+  chQ("“bright”是什么意思？", ["借入；借用", "吹；吹动", "明亮的；聪明的", "板；委员会；董事会"], "明亮的；聪明的", "“bright”的意思是“明亮的；聪明的”。例句：The room is bright in the morning."),
+  chQ("“bone”是什么意思？", ["血", "骨头；骨骼", "老板；上司", "板；委员会；董事会"], "骨头；骨骼", "“bone”的意思是“骨头；骨骼”。例句：He broke a bone in his arm."),
+  fillQ(
+    "When she cut her finger, a little ___ appeared on her hand.",
+    "When she cut her finger, a little blood appeared on her hand.",
+    "blood",
+    "“blood” = 血；血液。When she cut her finger, a little blood appeared on her hand.",
+  ),
+];
+
+const a2l7 = CEFR_LESSONS.find((s) => s.id === "c-a2-7");
+if (a2l7) {
+  a2l7.blurb = "CEFR A2 第 7 课（原站内容）：15 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l7.extracted = {
+    practiceEasy: CEFR_A2_L7_PRACTICE,
+    dictationWords: ["bottom", "bit", "bone", "bowl", "bright", "brilliant", "biscuit", "bridge", "blow", "boss"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L8_PRACTICE: QuizQuestion[] = [
+  tfQ("“case”的意思是“情况；案件”，对还是错？", "对", "“case”的意思是“情况；案件”。"),
+  chQ("哪个单词的意思是“坏掉的；断裂的”？", ["broken", "burn", "brush", "businessman"], "broken", "“broken”的意思是“坏掉的；断裂的”。例句：The window is broken."),
+  matchQ(
+    [["camping", "露营；野营"], ["care", "关心；在意"], ["careful", "小心的；仔细的"], ["carefully", "小心地；仔细地"]],
+    ["露营；野营", "关心；在意", "小心的；仔细的", "小心地；仔细地"],
+    "camping = 露营；野营 · care = 关心；在意 · careful = 小心的；仔细的 · carefully = 小心地；仔细地",
+  ),
+  chQ("“button”是什么意思？", ["燃烧；烧伤；烫伤", "情况；案件", "按钮；纽扣", "城堡"], "按钮；纽扣", "“button”的意思是“按钮；纽扣”。例句：Press this button to start."),
+  tfQ("“cash”的意思是“现金”，对还是错？", "对", "“cash”的意思是“现金”。"),
+  chQ("选一个意思是“商人；男企业家”的单词完成句子：The _____ travels every week.", ["camp", "broken", "businessman", "button"], "businessman", "“businessman”的意思是“商人；男企业家”。例句：The businessman travels every week."),
+  chQ("“careful”是什么意思？", ["动画片；漫画", "商人；男企业家", "营地；露营地", "小心的；仔细的"], "小心的；仔细的", "“careful”的意思是“小心的；仔细的”。例句：Be careful with that hot pan."),
+  fillQ(
+    "The children went to a summer ___ to learn outdoor skills.",
+    "The children went to a summer camp to learn outdoor skills.",
+    "camp",
+    "“camp” = 营地；露营地。The children went to a summer camp to learn outdoor skills.",
+  ),
+  tfQ("“cartoon”的意思是“动画片；漫画”，对还是错？", "对", "“cartoon”的意思是“动画片；漫画”。"),
+  chQ("“castle”是什么意思？", ["动画片；漫画", "城堡", "露营；野营", "小心地；仔细地"], "城堡", "“castle”的意思是“城堡”。例句：We visited an old castle in Scotland."),
+  matchQ(
+    [["carpet", "地毯"], ["cartoon", "动画片；漫画"], ["case", "情况；案件"], ["cash", "现金"]],
+    ["地毯", "动画片；漫画", "情况；案件", "现金"],
+    "carpet = 地毯 · cartoon = 动画片；漫画 · case = 情况；案件 · cash = 现金",
+  ),
+  chQ("哪个单词的意思是“关心；在意”？", ["cash", "care", "camping", "cartoon"], "care", "“care”的意思是“关心；在意”。例句：She cares about the environment."),
+  tfQ("“brush”的意思是“刷；梳理”，对还是错？", "对", "“brush”的意思是“刷；梳理”。"),
+  chQ("“carefully”是什么意思？", ["营地；露营地", "城堡", "关心；在意", "小心地；仔细地"], "小心地；仔细地", "“carefully”的意思是“小心地；仔细地”。例句：Read the question carefully."),
+  chQ("“burn”是什么意思？", ["商人；男企业家", "燃烧；烧伤；烫伤", "动画片；漫画", "情况；案件"], "燃烧；烧伤；烫伤", "“burn”的意思是“燃烧；烧伤；烫伤”。例句：The fire burned all night."),
+  fillQ(
+    "The doctor has never treated a ___ like this before.",
+    "The doctor has never treated a case like this before.",
+    "case",
+    "“case” = 情况；案件。The doctor has never treated a case like this before.",
+  ),
+];
+
+const a2l8 = CEFR_LESSONS.find((s) => s.id === "c-a2-8");
+if (a2l8) {
+  a2l8.blurb = "CEFR A2 第 8 课（原站内容）：15 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l8.extracted = {
+    practiceEasy: CEFR_A2_L8_PRACTICE,
+    dictationWords: ["carefully", "careful", "button", "carpet", "camping", "businessman", "care", "broken", "burn", "case"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;
