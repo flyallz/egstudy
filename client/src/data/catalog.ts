@@ -10818,6 +10818,120 @@ if (a2l24) {
   };
 }
 
+// CEFR A2 第 25、26 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课练习均一次通过，未重做）。词集与本地文件完全一致：
+// 派发简报的第 25、26 课预期词表是按课次词数逐段切 CSV 时多切进下一课首词的误读（第 25 课多列了 manager、
+// 第 26 课多列了 monkey、moon），本地词库本来就是第 25 课 22 词（无 manager）、第 26 课 22 词（manager 为首词、
+// 无 monkey、moon），与原站“22 mục từ”一致；monkey、moon 按 CSV 顺序属第 27 课，待第 27 课提取时再核。音标按
+// 原站改 27 处（原站为准）：第 25 课 11 处（lemon、level、lifestyle、likely、lorry、loudly、lovely、lucky、
+// major、manage 去 ˈ；listener /ˈlɪsənə/ → /lɪsnə/，去 ˈ 且无中央元音）、第 26 课 16 处（manager、manner、
+// marry、matter、medical、medicine、memory、mention、metal、method、middle、mirror、missing、mobile 去 ˈ；
+// mathematics /ˌmæθəˈmætɪks/ → /mæθəˈmætɪks/，去次重音 ˌ；media /ˈmiːdiə/ → /mi:diə/，原站长元音写作
+// 普通冒号 “:” 而非 “ː”）；material、mathematics 两张带 ˈ，其余第 26 课卡片均无 ˈ。无例句改动。简单练习对话框
+// 本轮显示通过线“Đạt 80% để qua màn”（第 23–24 课显示的是 60%，原站显示不一致，站内简单档通过仍按 80%）。
+// 第 26 课练习中短暂出现“Chưa lưu được tiến độ”横幅后自行消失，路线图正常保存。
+const CEFR_A2_L25_PRACTICE: QuizQuestion[] = [
+  tfQ("“lifestyle”的意思是“联系；链接”，对还是错？", "错", "“lifestyle”的意思是“生活方式”。“联系；链接”是“link”的意思。"),
+  chQ("哪个单词的意思是“邮件；邮递”？", ["manage", "mail", "male", "major"], "mail", "“mail”的意思是“邮件；邮递”。例句：The mail arrives before ten."),
+  matchQ(
+    [["lemon", "柠檬；柠檬味"], ["lend", "借给；贷给"], ["less", "较少的；更少的"], ["level", "水平；程度；高度"]],
+    ["较少的；更少的", "柠檬；柠檬味", "水平；程度；高度", "借给；贷给"],
+    "lemon = 柠檬；柠檬味 · lend = 借给；贷给 · less = 较少的；更少的 · level = 水平；程度；高度",
+  ),
+  chQ("“lovely”是什么意思？", ["幸运的", "可爱的；美好的", "低的；低廉的", "运气；幸运"], "可爱的；美好的", "“lovely”的意思是“可爱的；美好的”。例句：What a lovely garden!"),
+  tfQ("“lift”的意思是“举起；抬起”，对还是错？", "对", "“lift”的意思是“举起；抬起”。"),
+  chQ("选一个意思是“低的；低廉的”的单词完成句子：The wall is quite _____.", ["lock", "low", "loud", "lift"], "low", "“low”的意思是“低的；低廉的”。例句：The wall is quite low."),
+  chQ("“luck”是什么意思？", ["运气；幸运", "幸运的", "主要的；重大的", "邮件；邮递"], "运气；幸运", "“luck”的意思是“运气；幸运”。例句：Good luck with your exam!"),
+  fillQ(
+    "The zoo has one _____ lion and two female lions.",
+    "The zoo has one male lion and two female lions.",
+    "male",
+    "“male” = 男性的；雄性的。The zoo has one male lion and two female lions.",
+  ),
+  tfQ("“manage”的意思是“管理；设法做到”，对还是错？", "对", "“manage”的意思是“管理；设法做到”。"),
+  chQ("“link”是什么意思？", ["联系；链接", "听众；倾听者", "锁；锁上", "卡车；货车"], "联系；链接", "“link”的意思是“联系；链接”。例句：There is a link between diet and health."),
+  matchQ(
+    [["listener", "听众；倾听者"], ["lock", "锁；锁上"], ["lorry", "卡车；货车"], ["lost", "迷路的；丢失的"]],
+    ["锁；锁上", "听众；倾听者", "迷路的；丢失的", "卡车；货车"],
+    "listener = 听众；倾听者 · lock = 锁；锁上 · lorry = 卡车；货车 · lost = 迷路的；丢失的",
+  ),
+  chQ("选一个意思是“响亮的；吵闹的”的单词完成句子：The music is too _____.", ["luck", "lock", "loud", "loudly"], "loud", "“loud”的意思是“响亮的；吵闹的”。例句：The music is too loud."),
+  tfQ("“lock”的意思是“锁；锁上”，对还是错？", "对", "“lock”的意思是“锁；锁上”。"),
+  chQ("哪个单词的意思是“幸运的”？", ["mail", "male", "lucky", "major"], "lucky", "“lucky”的意思是“幸运的”。例句：You are lucky to live near the sea."),
+  chQ("选一个意思是“卡车；货车”的单词完成句子：A _____ blocked the narrow road.", ["lovely", "lorry", "loud", "lock"], "lorry", "“lorry”的意思是“卡车；货车”。例句：A lorry blocked the narrow road."),
+  fillQ(
+    "We were _____ in the city because our map did not show the new streets.",
+    "We were lost in the city because our map did not show the new streets.",
+    "lost",
+    "“lost” = 迷路的；丢失的。We were lost in the city because our map did not show the new streets.",
+  ),
+];
+
+const a2l25 = CEFR_LESSONS.find((s) => s.id === "c-a2-25");
+if (a2l25) {
+  a2l25.blurb = "CEFR A2 第 25 课（原站内容）：22 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l25.extracted = {
+    practiceEasy: CEFR_A2_L25_PRACTICE,
+    dictationWords: ["level", "likely", "manage", "lovely", "lifestyle", "lift", "lemon", "lorry", "lend", "loud"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L26_PRACTICE: QuizQuestion[] = [
+  tfQ("“mathematics”的意思是“数学”，对还是错？", "对", "“mathematics”的意思是“数学”。"),
+  chQ("哪个单词的意思是“记忆力；回忆”？", ["method", "mention", "memory", "metal"], "memory", "“memory”的意思是“记忆力；回忆”。例句：He has a good memory for names."),
+  matchQ(
+    [["manner", "方式；态度"], ["mark", "批改；标记"], ["marry", "结婚；娶；嫁"], ["material", "材料；布料"]],
+    ["结婚；娶；嫁", "批改；标记", "方式；态度", "材料；布料"],
+    "manner = 方式；态度 · mark = 批改；标记 · marry = 结婚；娶；嫁 · material = 材料；布料",
+  ),
+  chQ("“medicine”是什么意思？", ["提到；说起", "记忆力；回忆", "药；医学", "金属"], "药；医学", "“medicine”的意思是“药；医学”。例句：Take this medicine after meals."),
+  tfQ("“mark”的意思是“批改；标记”，对还是错？", "对", "“mark”的意思是“批改；标记”。"),
+  chQ("选一个意思是“经理；管理者”的单词完成句子：The _____ will see you now.", ["marry", "mark", "manner", "manager"], "manager", "“manager”的意思是“经理；管理者”。例句：The manager will see you now."),
+  chQ("“mind”是什么意思？", ["镜子", "失踪的；缺少的", "头脑；心思", "我的；属于我的东西"], "头脑；心思", "“mind”的意思是“头脑；心思”。例句：Keep an open mind about the plan."),
+  fillQ(
+    "She uses a _____ phone to call her family while travelling.",
+    "She uses a mobile phone to call her family while travelling.",
+    "mobile",
+    "“mobile” = 移动的；流动的。She uses a mobile phone to call her family while travelling.",
+  ),
+  tfQ("“material”的意思是“材料；布料”，对还是错？", "对", "“material”的意思是“材料；布料”。"),
+  // 原站选项 B（maths）与 C（mathematics）的越南语分别为“môn toán”与“toán học”，中文同为“数学”；
+  // 为区分，B 写作“数学课”（môn toán = 数学这门课），C 保留“数学”。
+  chQ("“marry”是什么意思？", ["材料；布料", "数学课", "数学", "结婚；娶；嫁"], "结婚；娶；嫁", "“marry”的意思是“结婚；娶；嫁”。例句：She married her neighbour."),
+  matchQ(
+    [["mirror", "镜子"], ["missing", "失踪的；缺少的"], ["mobile", "移动的；流动的"], ["manager", "经理；管理者"]],
+    ["经理；管理者", "移动的；流动的", "失踪的；缺少的", "镜子"],
+    "mirror = 镜子 · missing = 失踪的；缺少的 · mobile = 移动的；流动的 · manager = 经理；管理者",
+  ),
+  chQ("选一个意思是“医疗的；医学的”的单词完成句子：She needs _____ care.", ["marry", "medical", "medicine", "mark"], "medical", "“medical”的意思是“医疗的；医学的”。例句：She needs medical care."),
+  tfQ("“middle”的意思是“中间；中部”，对还是错？", "对", "“middle”的意思是“中间；中部”。"),
+  chQ("哪个单词的意思是“媒体；传媒”？", ["medicine", "media", "medical", "memory"], "media", "“media”的意思是“媒体；传媒”。例句：The media reported the story quickly."),
+  chQ("哪个单词的意思是“提到；说起”？", ["metal", "middle", "method", "mention"], "mention", "“mention”的意思是“提到；说起”。例句：She mentioned your name at the meeting."),
+  fillQ(
+    "What is the _____ with your bicycle; why will it not move?",
+    "What is the matter with your bicycle; why will it not move?",
+    "matter",
+    "“matter” = 事情；问题。What is the matter with your bicycle; why will it not move?",
+  ),
+];
+
+const a2l26 = CEFR_LESSONS.find((s) => s.id === "c-a2-26");
+if (a2l26) {
+  a2l26.blurb = "CEFR A2 第 26 课（原站内容）：22 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l26.extracted = {
+    practiceEasy: CEFR_A2_L26_PRACTICE,
+    dictationWords: ["method", "mirror", "manager", "matter", "missing", "marry", "medicine", "medical", "mind", "might"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;

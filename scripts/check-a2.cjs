@@ -24,27 +24,25 @@ const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹ
 
 // Brief site IPAs (2026-11-28), to cross-check the stored card phonetics.
 const EXPECTED_IPA = {
-  instead: '/ɪnˈsted/', 'instead of': '/ɪnˈstɛd ɒv/',
-  instruction: '/ɪnˈstrʌkʃn/', instructor: '/ɪnˈstrʌktə/',
-  instrument: '/ˈɪnstrəmənt/', intelligent: '/ɪnˈtelɪdʒənt/',
-  international: '/ˌɪntəˈnæʃnəl/', introduction: '/ˌɪntrəˈdʌkʃn/',
-  invent: '/ɪnˈvent/', invention: '/ɪnˈvenʃn/',
-  invitation: '/ˌɪnvɪˈteɪʃn/', invite: '/ɪnˈvaɪt/', involve: '/ɪnˈvɒlv/',
-  item: '/ˈaɪtəm/', itself: '/ɪtˈself/', jam: '/dʒæm/', jazz: '/dʒæz/',
-  jewellery: '/ˈdʒuːəlri/', joke: '/dʒəʊk/',
-  journalist: '/ˈdʒɜːnəlɪst/', jump: '/dʒʌmp/',
-  kid: '/kɪd/', kill: '/kɪl/', king: '/kɪŋ/', knee: '/niː/',
-  knife: '/naɪf/', knock: '/nɒk/', knowledge: '/ˈnɒlɪdʒ/',
-  lab: '/læb/', lady: '/ˈleɪdi/', lake: '/leɪk/', lamp: '/læmp/',
-  laptop: '/ˈlæptɒp/', laughter: '/ˈlɑːftə/', law: '/lɔː/',
-  lawyer: '/ˈlɔːjə/', lazy: '/ˈleɪzi/', lead: '/liːd/',
-  leader: '/ˈliːdə/', learning: '/ˈlɜːnɪŋ/', least: '/liːst/',
-  lecture: '/ˈlektʃə/',
+  lemon: '/lemən/', lend: '/lend/', less: '/les/', level: '/levl/',
+  lifestyle: '/laɪfstaɪl/', lift: '/lɪft/', likely: '/laɪkli/',
+  link: '/lɪŋk/', listener: '/lɪsnə/', lock: '/lɒk/', lorry: '/lɒri/',
+  lost: '/lɒst/', loud: '/laʊd/', loudly: '/laʊdli/', lovely: '/lʌvli/',
+  low: '/ləʊ/', luck: '/lʌk/', lucky: '/lʌki/', mail: '/meɪl/',
+  major: '/meɪdʒə/', male: '/meɪl/', manage: '/mænɪdʒ/',
+  manager: '/mænɪdʒə/', manner: '/mænə/', mark: '/mɑːk/',
+  marry: '/mæri/', material: '/məˈtɪəriəl/',
+  mathematics: '/mæθəˈmætɪks/', maths: '/mæθs/', matter: '/mætə/',
+  media: '/mi:diə/', medical: '/medɪkl/', medicine: '/medsn/',
+  memory: '/meməri/', mention: '/menʃn/', metal: '/metl/',
+  method: '/meθəd/', middle: '/mɪdl/', might: '/maɪt/',
+  mind: '/maɪnd/', mine: '/maɪn/', mirror: '/mɪrə/',
+  missing: '/mɪsɪŋ/', mobile: '/məʊbaɪl/',
 };
 
 const LESSONS = {
-  'c-a2-23': ['joke', 'instead', 'intelligent', 'jewellery', 'jam', 'instructor', 'jazz', 'itself', 'international', 'instruction'],
-  'c-a2-24': ['lady', 'king', 'lazy', 'knife', 'lead', 'laughter', 'lecture', 'laptop', 'knock', 'leader'],
+  'c-a2-25': ['level', 'likely', 'manage', 'lovely', 'lifestyle', 'lift', 'lemon', 'lorry', 'lend', 'loud'],
+  'c-a2-26': ['method', 'mirror', 'manager', 'matter', 'missing', 'marry', 'medicine', 'medical', 'mind', 'might'],
 };
 
 function sentenceHasAnswer(sentence, answer) {
