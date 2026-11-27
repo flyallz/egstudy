@@ -1,0 +1,133 @@
+{
+  "source": "https://www.forumflashstudy.com/roadmap/tu-vung/population",
+  "checkedAt": "2026-11-27",
+  "method": "登录态下逐张翻看主题词卡第 53–70 张；每项记录越南语释义、用法、两条例句的越南语译文",
+  "cards": [
+    [
+      "vital statistics",
+      "số liệu hộ tịch",
+      "danh từ số nhiều; register/vital statistics + record",
+      "Số liệu hộ tịch được ghi nhận từ năm 1837.",
+      "Số liệu hộ tịch cho thấy dịch bệnh trước khi bác sĩ phát hiện."
+    ],
+    [
+      "repopulate",
+      "làm đông dân trở lại",
+      "repopulate + N; thường bị động",
+      "Chín ngôi làng có dân cư trở lại nhờ những gia đình không còn đủ tiền mua hoặc thuê nhà ở thành phố.",
+      "Họ đưa sinh viên đến ở, khiến các dãy nhà liền kề có dân cư trở lại."
+    ],
+    [
+      "immigrate",
+      "nhập cư",
+      "immigrate to + N",
+      "Cha mẹ cô nhập cư vào năm 1962.",
+      "Chín nghìn người nhập cư vào thành phố đó trong một năm."
+    ],
+    [
+      "emigrate",
+      "di cư ra nước ngoài",
+      "emigrate to/from + N",
+      "Hai anh em xuất cư và một người trở về.",
+      "Anh xuất cư ở tuổi mười chín với một chiếc va li duy nhất."
+    ],
+    [
+      "settle",
+      "định cư",
+      "settle in + N; settle down there",
+      "Họ định cư tại một thị trấn có việc làm nhưng không có người thân.",
+      "Chín gia đình định cư trên cùng một con phố."
+    ],
+    [
+      "resettle",
+      "tái định cư cho",
+      "resettle + sb; thường bị động",
+      "Chín hộ gia đình được tái định cư khỏi vùng đồng bằng ngập lũ.",
+      "Họ được tái định cư hai lần trong bốn năm."
+    ],
+    [
+      "deport",
+      "trục xuất",
+      "deport + sb; thường bị động",
+      "Anh bị trục xuất sau mười chín năm làm việc.",
+      "Họ không trục xuất ai nhưng đe doạ tất cả mọi người."
+    ],
+    [
+      "flee",
+      "chạy trốn khỏi",
+      "flee + N; flee from + N",
+      "Họ chạy trốn giao tranh với những gì có thể mang theo.",
+      "Chín trăm người chạy khỏi thung lũng trong một đêm."
+    ],
+    [
+      "outnumber",
+      "nhiều hơn về số lượng",
+      "outnumber + N",
+      "Lần đầu tiên số người đến nhiều hơn số người đi vào năm 1998.",
+      "Người hưởng lương hưu nhiều hơn trẻ em tại chín khu dân cư."
+    ],
+    [
+      "disperse",
+      "phân tán ra",
+      "disperse + N; thường bị động",
+      "Cộng đồng bị phân tán ra bốn hạt.",
+      "Các gia đình bị phân tán do việc phân bổ nhà ở."
+    ],
+    [
+      "demographic",
+      "thuộc về dân số",
+      "demographic + N (change, pressure)",
+      "Áp lực dân số lên trường học xuất hiện trước khi có nhà ở.",
+      "Chưa bao giờ có lập luận về dân số để chứng minh sự cần thiết của tuyến đó."
+    ],
+    [
+      "populous",
+      "đông dân",
+      "a populous + N (region, country)",
+      "Quận đông dân nhất có ít uỷ viên hội đồng nhất.",
+      "Một quốc gia đông dân vẫn có thể có những nơi vắng người."
+    ],
+    [
+      "sparsely populated",
+      "dân cư thưa thớt",
+      "a sparsely populated + N (area, county)",
+      "Vùng cao thưa dân mất dịch vụ xe buýt đầu tiên.",
+      "Một hạt thưa dân không thể duy trì chín phòng khám."
+    ],
+    [
+      "ageing",
+      "đang già hoá",
+      "an ageing + N (workforce, village)",
+      "Lực lượng lao động đang già hoá cần một kế hoạch đào tạo chứ không phải một tiếng thở dài.",
+      "Ngôi làng có dân cư đang già hoá có một cửa hàng và chín tình nguyện viên."
+    ],
+    [
+      "youthful",
+      "có dân số trẻ",
+      "a youthful + N (population, profile)",
+      "Dân số trẻ là một lợi thế trong hai mươi năm.",
+      "Cơ cấu dân số trẻ của thành phố định hình đời sống chính trị ở đó."
+    ],
+    [
+      "undocumented",
+      "không có giấy tờ hợp pháp",
+      "an undocumented + N (worker, resident)",
+      "Lao động không có giấy tờ hợp lệ xây dựng phần lớn khu vực này.",
+      "Cư dân không có giấy tờ hợp lệ không xuất hiện trong bất kì số liệu thống kê nào."
+    ],
+    [
+      "foreign-born",
+      "sinh ở nước ngoài",
+      "the + foreign-born + population",
+      "Người sinh ở nước ngoài chiếm một phần năm dân số thành phố.",
+      "Cư dân sinh ở nước ngoài có độ tuổi trung bình trẻ hơn."
+    ],
+    [
+      "native-born",
+      "sinh tại nước đó",
+      "the + native-born + population",
+      "Cư dân sinh trong nước rời đi khi giá thuê tăng.",
+      "Dân số sinh trong nước đang già hoá nhanh hơn."
+    ]
+  ]
+}
