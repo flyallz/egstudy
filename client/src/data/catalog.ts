@@ -9778,6 +9778,113 @@ if (a2l16) {
   };
 }
 
+// CEFR A2 第 17、18 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课均一次通过，未重做）。词卡音标按原站改 17 处
+// （原站为准）：第 17 课 8 处（error、essay、everyday、everywhere、evidence、excellent、expert、explanation
+// 的次重音 ˌ），第 18 课 9 处（factor、factory /ˈfæktəri/ → /fæktri/、farming、fashion、feature、
+// female、fiction、figure、finally，均无重音符号；field 本地本来就是 /fiːld/，与原站一致，无需改）。
+// 一处例句按原站改单复数（卡片背面遮住目标词，简报还原为单数）：figure 例 1
+// “The sales figures went up.” → “The sales figure went up.”。
+const CEFR_A2_L17_PRACTICE: QuizQuestion[] = [
+  tfQ("“express”的意思是“表达；表露”，对还是错？", "对", "“express”的意思是“表达；表露”。"),
+  chQ("哪个单词的意思是“短文；论文”？", ["evidence", "everywhere", "essay", "everyday"], "essay", "“essay”的意思是“短文；论文”。例句：She wrote an essay about her village."),
+  matchQ(
+    [["especially", "尤其；特别是"], ["essay", "短文；论文"], ["everyday", "日常的；普通的"], ["everywhere", "到处；处处"]],
+    ["尤其；特别是", "短文；论文", "到处；处处", "日常的；普通的"],
+    "especially = 尤其；特别是 · essay = 短文；论文 · everyday = 日常的；普通的 · everywhere = 到处；处处",
+  ),
+  chQ("“expect”是什么意思？", ["专家；行家", "期待；预计", "实验；试验", "经验；经历"], "期待；预计", "“expect”的意思是“期待；预计”。例句：We expect the guests at seven."),
+  tfQ("“everyday”的意思是“日常的；普通的”，对还是错？", "对", "“everyday”的意思是“日常的；普通的”。"),
+  chQ("选一个意思是“实验；试验”的单词完成句子：We did an ______ with water and oil.", ["expert", "explanation", "experiment", "express"], "experiment", "“experiment”的意思是“实验；试验”。例句：We did an experiment with water and oil."),
+  chQ("“expert”是什么意思？", ["表达；表露", "解释；说明", "设备；器材", "专家；行家"], "专家；行家", "“expert”的意思是“专家；行家”。例句：She is an expert in child health."),
+  fillQ(
+    "All the shops are open on weekdays ___ Sunday.",
+    "All the shops are open on weekdays except Sunday.",
+    "except",
+    "“except” = 除了；除……之外。All the shops are open on weekdays except Sunday.",
+  ),
+  tfQ("“error”的意思是“错误；差错”，对还是错？", "对", "“error”的意思是“错误；差错”。"),
+  chQ("“explanation”是什么意思？", ["解释；说明", "错误；差错", "表达；表露", "设备；器材"], "解释；说明", "“explanation”的意思是“解释；说明”。例句：His explanation made sense."),
+  matchQ(
+    [["equipment", "设备；器材"], ["error", "错误；差错"], ["especially", "尤其；特别是"], ["essay", "短文；论文"]],
+    ["错误；差错", "短文；论文", "设备；器材", "尤其；特别是"],
+    "equipment = 设备；器材 · error = 错误；差错 · especially = 尤其；特别是 · essay = 短文；论文",
+  ),
+  chQ("选一个意思是“恰好；完全正确”的单词完成句子：That is ______ what I meant.", ["exactly", "excellent", "except", "exist"], "exactly", "“exactly”的意思是“恰好；完全正确”。例句：That is exactly what I meant."),
+  tfQ("“experience”的意思是“解释；说明”，对还是错？", "错", "“experience”的意思是“经验；经历”。“解释；说明”是“explanation”的意思。"),
+  chQ("哪个单词的意思是“到处；处处”？", ["exactly", "exact", "everywhere", "evidence"], "everywhere", "“everywhere”的意思是“到处；处处”。例句：There were flowers everywhere."),
+  chQ("选一个意思是“证据；迹象”的单词完成句子：The police found new ______.", ["exactly", "exact", "evidence", "excellent"], "evidence", "“evidence”的意思是“证据；迹象”。例句：The police found new evidence."),
+  fillQ(
+    "Does life ___ on planets outside our solar system?",
+    "Does life exist on planets outside our solar system?",
+    "exist",
+    "“exist” = 存在。Does life exist on planets outside our solar system?",
+  ),
+];
+
+const a2l17 = CEFR_LESSONS.find((s) => s.id === "c-a2-17");
+if (a2l17) {
+  a2l17.blurb = "CEFR A2 第 17 课（原站内容）：18 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l17.extracted = {
+    practiceEasy: CEFR_A2_L17_PRACTICE,
+    dictationWords: ["especially", "express", "evidence", "except", "everyday", "exist", "exact", "experiment", "everywhere", "explanation"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L18_PRACTICE: QuizQuestion[] = [
+  tfQ("“fan”的意思是“粉丝；风扇”，对还是错？", "对", "“fan”的意思是“粉丝；风扇”。"),
+  chQ("哪个单词的意思是“工厂”？", ["fail", "factory", "fan", "fair"], "factory", "“factory”的意思是“工厂”。例句：He works in a shoe factory."),
+  matchQ(
+    [["fight", "打架；斗争"], ["figure", "数字；人影；身形"], ["finally", "终于；最后"], ["expression", "表达方式；表情"]],
+    ["终于；最后", "表达方式；表情", "数字；人影；身形", "打架；斗争"],
+    "fight = 打架；斗争 · figure = 数字；人影；身形 · finally = 终于；最后 · expression = 表达方式；表情",
+  ),
+  chQ("“fashion”是什么意思？", ["恐惧；害怕", "喂养；给……食物", "特点；功能", "时尚；流行款式"], "时尚；流行款式", "“fashion”的意思是“时尚；流行款式”。例句：She follows the latest fashion."),
+  tfQ("“fiction”的意思是“数字；人影；身形”，对还是错？", "错", "“fiction”的意思是“虚构作品；小说”。“数字；人影；身形”是“figure”的意思。"),
+  chQ("选一个意思是“喂养；给……食物”的单词完成句子：I _____ the cat twice a day.", ["female", "feed", "fiction", "field"], "feed", "“feed”的意思是“喂养；给……食物”。例句：I feed the cat twice a day."),
+  chQ("“field”是什么意思？", ["田地；领域", "数字；人影；身形", "终于；最后", "打架；斗争"], "田地；领域", "“field”的意思是“田地；领域”。例句：Cows are standing in the field."),
+  fillQ(
+    "The hikers stayed indoors because of the ____ cold outside.",
+    "The hikers stayed indoors because of the extreme cold outside.",
+    "extreme",
+    "“extreme” = 极端的；严酷的。The hikers stayed indoors because of the extreme cold outside.",
+  ),
+  tfQ("“female”的意思是“女性的；雌性的”，对还是错？", "对", "“female”的意思是“女性的；雌性的”。"),
+  chQ("“extremely”是什么意思？", ["失败；考试不及格", "因素；要素", "工厂", "极其；非常"], "极其；非常", "“extremely”的意思是“极其；非常”。例句：The exam was extremely difficult."),
+  matchQ(
+    [["fear", "恐惧；害怕"], ["feature", "特点；功能"], ["feed", "喂养；给……食物"], ["female", "女性的；雌性的"]],
+    ["恐惧；害怕", "特点；功能", "喂养；给……食物", "女性的；雌性的"],
+    "fear = 恐惧；害怕 · feature = 特点；功能 · feed = 喂养；给……食物 · female = 女性的；雌性的",
+  ),
+  chQ("选一个意思是“表达方式；表情”的单词完成句子：That is a common English ______.", ["factor", "expression", "extreme", "extremely"], "expression", "“expression”的意思是“表达方式；表情”。例句：That is a common English expression."),
+  tfQ("“farming”的意思是“特点；功能”，对还是错？", "错", "“farming”的意思是“农业；务农”。“特点；功能”是“feature”的意思。"),
+  chQ("哪个单词的意思是“公平的；合理的”？", ["fan", "farming", "fair", "fashion"], "fair", "“fair”的意思是“公平的；合理的”。例句：The teacher is fair to everyone."),
+  chQ("选一个意思是“终于；最后”的单词完成句子：The bus ______ arrived.", ["extreme", "expression", "finally", "extremely"], "finally", "“finally”的意思是“终于；最后”。例句：The bus finally arrived."),
+  fillQ(
+    "The chart shows the ______ for total sales last month.",
+    "The chart shows the figure for total sales last month.",
+    "figure",
+    "“figure” = 数字；人影；身形。The chart shows the figure for total sales last month.",
+  ),
+];
+
+const a2l18 = CEFR_LESSONS.find((s) => s.id === "c-a2-18");
+if (a2l18) {
+  a2l18.blurb = "CEFR A2 第 18 课（原站内容）：19 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l18.extracted = {
+    practiceEasy: CEFR_A2_L18_PRACTICE,
+    dictationWords: ["expression", "farming", "female", "field", "fear", "fair", "feature", "feed", "figure", "finally"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;
