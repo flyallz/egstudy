@@ -1,4 +1,4 @@
-// 核对 CEFR A1 第 1–6 课的中等 / 困难练习与发音三档（2026-11-28 原站提取）：
+// 核对 CEFR A1 第 1–8 课的中等 / 困难练习与发音三档（2026-11-28 原站提取）：
 // 题量、题型分布、难度标注、选择题答案按文字可解、连线右列为配对右值的精确排列、
 // 填空答案为本课词、发音词表为本课词的子集且音标与词卡一致、XP/星数字段、无越南语字符残留。
 const path = require('path');
@@ -35,6 +35,13 @@ const EXPECTED_IPA = {
   beer: '/bɪə/', bed: '/bed/', better: '/ˈbetə/', begin: '/bɪˈɡɪn/', before: '/bɪˈfɔː/',
   believe: '/bɪˈliːv/', below: '/bɪˈləʊ/', best: '/best/', become: '/bɪˈkʌm/',
   bedroom: '/ˈbedruːm/',
+  big: '/bɪɡ/', book: '/bʊk/', boot: '/buːt/', blue: '/bluː/', bird: '/bɜːd/',
+  bill: '/bɪl/', bored: '/bɔːd/', black: '/blæk/', body: '/ˈbɒdi/', blonde: '/blɒnd/',
+  blog: '/blɒɡ/', birthday: '/ˈbɜːθdeɪ/', bike: '/baɪk/', boat: '/bəʊt/',
+  boy: '/bɔɪ/', both: '/bəʊθ/', building: '/ˈbɪldɪŋ/', bottle: '/ˈbɒtl/', break: '/breɪk/',
+  boring: '/ˈbɔːrɪŋ/', born: '/bɔːn/', boyfriend: '/ˈbɔɪfrend/', build: '/bɪld/',
+  bread: '/bred/', breakfast: '/ˈbrekfəst/', brown: '/braʊn/', brother: '/ˈbrʌðə/',
+  box: '/bɒks/', bring: '/brɪŋ/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -80,7 +87,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));

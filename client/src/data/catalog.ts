@@ -5090,6 +5090,115 @@ const CEFR_A1_L6_PRON_EASY: string[] = ["bedroom", "below", "beginning", "bicycl
 const CEFR_A1_L6_PRON_MEDIUM: string[] = ["begin", "bed", "before", "bedroom", "better", "between", "behind", "best"];
 const CEFR_A1_L6_PRON_HARD: string[] = ["begin", "before", "behind", "beginning", "better", "bicycle", "below", "between", "beer", "bed"];
 
+// CEFR A1 第 7、8 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空），
+// 发音三档词表按原站呈现顺序。原站题干与反馈为越南语原文，此处译成中文；英文例句照录原站卡片 ex1；
+// 答案按答案文字定位，不按字母。第 7 课困难只收第一遍（10/10，结果页已显示通过，但路线图未同步；
+// 重做的新题组不收，按第 3 课困难的既定惯例）。第 7 课发音三档合起来覆盖全部 14 词（首课全覆盖），
+// 第 8 课漏 both（原站词表安排，不补编）。
+const CEFR_A1_L7_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“blog”是什么意思？", ["船；小船", "蓝色的", "金黄色的（头发）", "博客"], "博客", "“blog”的意思是“博客”。例句：She writes a blog about cooking."),
+  matchQM(
+    [["birthday", "生日"], ["black", "黑色的"], ["blog", "博客"], ["blonde", "金黄色的（头发）"]],
+    ["生日", "金黄色的（头发）", "黑色的", "博客"],
+    "birthday = 生日 · black = 黑色的 · blog = 博客 · blonde = 金黄色的（头发）",
+  ),
+  fillQM("The painter chose ____ paint to make the ocean in her picture.", "The painter chose blue paint to make the ocean in her picture.", "blue", "“blue”= 蓝色的。The painter chose blue paint to make the ocean in her picture."),
+  chQM("“bird”是什么意思？", ["鸟", "身体", "靴子", "黑色的"], "鸟", "“bird”的意思是“鸟”。例句：A small bird is singing in the tree."),
+  chQM("哪个单词的意思是“金黄色的（头发）”？", ["birthday", "black", "blonde", "boot"], "blonde", "“blonde”的意思是“金黄色的（头发）”。例句：She has long blonde hair."),
+  matchQM(
+    [["book", "书"], ["boot", "靴子"], ["bored", "感到无聊的"], ["big", "大的"]],
+    ["靴子", "书", "大的", "感到无聊的"],
+    "book = 书 · boot = 靴子 · bored = 感到无聊的 · big = 大的",
+  ),
+  fillQM("I was ____ because the movie was long and nothing exciting happened.", "I was bored because the movie was long and nothing exciting happened.", "bored", "“bored”= 感到无聊的。I was bored because the movie was long and nothing exciting happened."),
+  fillQM("Her ____ were muddy after the walk through the forest.", "Her boots were muddy after the walk through the forest.", "boot", "“boot”= 靴子。Her boots were muddy after the walk through the forest."),
+  chQM("哪个单词的意思是“身体”？", ["boat", "bill", "body", "bored"], "body", "“body”的意思是“身体”。例句：Exercise is good for your body."),
+  matchQM(
+    [["bill", "账单"], ["bird", "鸟"], ["birthday", "生日"], ["black", "黑色的"]],
+    ["鸟", "生日", "黑色的", "账单"],
+    "bill = 账单 · bird = 鸟 · birthday = 生日 · black = 黑色的",
+  ),
+  fillQM("She rides her ____ to work every morning.", "She rides her bike to work every morning.", "bike", "“bike”= 自行车（简称）。She rides her bike to work every morning."),
+  chQM("“boat”是什么意思？", ["船；小船", "书", "感到无聊的", "身体"], "船；小船", "“boat”的意思是“船；小船”。例句：We crossed the lake by boat."),
+  chQM("“black”是什么意思？", ["黑色的", "金黄色的（头发）", "生日", "靴子"], "黑色的", "“black”的意思是“黑色的”。例句：He is wearing a black jacket."),
+  matchQM(
+    [["big", "大的"], ["bike", "自行车（简称）"], ["bill", "账单"], ["bird", "鸟"]],
+    ["鸟", "账单", "大的", "自行车（简称）"],
+    "big = 大的 · bike = 自行车（简称） · bill = 账单 · bird = 鸟",
+  ),
+  fillQM("My friend keeps a ____ about the books he reads.", "My friend keeps a blog about the books he reads.", "blog", "“blog”= 博客。My friend keeps a blog about the books he reads."),
+  chQM("“birthday”是什么意思？", ["靴子", "生日", "金黄色的（头发）", "黑色的"], "生日", "“birthday”的意思是“生日”。例句：My birthday is in May."),
+];
+
+const CEFR_A1_L7_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“boat”是什么意思？", ["船；小船", "书", "身体", "靴子"], "船；小船", "“boat”的意思是“船；小船”。例句：We crossed the lake by boat."),
+  fillQH("She wore a ____ dress to the party, as dark as coal.", "She wore a black dress to the party, as dark as coal.", "black", "“black”= 黑色的。She wore a black dress to the party, as dark as coal."),
+  chQH("选一个意思是“蓝色的”的单词完成句子：The sky is ____ today.", ["birthday", "blue", "black", "book"], "blue", "“blue”的意思是“蓝色的”。例句：The sky is blue today."),
+  fillQH("He opened a ____ at the first chapter and began to read.", "He opened a book at the first chapter and began to read.", "book", "“book”= 书。He opened a book at the first chapter and began to read."),
+  fillQH("A small ____ was singing in the tree outside my window.", "A small bird was singing in the tree outside my window.", "bird", "“bird”= 鸟。A small bird was singing in the tree outside my window."),
+  chQH("哪个单词的意思是“生日”？", ["birthday", "black", "boot", "bike"], "birthday", "“birthday”的意思是“生日”。例句：My birthday is in May."),
+  fillQH("She put on her helmet before riding her ____ to the park.", "She put on her helmet before riding her bike to the park.", "bike", "“bike”= 自行车（简称）。She put on her helmet before riding her bike to the park."),
+  chQH("哪个单词的意思是“金黄色的（头发）”？", ["body", "blonde", "bird", "bored"], "blonde", "“blonde”的意思是“金黄色的（头发）”。例句：She has long blonde hair."),
+  fillQH("The waiter brought the ____ showing how much we owed.", "The waiter brought the bill showing how much we owed.", "bill", "“bill”= 账单。The waiter brought the bill showing how much we owed."),
+  chQH("“blog”是什么意思？", ["博客", "船；小船", "蓝色的", "金黄色的（头发）"], "博客", "“blog”的意思是“博客”。例句：She writes a blog about cooking."),
+];
+
+const CEFR_A1_L7_PRON_EASY: string[] = ["bird", "black", "book", "big", "bill", "boat", "bike"];
+const CEFR_A1_L7_PRON_MEDIUM: string[] = ["birthday", "boat", "blonde", "boot", "book", "blue", "big", "bike"];
+const CEFR_A1_L7_PRON_HARD: string[] = ["boot", "body", "bored", "boat", "blue", "blog", "black", "bill", "book", "big"];
+
+const CEFR_A1_L8_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“brother”是什么意思？", ["棕色的", "建造", "建筑；大楼", "哥哥；弟弟"], "哥哥；弟弟", "“brother”的意思是“哥哥；弟弟”。例句：My brother is older than me."),
+  matchQM(
+    [["bread", "面包"], ["break", "打破；弄断；（名词）休息"], ["breakfast", "早餐"], ["bring", "带来；拿来"]],
+    ["早餐", "带来；拿来", "打破；弄断；（名词）休息", "面包"],
+    "bread = 面包 · break = 打破；弄断；（名词）休息 · breakfast = 早餐 · bring = 带来；拿来",
+  ),
+  fillQM("The wooden table is ____, the same colour as chocolate.", "The wooden table is brown, the same colour as chocolate.", "brown", "“brown”= 棕色的。The wooden table is brown, the same colour as chocolate."),
+  chQM("“building”是什么意思？", ["出生", "无聊的；令人厌烦的", "两者都", "建筑；大楼"], "建筑；大楼", "“building”的意思是“建筑；大楼”。例句：That tall building is a hospital."),
+  chQM("哪个单词的意思是“盒子；箱子”？", ["boy", "boyfriend", "box", "bread"], "box", "“box”的意思是“盒子；箱子”。例句：He put the books in a big box."),
+  matchQM(
+    [["boring", "无聊的；令人厌烦的"], ["born", "出生"], ["both", "两者都"], ["bottle", "瓶子"]],
+    ["出生", "瓶子", "两者都", "无聊的；令人厌烦的"],
+    "boring = 无聊的；令人厌烦的 · born = 出生 · both = 两者都 · bottle = 瓶子",
+  ),
+  fillQM("Please ____ your notebook to class tomorrow, so we can use it in the lesson.", "Please bring your notebook to class tomorrow, so we can use it in the lesson.", "bring", "“bring”= 带来；拿来。Please bring your notebook to class tomorrow, so we can use it in the lesson."),
+  fillQM("If you sit on the old chair, it might ____ because one leg is weak.", "If you sit on the old chair, it might break because one leg is weak.", "break", "“break”= 打破；弄断；（名词）休息。If you sit on the old chair, it might break because one leg is weak."),
+  chQM("选一个意思是“早餐”的单词完成句子：I have _____ at seven o'clock.", ["breakfast", "brother", "bring", "brown"], "breakfast", "“breakfast”的意思是“早餐”。例句：I have breakfast at seven o'clock."),
+  matchQM(
+    [["both", "两者都"], ["bottle", "瓶子"], ["box", "盒子；箱子"], ["boy", "男孩"]],
+    ["瓶子", "男孩", "盒子；箱子", "两者都"],
+    "both = 两者都 · bottle = 瓶子 · box = 盒子；箱子 · boy = 男孩",
+  ),
+  fillQM("The children ____ a snowman in the garden every winter.", "The children build a snowman in the garden every winter.", "build", "“build”= 建造。The children build a snowman in the garden every winter."),
+  chQM("选一个意思是“瓶子”的单词完成句子：She drank a whole _____ of water.", ["boy", "bottle", "box", "boyfriend"], "bottle", "“bottle”的意思是“瓶子”。例句：She drank a whole bottle of water."),
+  chQM("“born”是什么意思？", ["出生", "盒子；箱子", "瓶子", "两者都"], "出生", "“born”的意思是“出生”。例句：I was born in 1990."),
+  matchQM(
+    [["boy", "男孩"], ["boyfriend", "男朋友"], ["bread", "面包"], ["break", "打破；弄断；（名词）休息"]],
+    ["男孩", "男朋友", "打破；弄断；（名词）休息", "面包"],
+    "boy = 男孩 · boyfriend = 男朋友 · bread = 面包 · break = 打破；弄断；（名词）休息",
+  ),
+  fillQM("After dating for six months, she introduced her ____ to her parents.", "After dating for six months, she introduced her boyfriend to her parents.", "boyfriend", "“boyfriend”= 男朋友。After dating for six months, she introduced her boyfriend to her parents."),
+  chQM("“bread”是什么意思？", ["早餐", "带来；拿来", "打破；弄断；（名词）休息", "面包"], "面包", "“bread”的意思是“面包”。例句：I eat bread and eggs for breakfast."),
+];
+
+const CEFR_A1_L8_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“break”是什么意思？", ["打破；弄断；（名词）休息", "早餐", "哥哥；弟弟", "带来；拿来"], "打破；弄断；（名词）休息", "“break”的意思是“打破；弄断；（名词）休息”。例句：Be careful, don't break the glass."),
+  fillQH("Her older ____ helped her with her homework before dinner.", "Her older brother helped her with her homework before dinner.", "brother", "“brother”= 哥哥；弟弟。Her older brother helped her with her homework before dinner."),
+  chQH("选一个意思是“男朋友”的单词完成句子：Her _____ is a doctor.", ["bread", "breakfast", "boyfriend", "break"], "boyfriend", "“boyfriend”的意思是“男朋友”。例句：Her boyfriend is a doctor."),
+  fillQH("Could you ____ some fruit to the picnic for everyone to share?", "Could you bring some fruit to the picnic for everyone to share?", "bring", "“bring”= 带来；拿来。Could you bring some fruit to the picnic for everyone to share?"),
+  fillQH("My brother was ____ in 2015, the year he first came into the world.", "My brother was born in 2015, the year he first came into the world.", "born", "“born”= 出生。My brother was born in 2015, the year he first came into the world."),
+  chQH("选一个意思是“盒子；箱子”的单词完成句子：He put the books in a big _____.", ["bread", "boyfriend", "box", "boy"], "box", "“box”的意思是“盒子；箱子”。例句：He put the books in a big box."),
+  fillQH("He eats eggs and toast for ____ every morning before he goes to work.", "He eats eggs and toast for breakfast every morning before he goes to work.", "breakfast", "“breakfast”= 早餐。He eats eggs and toast for breakfast every morning before he goes to work."),
+  chQH("哪个单词的意思是“男孩”？", ["boyfriend", "break", "bread", "boy"], "boy", "“boy”的意思是“男孩”。例句：The boy is playing football."),
+  fillQH("The lecture was so ____ that several students struggled to stay awake.", "The lecture was so boring that several students struggled to stay awake.", "boring", "“boring”= 无聊的；令人厌烦的。The lecture was so boring that several students struggled to stay awake."),
+  chQH("“building”是什么意思？", ["无聊的；令人厌烦的", "两者都", "建筑；大楼", "出生"], "建筑；大楼", "“building”的意思是“建筑；大楼”。例句：That tall building is a hospital."),
+];
+
+const CEFR_A1_L8_PRON_EASY: string[] = ["bread", "boy", "breakfast", "bottle", "boyfriend", "brother", "box"];
+const CEFR_A1_L8_PRON_MEDIUM: string[] = ["boyfriend", "boring", "born", "bring", "brown", "build", "breakfast", "bottle"];
+const CEFR_A1_L8_PRON_HARD: string[] = ["boring", "boy", "box", "brown", "bottle", "born", "brother", "building", "build", "break"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -7800,12 +7909,19 @@ function applyExtractedCefrA1() {
   const l7 = CEFR_LESSONS.find((s) => s.id === "c-a1-7");
   if (l7) {
     l7.words = CEFR_A1_L7_WORDS.map(ewToWord);
-    l7.blurb = "CEFR A1 第 7 课（原站内容）：14 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l7.blurb = "CEFR A1 第 7 课（原站内容）：14 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l7.extracted = {
       practiceEasy: CEFR_A1_L7_PRACTICE,
+      practiceMedium: CEFR_A1_L7_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L7_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L7_PRON_EASY,
+      pronMedium: CEFR_A1_L7_PRON_MEDIUM,
+      pronHard: CEFR_A1_L7_PRON_HARD,
       dictationWords: ["book", "birthday", "big", "bill", "black", "body", "boat", "blog", "bike", "blonde"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -7813,12 +7929,19 @@ function applyExtractedCefrA1() {
   const l8 = CEFR_LESSONS.find((s) => s.id === "c-a1-8");
   if (l8) {
     l8.words = CEFR_A1_L8_WORDS.map(ewToWord);
-    l8.blurb = "CEFR A1 第 8 课（原站内容）：15 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l8.blurb = "CEFR A1 第 8 课（原站内容）：15 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l8.extracted = {
       practiceEasy: CEFR_A1_L8_PRACTICE,
+      practiceMedium: CEFR_A1_L8_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L8_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L8_PRON_EASY,
+      pronMedium: CEFR_A1_L8_PRON_MEDIUM,
+      pronHard: CEFR_A1_L8_PRON_HARD,
       dictationWords: ["break", "bring", "box", "both", "building", "breakfast", "bread", "boring", "boy", "brother"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
