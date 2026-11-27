@@ -1,4 +1,4 @@
-// 核对 CEFR A1 第 1、2 课的中等 / 困难练习与发音三档（2026-11-28 原站提取）：
+// 核对 CEFR A1 第 1–4 课的中等 / 困难练习与发音三档（2026-11-28 原站提取）：
 // 题量、题型分布、难度标注、选择题答案按文字可解、连线右列为配对右值的精确排列、
 // 填空答案为本课词、发音词表为本课词的子集且音标与词卡一致、XP/星数字段、无越南语字符残留。
 const path = require('path');
@@ -22,6 +22,12 @@ const EXPECTED_IPA = {
   always: '/ˈɔːlweɪz/', afraid: '/əˈfreɪd/', all: '/ɔːl/', again: '/əˈɡen/', air: '/eə/',
   advice: '/ədˈvaɪs/', also: '/ˈɔːlsəʊ/', airport: '/ˈeəpɔːt/', agree: '/əˈɡriː/',
   age: '/eɪdʒ/', ago: '/əˈɡəʊ/', after: '/ˈɑːftə/',
+  anything: '/ˈeniθɪŋ/', answer: '/ˈɑːnsə/', area: '/ˈeəriə/', apartment: '/əˈpɑːtmənt/',
+  another: '/əˈnʌðə/', anyone: '/ˈeniwʌn/', angry: '/ˈæŋɡri/', animal: '/ˈænɪml/',
+  apple: '/ˈæpl/', and: '/ænd/', April: '/ˈeɪprəl/', amazing: '/əˈmeɪzɪŋ/', any: '/ˈeni/',
+  art: '/ɑːt/', around: '/əˈraʊnd/', as: '/æz/', baby: '/ˈbeɪbi/', away: '/əˈweɪ/',
+  at: '/æt/', aunt: '/ɑːnt/', arrive: '/əˈraɪv/', autumn: '/ˈɔːtəm/', arm: '/ɑːm/',
+  ask: '/ɑːsk/', August: '/ˈɔːɡəst/', article: '/ˈɑːtɪkl/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -66,7 +72,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
@@ -107,8 +113,12 @@ async function main() {
       const pairA = (q10?.pairs ?? []).find((p) => p.left === 'a');
       if (pairA?.right !== '一个（不定冠词，用于辅音前）') errors.push(`L1 M10 pair for a is not the correct meaning: ${pairA?.right}`);
     }
+    // 发音覆盖提示（非错误，原站行为）：每课发音三档合起来只覆盖 12/13 词，各漏一词
+    const pronUnion = new Set([...(ex.pronEasy ?? []), ...(ex.pronMedium ?? []), ...(ex.pronHard ?? [])].map((w) => w.toLowerCase()));
+    const uncovered = lesson.words.map((w) => w.word).filter((w) => !pronUnion.has(w.toLowerCase()));
+    const coverageNote = uncovered.length ? ` | pron omits: ${uncovered.join(', ')}` : '';
     failures += errors.length;
-    console.log(`${id}: medium kinds ${JSON.stringify(m.kinds)} | hard kinds ${JSON.stringify(h.kinds)} | ${errors.length} errors${errors.length ? ` (${errors.slice(0, 10).join('; ')})` : ''}`);
+    console.log(`${id}: medium kinds ${JSON.stringify(m.kinds)} | hard kinds ${JSON.stringify(h.kinds)} | ${errors.length} errors${errors.length ? ` (${errors.slice(0, 10).join('; ')})` : ''}${coverageNote}`);
   }
   console.log(failures === 0 ? 'AUDIT PASS' : `AUDIT FAIL: ${failures} errors`);
   if (failures) process.exitCode = 1;

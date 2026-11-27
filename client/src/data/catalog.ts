@@ -4758,6 +4758,229 @@ const CEFR_A1_L2_PRON_EASY: string[] = ["always", "afraid", "all", "again", "air
 const CEFR_A1_L2_PRON_MEDIUM: string[] = ["airport", "agree", "again", "age", "always", "ago", "after", "air"];
 const CEFR_A1_L2_PRON_HARD: string[] = ["afraid", "airport", "air", "after", "again", "always", "advice", "agree", "also", "ago"];
 
+// CEFR A1 第 3 课中等 / 困难练习与发音三档（2026-11-28 原站提取；中等 16 题 +65 XP，困难 10 题 +80 XP 须满分；
+// 发音三档词表按原站呈现顺序，三档合起来覆盖 12/13 词——area 只在练习题中出现，不在任何发音档；
+// 困难第一遍 10/10 通过但未被网站记录，重做第二遍才记入，按惯例只收第一遍，第二遍题目不收录）
+const CEFR_A1_L3_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“any”是什么意思？", ["公寓（美式英语）", "任何人（中性，书面语也用）", "任何、一点", "任何东西；任何事"], "任何、一点", "“any”的意思是“任何；一点”。例句：Do you have any questions?"),
+  matchQM(
+    [["anyone", "任何人（中性，书面语也用）"], ["anything", "任何东西；任何事"], ["apartment", "公寓（美式英语）"], ["apple", "苹果"]],
+    ["苹果", "任何东西；任何事", "任何人（中性，书面语也用）", "公寓（美式英语）"],
+    "anyone = 任何人（中性，书面语也用） · anything = 任何东西；任何事 · apartment = 公寓（美式英语） · apple = 苹果",
+  ),
+  fillQM(
+    "A rabbit is an ____, not a plant or a machine.",
+    "A rabbit is an animal, not a plant or a machine.",
+    "animal",
+    "“animal”= 动物。A rabbit is an animal, not a plant or a machine.",
+  ),
+  chQM("“apartment”是什么意思？", ["苹果", "地区；区域；面积", "公寓（美式英语）", "四月"], "公寓（美式英语）", "“apartment”的意思是“公寓（美式英语）”。例句：They live in a small apartment."),
+  chQM("哪个单词的意思是“回答；答案”？", ["any", "answer", "anything", "anyone"], "answer", "“answer”的意思是“回答；答案”。例句：I don't know the answer."),
+  matchQM(
+    [["angry", "生气的"], ["animal", "动物"], ["another", "另一个；再一个"], ["answer", "回答；答案"]],
+    ["动物", "回答；答案", "另一个；再一个", "生气的"],
+    "angry = 生气的 · animal = 动物 · another = 另一个；再一个 · answer = 回答；答案",
+  ),
+  fillQM(
+    "Is there ____ I can do to help, or have you finished everything?",
+    "Is there anything I can do to help, or have you finished everything?",
+    "anything",
+    "“anything”= 任何东西。Is there anything I can do to help, or have you finished everything?",
+  ),
+  fillQM(
+    "She put her coat ____ her hat in the suitcase, packing both items.",
+    "She put her coat and her hat in the suitcase, packing both items.",
+    "and",
+    "“and”= 和。She put her coat and her hat in the suitcase, packing both items.",
+  ),
+  chQM("选一个意思是“苹果”的单词完成句子：I eat an _____ every day.", ["apple", "April", "area", "amazing"], "apple", "“apple”的意思是“苹果”。例句：I eat an apple every day."),
+  matchQM(
+    [["April", "四月"], ["area", "地区；区域；面积"], ["amazing", "令人惊叹的；了不起的"], ["and", "和"]],
+    ["和", "四月", "令人惊叹的；了不起的", "地区；区域；面积"],
+    "April = 四月 · area = 地区；区域；面积 · amazing = 令人惊叹的；了不起的 · and = 和",
+  ),
+  fillQM(
+    "I have finished this glass of water; could I have ____ one, please?",
+    "I have finished this glass of water; could I have another one, please?",
+    "another",
+    "“another”= 另一个。I have finished this glass of water; could I have another one, please?",
+  ),
+  chQM("哪个单词的意思是“令人惊叹的；了不起的”？", ["April", "amazing", "area", "any"], "amazing", "“amazing”的意思是“令人惊叹的；了不起的”。例句：The view from the top is amazing."),
+  chQM("“area”是什么意思？", ["地区；区域；面积", "生气的", "任何东西；任何事", "任何人（中性，书面语也用）"], "地区；区域；面积", "“area”的意思是“地区；区域；面积”。例句：This is a quiet area of the city."),
+  // 与第 2 题同一组词：原站题库重复出题，照原样保留，不去重
+  matchQM(
+    [["any", "任何、一点"], ["anyone", "任何人（中性，书面语也用）"], ["anything", "任何东西；任何事"], ["apartment", "公寓（美式英语）"]],
+    ["公寓（美式英语）", "任何、一点", "任何东西；任何事", "任何人（中性，书面语也用）"],
+    "any = 任何、一点 · anyone = 任何人（中性，书面语也用） · anything = 任何东西；任何事 · apartment = 公寓（美式英语）",
+  ),
+  // 原站题型为“按释义打词”（无句子）：题干即释义提示，sentence 照录题干（无目标词可遮），答后解析同填空题
+  {
+    q: "填入合适的单词：写出意思是“任何人（中性，书面语也用）”的英文单词。",
+    options: [],
+    answer: 0,
+    answerText: "anyone",
+    explain: "“anyone”的意思是“任何人（中性，书面语也用）”。例句：Is anyone at home?",
+    difficulty: "中等",
+    kind: "blank",
+    sentence: "写出意思是“任何人（中性，书面语也用）”的英文单词。",
+  },
+  chQM("“animal”是什么意思？", ["任何东西；任何事", "地区；区域；面积", "动物", "另一个；再一个"], "动物", "“animal”的意思是“动物”。例句：The lion is a wild animal."),
+];
+
+const CEFR_A1_L3_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“area”是什么意思？", ["和", "令人惊叹的；了不起的", "地区；区域；面积", "生气的"], "地区；区域；面积", "“area”的意思是“地区；区域；面积”。例句：This is a quiet area of the city."),
+  // 与简单练习第 16 题同一句：原站题库重复出题，照原样保留，不去重
+  fillQH(
+    "He did not know the ____, so he left the question blank on his test.",
+    "He did not know the answer, so he left the question blank on his test.",
+    "answer",
+    "“answer”= 回答。He did not know the answer, so he left the question blank on his test.",
+  ),
+  chQH("选一个意思是“任何人（中性，书面语也用）”的单词完成句子：Is _____ at home?", ["and", "anyone", "any", "anything"], "anyone", "“anyone”的意思是“任何人（中性，书面语也用）”。例句：Is anyone at home?"),
+  fillQH(
+    "If it is March now, the next month will be ____.",
+    "If it is March now, the next month will be April.",
+    "April",
+    "“April”= 四月。If it is March now, the next month will be April.",
+  ),
+  fillQH(
+    "The mountain view was so ____ that everyone stopped to take photographs.",
+    "The mountain view was so amazing that everyone stopped to take photographs.",
+    "amazing",
+    "“amazing”= 令人惊叹的。The mountain view was so amazing that everyone stopped to take photographs.",
+  ),
+  chQH("选一个意思是“动物”的单词完成句子：The lion is a wild _____.", ["April", "any", "amazing", "animal"], "animal", "“animal”的意思是“动物”。例句：The lion is a wild animal."),
+  // 与中等第 7 题同一句：原站题库重复出题，照原样保留，不去重
+  fillQH(
+    "Is there ____ I can do to help, or have you finished everything?",
+    "Is there anything I can do to help, or have you finished everything?",
+    "anything",
+    "“anything”= 任何东西。Is there anything I can do to help, or have you finished everything?",
+  ),
+  chQH("哪个单词的意思是“生气的”？", ["area", "and", "angry", "amazing"], "angry", "“angry”的意思是“生气的；愤怒的”。例句：My mother was angry with me."),
+  fillQH(
+    "We have no bread left; is there ____ in the cupboard?",
+    "We have no bread left; is there any in the cupboard?",
+    "any",
+    "“any”= 任何。We have no bread left; is there any in the cupboard?",
+  ),
+  chQH("“apple”是什么意思？", ["四月", "生气的", "苹果", "地区；区域；面积"], "苹果", "“apple”的意思是“苹果”。例句：I eat an apple every day."),
+];
+
+const CEFR_A1_L3_PRON_EASY: string[] = ["another", "and", "anyone", "April", "answer", "amazing", "animal"];
+const CEFR_A1_L3_PRON_MEDIUM: string[] = ["angry", "any", "anything", "apartment", "and", "apple", "answer", "another"];
+const CEFR_A1_L3_PRON_HARD: string[] = ["apartment", "answer", "amazing", "anything", "apple", "any", "April", "anyone", "animal", "angry"];
+
+// CEFR A1 第 4 课中等 / 困难练习与发音三档（2026-11-28 原站提取；中等 16 题 +65 XP，困难 10 题 +80 XP 须满分；
+// 发音三档词表按原站呈现顺序，三档合起来覆盖 12/13 词——autumn 只在练习题中出现，不在任何发音档）
+const CEFR_A1_L4_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“art”是什么意思？", ["问；请求；要求", "艺术；美术", "文章；报道", "如；作为"], "艺术；美术", "“art”的意思是“艺术；美术”。例句：She loves modern art."),
+  matchQM(
+    [["aunt", "姑姑；阿姨；伯母；婶婶"], ["autumn", "秋天"], ["away", "离开；远离；不在"], ["baby", "婴儿"]],
+    ["婴儿", "秋天", "离开；远离；不在", "姑姑；阿姨；伯母；婶婶"],
+    "aunt = 姑姑；阿姨；伯母；婶婶 · autumn = 秋天 · away = 离开；远离；不在 · baby = 婴儿",
+  ),
+  fillQM(
+    "We should leave now if we want to ____ at the station before the train departs.",
+    "We should leave now if we want to arrive at the station before the train departs.",
+    "arrive",
+    "“arrive”= 到达。We should leave now if we want to arrive at the station before the train departs.",
+  ),
+  chQM("“article”是什么意思？", ["在（某处）；在（某时）", "如；作为", "文章；报道", "问；请求；要求"], "文章；报道", "“article”的意思是“文章；报道”。例句：I read an interesting article today."),
+  chQM("哪个单词的意思是“如；作为”？", ["August", "as", "at", "ask"], "as", "“as”的意思是“如；作为”。例句：She works as a nurse."),
+  matchQM(
+    [["arm", "手臂"], ["around", "在……周围；大约"], ["arrive", "到达"], ["art", "艺术；美术"]],
+    ["到达", "手臂", "艺术；美术", "在……周围；大约"],
+    "arm = 手臂 · around = 在……周围；大约 · arrive = 到达 · art = 艺术；美术",
+  ),
+  fillQM(
+    "The train leaves ____ eight o'clock, so please be there earlier.",
+    "The train leaves at eight o'clock, so please be there earlier.",
+    "at",
+    "“at”= 在（某处）；在（某时）。The train leaves at eight o'clock, so please be there earlier.",
+  ),
+  fillQM(
+    "Farmers often gather their crops in ____, as the weather starts to cool.",
+    "Farmers often gather their crops in autumn, as the weather starts to cool.",
+    "autumn",
+    "“autumn”= 秋天。Farmers often gather their crops in autumn, as the weather starts to cool.",
+  ),
+  chQM("选一个意思是“婴儿”的单词完成句子：The _____ is sleeping.", ["around", "arm", "arrive", "baby"], "baby", "“baby”的意思是“婴儿”。例句：The baby is sleeping."),
+  matchQM(
+    [["around", "在……周围；大约"], ["arrive", "到达"], ["art", "艺术；美术"], ["article", "文章；报道"]],
+    ["文章；报道", "在……周围；大约", "到达", "艺术；美术"],
+    "around = 在……周围；大约 · arrive = 到达 · art = 艺术；美术 · article = 文章；报道",
+  ),
+  fillQM(
+    "My parents are on holiday, so they are ____ from home this week.",
+    "My parents are on holiday, so they are away from home this week.",
+    "away",
+    "“away”= 离开；远离；不在。My parents are on holiday, so they are away from home this week.",
+  ),
+  chQM("哪个单词的意思是“八月”？", ["autumn", "August", "arm", "around"], "August", "“August”的意思是“八月”。例句：My birthday is in August."),
+  chQM("“ask”是什么意思？", ["问；请求；要求", "在（某处）；在（某时）", "文章；报道", "如；作为"], "问；请求；要求", "“ask”的意思是“问；请求；要求”。例句：Can I ask you a question?"),
+  matchQM(
+    [["art", "艺术；美术"], ["article", "文章；报道"], ["as", "如；作为"], ["ask", "问；请求；要求"]],
+    ["问；请求；要求", "艺术；美术", "如；作为", "文章；报道"],
+    "art = 艺术；美术 · article = 文章；报道 · as = 如；作为 · ask = 问；请求；要求",
+  ),
+  fillQM(
+    "My mother's sister is my ____, and we visit her every Sunday.",
+    "My mother's sister is my aunt, and we visit her every Sunday.",
+    "aunt",
+    "“aunt”= 姑姑；阿姨；伯母；婶婶。My mother's sister is my aunt, and we visit her every Sunday.",
+  ),
+  chQM("“arrive”是什么意思？", ["艺术；美术", "如；作为", "到达", "文章；报道"], "到达", "“arrive”的意思是“到达”。例句：We arrived at the station early."),
+];
+
+const CEFR_A1_L4_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“autumn”是什么意思？", ["离开；远离；不在", "秋天", "婴儿", "手臂"], "秋天", "“autumn”的意思是“秋天”。例句：The leaves fall in autumn."),
+  // 原站题型为“按释义打词”（无句子）：题干即释义提示，sentence 照录题干（无目标词可遮），答后解析同填空题
+  {
+    q: "填入合适的单词：写出意思是“如；作为”的英文单词。",
+    options: [],
+    answer: 0,
+    answerText: "as",
+    explain: "“as”的意思是“如；作为”。例句：She works as a nurse.",
+    difficulty: "困难",
+    kind: "blank",
+    sentence: "写出意思是“如；作为”的英文单词。",
+  },
+  chQH("选一个意思是“艺术；美术”的单词完成句子：She loves modern _____.", ["autumn", "around", "art", "August"], "art", "“art”的意思是“艺术；美术”。例句：She loves modern art."),
+  fillQH(
+    "The children stood ____ the table in a circle to watch the experiment.",
+    "The children stood around the table in a circle to watch the experiment.",
+    "around",
+    "“around”= 在……周围。The children stood around the table in a circle to watch the experiment.",
+  ),
+  // 与简单练习第 8 题同一句：原站题库重复出题，照原样保留，不去重
+  fillQH(
+    "The student raised her hand to ____ for an explanation of the difficult word.",
+    "The student raised her hand to ask for an explanation of the difficult word.",
+    "ask",
+    "“ask”= 问。The student raised her hand to ask for an explanation of the difficult word.",
+  ),
+  chQH("选一个意思是“离开；远离；不在”的单词完成句子：Please go ______. I am busy.", ["away", "ask", "at", "as"], "away", "“away”的意思是“离开；远离；不在”。例句：Please go away, I am busy."),
+  fillQH(
+    "My ____ is my father's sister, and she sends me a birthday present each year.",
+    "My aunt is my father's sister, and she sends me a birthday present each year.",
+    "aunt",
+    "“aunt”= 姑姑；阿姨；伯母；婶婶。My aunt is my father's sister, and she sends me a birthday present each year.",
+  ),
+  chQH("哪个单词的意思是“文章；报道”？", ["at", "arm", "arrive", "article"], "article", "“article”的意思是“文章；报道”。例句：I read an interesting article today."),
+  fillQH(
+    "He fell off his bike and broke his ____, so he cannot write with that hand now.",
+    "He fell off his bike and broke his arm, so he cannot write with that hand now.",
+    "arm",
+    "“arm”= 手臂。He fell off his bike and broke his arm, so he cannot write with that hand now.",
+  ),
+  chQH("“August”是什么意思？", ["秋天", "离开；远离；不在", "八月", "姑姑；阿姨；伯母；婶婶"], "八月", "“August”的意思是“八月”。例句：My birthday is in August."),
+];
+
+const CEFR_A1_L4_PRON_EASY: string[] = ["aunt", "August", "away", "as", "art", "baby", "around"];
+const CEFR_A1_L4_PRON_MEDIUM: string[] = ["ask", "at", "away", "article", "arm", "as", "arrive", "art"];
+const CEFR_A1_L4_PRON_HARD: string[] = ["art", "aunt", "arrive", "as", "ask", "at", "August", "around", "arm", "baby"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -7388,12 +7611,19 @@ function applyExtractedCefrA1() {
   const l3 = CEFR_LESSONS.find((s) => s.id === "c-a1-3");
   if (l3) {
     l3.words = CEFR_A1_L3_WORDS.map(ewToWord);
-    l3.blurb = "CEFR A1 第 3 课（原站内容）：13 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l3.blurb = "CEFR A1 第 3 课（原站内容）：13 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l3.extracted = {
       practiceEasy: CEFR_A1_L3_PRACTICE,
+      practiceMedium: CEFR_A1_L3_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L3_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L3_PRON_EASY,
+      pronMedium: CEFR_A1_L3_PRON_MEDIUM,
+      pronHard: CEFR_A1_L3_PRON_HARD,
       dictationWords: ["anyone", "apartment", "amazing", "area", "anything", "animal", "answer", "angry", "any", "and"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -7401,12 +7631,19 @@ function applyExtractedCefrA1() {
   const l4 = CEFR_LESSONS.find((s) => s.id === "c-a1-4");
   if (l4) {
     l4.words = CEFR_A1_L4_WORDS.map(ewToWord);
-    l4.blurb = "CEFR A1 第 4 课（原站内容）：13 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l4.blurb = "CEFR A1 第 4 课（原站内容）：13 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l4.extracted = {
       practiceEasy: CEFR_A1_L4_PRACTICE,
+      practiceMedium: CEFR_A1_L4_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L4_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L4_PRON_EASY,
+      pronMedium: CEFR_A1_L4_PRON_MEDIUM,
+      pronHard: CEFR_A1_L4_PRON_HARD,
       dictationWords: ["ask", "baby", "art", "arm", "August", "aunt", "at", "article", "away", "arrive"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -8056,6 +8293,107 @@ if (a2l2) {
   a2l2.extracted = {
     practiceEasy: CEFR_A2_L2_PRACTICE,
     dictationWords: ["allow", "alone", "along", "ah", "all right", "against", "almost", "advertise", "alive", "advertisement"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L3_PRACTICE: QuizQuestion[] = [
+  tfQ("“alternative”的意思是“替代选择；其他办法”，对还是错？", "对", "“alternative”的意思是“替代选择；其他办法”。"),
+  chQ("哪个单词的意思是“脚踝；踝关节”？", ["ankle", "anybody", "anyway", "any more"], "ankle", "“ankle”的意思是“脚踝；踝关节”。例句：I hurt my ankle while running."),
+  matchQ(
+    [["appear", "出现；似乎"], ["already", "已经"], ["alternative", "替代选择；其他办法"], ["although", "虽然；尽管"]],
+    ["出现；似乎", "虽然；尽管", "已经", "替代选择；其他办法"],
+    "appear = 出现；似乎 · already = 已经 · alternative = 替代选择；其他办法 · although = 虽然；尽管",
+  ),
+  chQ("“app”是什么意思？", ["已经", "替代选择；其他办法", "出现；似乎", "手机应用；应用程序"], "手机应用；应用程序", "“app”的意思是“手机应用；应用程序”。例句：I downloaded a new weather app."),
+  tfQ("“any more”的意思是“任何地方；某处”，对还是错？", "错", "“any more”的意思是“再；不再（用于否定句）”。“任何地方；某处”是“anywhere”的意思。"),
+  chQ("选一个意思是“虽然；尽管”的单词完成句子：_____ it was raining, we went out.", ["amount", "although", "ancient", "among"], "although", "“although”的意思是“虽然；尽管”。例句：Although it was raining, we went out."),
+  chQ("“anywhere”是什么意思？", ["手机应用；应用程序", "已经", "出现；似乎", "任何地方；某处"], "任何地方；某处", "“anywhere”的意思是“任何地方；某处”。例句：I cannot find my glasses anywhere."),
+  fillQ(
+    "The museum displays ___ coins made two thousand years ago.",
+    "The museum displays ancient coins made two thousand years ago.",
+    "ancient",
+    "“ancient” = 古代的；古老的。The museum displays ancient coins made two thousand years ago.",
+  ),
+  tfQ("“amount”的意思是“数量；数额”，对还是错？", "对", "“amount”的意思是“数量；数额”。"),
+  chQ("“anyway”是什么意思？", ["任何地方；某处", "手机应用；应用程序", "反正；无论如何", "出现；似乎"], "反正；无论如何", "“anyway”的意思是“反正；无论如何”。例句：It was raining, but we went anyway."),
+  matchQ(
+    [["anybody", "任何人；有人"], ["anyway", "反正；无论如何"], ["anywhere", "任何地方；某处"], ["app", "手机应用；应用程序"]],
+    ["手机应用；应用程序", "任何地方；某处", "任何人；有人", "反正；无论如何"],
+    "anybody = 任何人；有人 · anyway = 反正；无论如何 · anywhere = 任何地方；某处 · app = 手机应用；应用程序",
+  ),
+  chQ("选一个意思是“在……之中”的单词完成句子：He was sitting _____ his friends.", ["ancient", "among", "amount", "ankle"], "among", "“among”的意思是“在……之中”。例句：He was sitting among his friends."),
+  tfQ("“already”的意思是“在……之中”，对还是错？", "错", "“already”的意思是“已经”。“在……之中”是“among”的意思。"),
+  chQ("哪个单词的意思是“替代选择；其他办法”？", ["although", "among", "alternative", "amount"], "alternative", "“alternative”的意思是“替代选择；其他办法”。例句：Tea is a good alternative to coffee."),
+  chQ("选一个意思是“脚踝；踝关节”的单词完成句子：I hurt my _____ while running.", ["anybody", "any more", "anyway", "ankle"], "ankle", "“ankle”的意思是“脚踝；踝关节”。例句：I hurt my ankle while running."),
+  fillQ(
+    "Dark clouds began to ___ above the mountains.",
+    "Dark clouds began to appear above the mountains.",
+    "appear",
+    "“appear” = 出现；似乎。Dark clouds began to appear above the mountains.",
+  ),
+];
+
+const CEFR_A2_L4_PRACTICE: QuizQuestion[] = [
+  tfQ("“argument”的意思是“争论；论点”，对还是错？", "对", "“argument”的意思是“争论；论点”。"),
+  chQ("哪个单词的意思是“军队；陆军”？", ["asleep", "arrange", "army", "arrangement"], "army", "“army”的意思是“军队；陆军”。例句：Her brother is in the army."),
+  matchQ(
+    [["architecture", "建筑学；建筑风格"], ["argue", "争论；论证"], ["argument", "争论；论点"], ["army", "军队；陆军"]],
+    ["建筑学；建筑风格", "争论；论点", "军队；陆军", "争论；论证"],
+    "architecture = 建筑学；建筑风格 · argue = 争论；论证 · argument = 争论；论点 · army = 军队；陆军",
+  ),
+  chQ("“asleep”是什么意思？", ["睡着的", "助理；助手", "袭击；（疾病）发作", "运动员"], "睡着的", "“asleep”的意思是“睡着的”。例句：The baby is asleep upstairs."),
+  tfQ("“athlete”的意思是“运动员”，对还是错？", "对", "“athlete”的意思是“运动员”。"),
+  chQ("哪个单词的意思是“安排；整理”？", ["assistant", "asleep", "arrangement", "arrange"], "arrange", "“arrange”的意思是“安排；整理”。例句：I arranged a meeting with my teacher."),
+  chQ("“argue”是什么意思？", ["争论；论点", "安排；整理", "争论；论证", "军队；陆军"], "争论；论证", "“argue”的意思是“争论；论证”。例句：They often argue about money."),
+  fillQ(
+    "You should not judge a person only by their ___.",
+    "You should not judge a person only by their appearance.",
+    "appearance",
+    "“appearance” = 外貌；出现。You should not judge a person only by their appearance.",
+  ),
+  tfQ("“attack”的意思是“建筑师”，对还是错？", "错", "“attack”的意思是“袭击；（疾病）发作”。“建筑师”是“architect”的意思。"),
+  chQ("“apply”是什么意思？", ["申请；适用", "建筑师", "建筑学；建筑风格", "争论；论证"], "申请；适用", "“apply”的意思是“申请；适用”。例句：She applied for a job at the bank."),
+  matchQ(
+    [["arrangement", "安排；布置；约定"], ["asleep", "睡着的"], ["assistant", "助理；助手"], ["athlete", "运动员"]],
+    ["助理；助手", "运动员", "睡着的", "安排；布置；约定"],
+    "arrangement = 安排；布置；约定 · asleep = 睡着的 · assistant = 助理；助手 · athlete = 运动员",
+  ),
+  chQ("选一个意思是“助理；助手”的单词完成句子：The shop _____ helped me choose a shirt.", ["assistant", "athlete", "appearance", "attack"], "assistant", "“assistant”的意思是“助理；助手”。例句：The shop assistant helped me choose a shirt."),
+  tfQ("“architect”的意思是“建筑师”，对还是错？", "对", "“architect”的意思是“建筑师”。"),
+  chQ("哪个单词的意思是“争论；论点”？", ["arrange", "argument", "arrangement", "army"], "argument", "“argument”的意思是“争论；论点”。例句：We had an argument about the bill."),
+  chQ("选一个意思是“军队；陆军”的单词完成句子：Her brother is in the _____.", ["army", "arrange", "arrangement", "asleep"], "army", "“army”的意思是“军队；陆军”。例句：Her brother is in the army."),
+  fillQ(
+    "She studied ___ because she wanted to design buildings.",
+    "She studied architecture because she wanted to design buildings.",
+    "architecture",
+    "“architecture” = 建筑学；建筑风格。She studied architecture because she wanted to design buildings.",
+  ),
+];
+
+// CEFR 词汇 A2 第 3–4 课：简单练习与听写已按原站提取（2026-11-28）；词卡顺序原站每次进入重排，站内按词库顺序存储。
+// 第 4 课简报清单曾误列 14 词（含 attend），原站第 4 课实为 13 词、路线图亦标 13 词，attend 属第 5 课（本地词库本来就把它放在第 5 课，无需改动）。
+const a2l3 = CEFR_LESSONS.find((s) => s.id === "c-a2-3");
+if (a2l3) {
+  a2l3.blurb = "CEFR A2 第 3 课（原站内容）：13 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l3.extracted = {
+    practiceEasy: CEFR_A2_L3_PRACTICE,
+    dictationWords: ["among", "app", "although", "any more", "anywhere", "ancient", "anyway", "alternative", "anybody", "amount"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+const a2l4 = CEFR_LESSONS.find((s) => s.id === "c-a2-4");
+if (a2l4) {
+  a2l4.blurb = "CEFR A2 第 4 课（原站内容）：13 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l4.extracted = {
+    practiceEasy: CEFR_A2_L4_PRACTICE,
+    dictationWords: ["attack", "asleep", "architecture", "argue", "assistant", "apply", "architect", "arrange", "arrangement", "appearance"],
     cardsXp: 35,
     practiceXp: 50,
     dictationXp: 50,

@@ -33,36 +33,36 @@ export const A2_SECOND_LESSON: OriginalA2Word[] = [
   ["alone", "/əˈləʊn/", "形容词", "独自的；独自地", "可作形容词或副词，通常放在动词后面", "She lives alone in a small flat.", "I do not like eating alone."],
   ["along", "/əˈlɒŋ/", "介词", "沿着", "介词，表示沿着某物的长度方向移动", "We walked along the river.", "There are shops along this street."],
 ];
-// 第 3 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 3 课：2026-11-28 原站逐张核对——词集一致；ancient、anybody、anyway、anywhere 音标无重音符（词库有，照原站改）；any more 音标原站为 /eni ˈmɔː/（词库为 /ˈeni mɔː/，重音位置照原站改）。
 export const A2_THIRD_LESSON: OriginalA2Word[] = [
   ["already", "/ɔːlˈredi/", "副词", "已经", "副词，常放在句中，多用于完成时", "I have already eaten lunch.", "The film had already started when we arrived."],
   ["alternative", "/ɔːlˈtɜːnətɪv/", "名词", "替代选择；其他办法", "可数名词；an alternative to something = 某物的替代品", "Tea is a good alternative to coffee.", "We had no alternative but to wait."],
   ["although", "/ɔːlˈðəʊ/", "连词", "虽然；尽管", "连词，连接意思相对的两个分句；语气较正式", "Although it was raining, we went out.", "She passed the exam although she was ill."],
   ["among", "/əˈmʌŋ/", "介词", "在……之中", "介词，通常用于三个或更多的人或物；两者之间常用 between", "He was sitting among his friends.", "The house stands among tall trees."],
   ["amount", "/əˈmaʊnt/", "名词", "数量；数额", "可数名词，常与不可数名词连用：an amount of water", "A large amount of money was spent.", "Add a small amount of salt."],
-  ["ancient", "/ˈeɪnʃənt/", "形容词", "古代的；古老的", "形容久远年代的文明或建筑", "We visited an ancient temple.", "Ancient Egypt had great builders."],
+  ["ancient", "/eɪnʃənt/", "形容词", "古代的；古老的", "形容久远年代的文明或建筑", "We visited an ancient temple.", "Ancient Egypt had great builders."],
   ["ankle", "/ˈæŋkl/", "名词", "脚踝；踝关节", "可数名词，人体部位", "I hurt my ankle while running.", "She wears a silver chain around her ankle."],
-  ["any more", "/ˈeni mɔː/", "副词", "再；不再（用于否定句）", "常放在否定句末；也写作 anymore", "I do not live there any more.", "He does not play football any more."],
-  ["anybody", "/ˈenibɒdi/", "代词", "任何人；有人", "常用于疑问句和否定句，口语常见", "Did anybody call me?", "There was not anybody in the room."],
-  ["anyway", "/ˈeniweɪ/", "副词", "反正；无论如何", "转折或转换话题时常放在句首或句末", "It was raining, but we went anyway.", "Anyway, let's talk about something else."],
-  ["anywhere", "/ˈeniweə/", "副词", "任何地方；某处", "常用于疑问句和否定句", "I cannot find my glasses anywhere.", "Did you go anywhere last weekend?"],
+  ["any more", "/eni ˈmɔː/", "副词", "再；不再（用于否定句）", "常放在否定句末；也写作 anymore", "I do not live there any more.", "He does not play football any more."],
+  ["anybody", "/enibɒdi/", "代词", "任何人；有人", "常用于疑问句和否定句，口语常见", "Did anybody call me?", "There was not anybody in the room."],
+  ["anyway", "/eniwei/", "副词", "反正；无论如何", "转折或转换话题时常放在句首或句末", "It was raining, but we went anyway.", "Anyway, let's talk about something else."],
+  ["anywhere", "/eniweə/", "副词", "任何地方；某处", "常用于疑问句和否定句", "I cannot find my glasses anywhere.", "Did you go anywhere last weekend?"],
   ["app", "/æp/", "名词", "手机应用；应用程序", "可数名词，application 的简称", "I downloaded a new weather app.", "This app helps me learn new words."],
   ["appear", "/əˈpɪə/", "动词", "出现；似乎", "与 disappear（消失）相反", "A man appeared at the door.", "She appears to be tired."],
 ];
-// 第 4 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 4 课：2026-11-28 原站逐张核对——词集一致（13 词；简报清单曾误列 attend，实属第 5 课）；architect、architecture、argue、argument、army、athlete 音标无重音符（词库有，照原站改）。
 export const A2_FOURTH_LESSON: OriginalA2Word[] = [
   ["appearance", "/əˈpɪərəns/", "名词", "外貌；出现", "名词，常用于谈论外表", "He cares a lot about his appearance.", "Her appearance on stage surprised everyone."],
   ["apply", "/əˈplaɪ/", "动词", "申请；适用", "apply for a job = 申请工作；apply to a school = 申请学校", "She applied for a job at the bank.", "This rule applies to everyone."],
-  ["architect", "/ˈɑːkɪtekt/", "名词", "建筑师", "指设计建筑物的人", "The architect designed a glass building.", "My cousin trained as an architect."],
-  ["architecture", "/ˈɑːkɪtektʃə/", "名词", "建筑学；建筑风格", "不可数名词，指建筑学科或建筑风格", "I love the architecture of this old town.", "She studies architecture at university."],
-  ["argue", "/ˈɑːɡjuː/", "动词", "争论；论证", "argue with somebody about something = 与某人争论某事", "They often argue about money.", "He argued that the plan was too expensive."],
-  ["argument", "/ˈɑːɡjumənt/", "名词", "争论；论点", "可数名词；have an argument with somebody = 与某人争吵", "We had an argument about the bill.", "His argument did not convince me."],
-  ["army", "/ˈɑːmi/", "名词", "军队；陆军", "可数名词；join the army = 参军", "Her brother is in the army.", "The army helped after the flood."],
+  ["architect", "/ɑːkɪtekt/", "名词", "建筑师", "指设计建筑物的人", "The architect designed a glass building.", "My cousin trained as an architect."],
+  ["architecture", "/ɑːkɪtektʃə/", "名词", "建筑学；建筑风格", "不可数名词，指建筑学科或建筑风格", "I love the architecture of this old town.", "She studies architecture at university."],
+  ["argue", "/ɑːɡjuː/", "动词", "争论；论证", "argue with somebody about something = 与某人争论某事", "They often argue about money.", "He argued that the plan was too expensive."],
+  ["argument", "/ɑːɡjumənt/", "名词", "争论；论点", "可数名词；have an argument with somebody = 与某人争吵", "We had an argument about the bill.", "His argument did not convince me."],
+  ["army", "/ɑːmi/", "名词", "军队；陆军", "可数名词；join the army = 参军", "Her brother is in the army.", "The army helped after the flood."],
   ["arrange", "/əˈreɪndʒ/", "动词", "安排；整理", "arrange a meeting = 安排会议；arrange flowers = 插花", "I arranged a meeting with my teacher.", "She arranged the books by colour."],
   ["arrangement", "/əˈreɪndʒmənt/", "名词", "安排；布置；约定", "可数名词；make arrangements for something = 为某事作安排", "We made arrangements for the trip.", "The seating arrangement was changed."],
   ["asleep", "/əˈsliːp/", "形容词", "睡着的", "通常放在动词后；fall asleep = 入睡", "The baby is asleep upstairs.", "I fell asleep during the film."],
   ["assistant", "/əˈsɪstənt/", "名词", "助理；助手", "指协助工作的人；shop assistant = 店员", "The shop assistant helped me choose a shirt.", "She works as an assistant in a law office."],
-  ["athlete", "/ˈæθliːt/", "名词", "运动员", "参加体育比赛的人", "The athlete won two gold medals.", "Athletes train every day."],
+  ["athlete", "/æθliːt/", "名词", "运动员", "参加体育比赛的人", "The athlete won two gold medals.", "Athletes train every day."],
   ["attack", "/əˈtæk/", "名词", "袭击；（疾病）发作", "可数名词；a heart attack = 心脏病发作", "The attack happened at night.", "He had a heart attack last year."],
 ];
 // 第 5 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
