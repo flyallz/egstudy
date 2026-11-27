@@ -1,0 +1,807 @@
+{
+  "source": "https://www.forumflashstudy.com/roadmap/tu-vung/personal-finance",
+  "checkedAt": "2026-11-26",
+  "method": "Chrome 登录态下主题全部词卡页，逐张核对第 1–10 张正面；第 1 课 10 张；学习模式卡片顺序打乱，改由“Toàn bộ thẻ”卡片库第 1–10 张按主题顺序逐张翻面核对",
+  "cards": [
+    [
+      "personal finance",
+      "/pɜːsənl ˈfaɪnæns/"
+    ],
+    [
+      "household budget",
+      "/haʊshəʊld ˈbʌdʒɪt/"
+    ],
+    [
+      "income",
+      "/ɪnkʌm/"
+    ],
+    [
+      "take-home pay",
+      "/teɪk həʊm peɪ/"
+    ],
+    [
+      "net pay",
+      "/net peɪ/"
+    ],
+    [
+      "savings",
+      "/seɪvɪŋz/"
+    ],
+    [
+      "savings account",
+      "/seɪvɪŋz əˈkaʊnt/"
+    ],
+    [
+      "current account",
+      "/kʌrənt əˈkaʊnt/"
+    ],
+    [
+      "joint account",
+      "/dʒɔɪnt əˈkaʊnt/"
+    ],
+    [
+      "overdraft",
+      "/əʊvədrɑːft/"
+    ],
+    [
+      "overdraft fee",
+      "/ˌəʊvədrɑːft ˈfiː/"
+    ],
+    [
+      "direct debit",
+      "/daɪˈrekt ˈdebɪt/"
+    ],
+    [
+      "standing order",
+      "/stændɪŋ ˈɔːdə/"
+    ],
+    [
+      "bank transfer",
+      "/bæŋk ˈtrænsfɜː/"
+    ],
+    [
+      "cash withdrawal",
+      "/kæʃ wɪðˈdrɔːəl/"
+    ],
+    [
+      "cash machine",
+      "/kæʃ məʃiːn/"
+    ],
+    [
+      "debit card",
+      "/debɪt kɑːd/"
+    ],
+    [
+      "credit card",
+      "/kredɪt kɑːd/"
+    ],
+    [
+      "credit limit",
+      "/kredɪt lɪmɪt/"
+    ],
+    [
+      "credit score",
+      "/kredɪt skɔː/"
+    ],
+    [
+      "credit history",
+      "/kredɪt hɪstrɪ/"
+    ],
+    [
+      "personal loan",
+      "/pɜːsənl ˈləʊn/"
+    ],
+    [
+      "payday loan",
+      "/peɪdeɪ ˈləʊn/"
+    ],
+    [
+      "loan shark",
+      "/ləʊn ʃɑːk/"
+    ],
+    [
+      "instalment",
+      "/ɪnstɔːlmənt/"
+    ],
+    [
+      "repayment plan",
+      "/riː.peɪmənt ˈplæn/"
+    ],
+    [
+      "household debt",
+      "/haʊshəʊld ˈdet/"
+    ],
+    [
+      "compound interest",
+      "/kɒmpaʊnd ˈɪntrəst/"
+    ],
+    [
+      "missed payment",
+      "/mɪst ˈpeɪmənt/"
+    ],
+    [
+      "default",
+      "/dɪfɔːlt/"
+    ],
+    [
+      "budgeting",
+      "/bʌdʒɪtɪŋ/"
+    ],
+    [
+      "expenditure",
+      "/ɪkˈspendɪtʃə/"
+    ],
+    [
+      "outgoings",
+      "/aʊtɡəʊɪŋz/"
+    ],
+    [
+      "essential spending",
+      "/ɪsenʃəl ˈspendɪŋ/"
+    ],
+    [
+      "discretionary spending",
+      "/dɪskreʃənri ˈspendɪŋ/"
+    ],
+    [
+      "living costs",
+      "/lɪvɪŋ ˈkɒsts/"
+    ],
+    [
+      "phone bill",
+      "/fəʊn bɪl/"
+    ],
+    [
+      "receipt",
+      "/rɪˈsiːt/"
+    ],
+    [
+      "discount",
+      "/dɪskaʊnt/"
+    ],
+    [
+      "bargain",
+      "/bɑː.ɡɪn/"
+    ],
+    [
+      "voucher",
+      "/vaʊtʃə/"
+    ],
+    [
+      "cashback",
+      "/kæʃbæk/"
+    ],
+    [
+      "loyalty card",
+      "/lɔɪəlti kɑːd/"
+    ],
+    [
+      "store card",
+      "/stɔː kɑːd/"
+    ],
+    [
+      "hire purchase",
+      "/haɪə ˈpɜːtʃəs/"
+    ],
+    [
+      "buy-now-pay-later",
+      "/baɪ naʊ peɪ ˈleɪtə/"
+    ],
+    [
+      "home insurance",
+      "/həʊm ɪnˈʃʊərəns/"
+    ],
+    [
+      "life insurance",
+      "/laɪf ɪnʃʊərəns/"
+    ],
+    [
+      "insurance premium",
+      "/ɪnʃʊərəns ˈpriːmiəm/"
+    ],
+    [
+      "policy excess",
+      "/pɒləsi ɪkˈses/"
+    ],
+    [
+      "insurance claim",
+      "/ɪnʃʊərəns kleɪm/"
+    ],
+    [
+      "pension pot",
+      "/penʃn pɒt/"
+    ],
+    [
+      "workplace pension",
+      "/ˌwɜːkpleɪs ˈpenʃn/"
+    ],
+    [
+      "stocks and shares",
+      "/stɒks ənd ˈʃeəz/"
+    ],
+    [
+      "index fund",
+      "/ˌɪndeks ˈfʌnd/"
+    ],
+    [
+      "credit union",
+      "/ˌkredɪt ˈjuːniən/"
+    ],
+    [
+      "building society",
+      "/bɪldɪŋ səˌsaɪəti/"
+    ],
+    [
+      "financial adviser",
+      "/faɪˌnænʃl ədˈvaɪzə/"
+    ],
+    [
+      "financial literacy",
+      "/faɪˌnænʃl ˈlɪtərəsi/"
+    ],
+    [
+      "money management",
+      "/ˌmʌni ˈmænɪdʒmənt/"
+    ],
+    [
+      "financial planning",
+      "/faɪˌnænʃl ˈplænɪŋ/"
+    ],
+    [
+      "emergency fund",
+      "/ɪˌmɜːdʒənsi ˈfʌnd/"
+    ],
+    [
+      "windfall",
+      "/wɪndfɔːl/"
+    ],
+    [
+      "scam",
+      "/skæm/"
+    ],
+    [
+      "card fraud",
+      "/kɑːd frɔːd/"
+    ],
+    [
+      "save",
+      "/seɪv/"
+    ],
+    [
+      "spend",
+      "/spend/"
+    ],
+    [
+      "budget",
+      "/bʌdʒɪt/"
+    ],
+    [
+      "owe",
+      "/əʊ/"
+    ],
+    [
+      "afford",
+      "/əˈfɔːd/"
+    ],
+    [
+      "overspend",
+      "/ˌəʊvəˈspend/"
+    ],
+    [
+      "insure",
+      "/ɪnˈʃʊə/"
+    ],
+    [
+      "splurge",
+      "/splɜːdʒ/"
+    ],
+    [
+      "scrimp",
+      "/skrɪmp/"
+    ],
+    [
+      "refinance",
+      "/ˌriːˈfaɪnæns/"
+    ],
+    [
+      "defer",
+      "/dɪˈfɜː/"
+    ],
+    [
+      "gamble",
+      "/ɡæmbl/"
+    ],
+    [
+      "thrifty",
+      "/θrɪfti/"
+    ],
+    [
+      "frugal",
+      "/fruːɡl/"
+    ],
+    [
+      "extravagant",
+      "/ɪkˈstrævəɡənt/"
+    ],
+    [
+      "broke",
+      "/brəʊk/"
+    ],
+    [
+      "solvent",
+      "/sɒlvənt/"
+    ],
+    [
+      "debt-free",
+      "/det ˈfriː/"
+    ],
+    [
+      "interest-free",
+      "/ˌɪntrəst ˈfriː/"
+    ],
+    [
+      "overdrawn",
+      "/ˌəʊvəˈdrɔːn/"
+    ],
+    [
+      "creditworthy",
+      "/kredɪtwɜːði/"
+    ],
+    [
+      "tax-free",
+      "/tæks ˈfriː/"
+    ],
+    [
+      "pricey",
+      "/praɪsi/"
+    ],
+    [
+      "costly",
+      "/kɒstli/"
+    ],
+    [
+      "save up",
+      "/seɪv ˈʌp/"
+    ],
+    [
+      "put aside",
+      "/pʊt əˈsaɪd/"
+    ],
+    [
+      "dip into",
+      "/dɪp ˈɪntuː/"
+    ],
+    [
+      "pay back",
+      "/peɪ ˈbæk/"
+    ],
+    [
+      "splash out",
+      "/splæʃ ˈaʊt/"
+    ],
+    [
+      "shop around",
+      "/ʃɒp əˈraʊnd/"
+    ],
+    [
+      "fork out",
+      "/fɔːk ˈaʊt/"
+    ],
+    [
+      "cash in",
+      "/kæʃ ˈɪn/"
+    ],
+    [
+      "cost of borrowing",
+      "/kɒst əv ˈbɒrəʊɪŋ/"
+    ],
+    [
+      "savings habit",
+      "/ˌseɪvɪŋz ˈhæbɪt/"
+    ],
+    [
+      "financial resilience",
+      "/faɪˌnænʃl rɪˈzɪliəns/"
+    ],
+    [
+      "price rise",
+      "/praɪs raɪz/"
+    ],
+    [
+      "spending cap",
+      "/ˌspendɪŋ ˈkæp/"
+    ],
+    [
+      "household income",
+      "/ˌhaʊshəʊld ˈɪnkʌm/"
+    ],
+    [
+      "live beyond one's means",
+      "/lɪv bɪjɒnd wʌnz ˈmiːnz/"
+    ],
+    [
+      "a nest egg",
+      "/ə ˈnest eɡ/"
+    ],
+    [
+      "money does not grow on trees",
+      "/ˌmʌni dʌz nɒt ɡrəʊ ɒn ˈtriːz/"
+    ],
+    [
+      "feel the pinch",
+      "/fiːl ðə ˈpɪntʃ/"
+    ],
+    [
+      "break the bank",
+      "/breɪk ðə ˈbæŋk/"
+    ],
+    [
+      "pay through the nose",
+      "/peɪ θruː ðə ˈnəʊz/"
+    ],
+    [
+      "save for a rainy day",
+      "/seɪv fər ə ˌreɪni ˈdeɪ/"
+    ],
+    [
+      "cost a fortune",
+      "/kɒst ə ˈfɔːtʃuːn/"
+    ],
+    [
+      "penny-pinching",
+      "/peniˌpɪntʃɪŋ/"
+    ],
+    [
+      "flat broke",
+      "/flæt ˈbrəʊk/"
+    ],
+    [
+      "tighten the purse strings",
+      "/taɪtn ðə pɜːs ˈstrɪŋz/"
+    ],
+    [
+      "a tight budget",
+      "/ə taɪt ˈbʌdʒɪt/"
+    ],
+    [
+      "money to burn",
+      "/mʌni tə ˈbɜːn/"
+    ],
+    [
+      "a false saving",
+      "/ə fɔːls ˈseɪvɪŋ/"
+    ],
+    [
+      "live hand to mouth",
+      "/lɪv hænd tə ˈmaʊθ/"
+    ],
+    [
+      "a safety margin",
+      "/ə ˈseɪfti ˈmɑːdʒɪn/"
+    ],
+    [
+      "money worries",
+      "/mʌni ˈwʌriz/"
+    ],
+    [
+      "spending habit",
+      "/spendɪŋ ˈhæbɪt/"
+    ],
+    [
+      "impulse purchase",
+      "/ɪmpʌls ˈpɜːtʃəs/"
+    ],
+    [
+      "price comparison",
+      "/praɪs kəmˈpærɪsn/"
+    ],
+    [
+      "bulk discount",
+      "/bʌlk ˈdɪskaʊnt/"
+    ],
+    [
+      "bank branch",
+      "/bæŋk brɑːntʃ/"
+    ],
+    [
+      "bank statement",
+      "/bæŋk ˈsteɪtmənt/"
+    ],
+    [
+      "account balance",
+      "/əˈkaʊnt ˈbæləns/"
+    ],
+    [
+      "transaction",
+      "/trænˈzækʃn/"
+    ],
+    [
+      "cash payment",
+      "/kæʃ ˈpeɪmənt/"
+    ],
+    [
+      "cheque",
+      "/tʃek/"
+    ],
+    [
+      "banknote",
+      "/bæŋknəʊt/"
+    ],
+    [
+      "small change",
+      "/smɔːl ˈtʃeɪndʒ/"
+    ],
+    [
+      "piggy bank",
+      "/pɪɡi bæŋk/"
+    ],
+    [
+      "weekly allowance",
+      "/wiːkli əˈlaʊəns/"
+    ],
+    [
+      "savings target",
+      "/seɪvɪŋz ˈtɑːɡɪt/"
+    ],
+    [
+      "fixed-rate deal",
+      "/fɪkst reɪt ˈdiːl/"
+    ],
+    [
+      "annual percentage rate",
+      "/ˌænjuəl pəˈsentɪdʒ ˈreɪt/"
+    ],
+    [
+      "arrangement fee",
+      "/əˈreɪndʒmənt ˈfiː/"
+    ],
+    [
+      "late payment charge",
+      "/leɪt ˈpeɪmənt ˈtʃɑːdʒ/"
+    ],
+    [
+      "debt collector",
+      "/det kəˈlektə/"
+    ],
+    [
+      "bailiff",
+      "/beɪlɪf/"
+    ],
+    [
+      "court summons",
+      "/kɔːt ˈsʌmənz/"
+    ],
+    [
+      "debt advice",
+      "/det ədˈvaɪs/"
+    ],
+    [
+      "debt charity",
+      "/det ˈtʃærəti/"
+    ],
+    [
+      "spending diary",
+      "/spendɪŋ ˈdaɪəri/"
+    ],
+    [
+      "disposable income",
+      "/dɪˈspəʊzəbl ˈɪnkʌm/"
+    ],
+    [
+      "unit price",
+      "/juː.nɪt ˈpraɪs/"
+    ],
+    [
+      "shopping budget",
+      "/ʃɒpɪŋ ˈbʌdʒɪt/"
+    ],
+    [
+      "monthly bill",
+      "/mʌnθli bɪl/"
+    ],
+    [
+      "bill payment",
+      "/bɪl ˈpeɪmənt/"
+    ],
+    [
+      "tax return",
+      "/tæks rɪˈtɜːn/"
+    ],
+    [
+      "tax code",
+      "/tæks kəʊd/"
+    ],
+    [
+      "national insurance",
+      "/ˌnæʃnəl ɪnˈʃʊərəns/"
+    ],
+    [
+      "self-assessment",
+      "/self əˈsesmənt/"
+    ],
+    [
+      "deduction",
+      "/dɪˈdʌkʃn/"
+    ],
+    [
+      "overtime pay",
+      "/əʊvətaɪm ˈpeɪ/"
+    ],
+    [
+      "wage packet",
+      "/weɪdʒ ˈpækɪt/"
+    ],
+    [
+      "remittance fee",
+      "/rɪˈmɪtəns fiː/"
+    ],
+    [
+      "conversion charge",
+      "/kənˈvɜːʃn ˈtʃɑːdʒ/"
+    ],
+    [
+      "cold call",
+      "/kəʊld ˈkɔːl/"
+    ],
+    [
+      "earn",
+      "/ɜːn/"
+    ],
+    [
+      "bank",
+      "/bæŋk/"
+    ],
+    [
+      "pay",
+      "/peɪ/"
+    ],
+    [
+      "underpay",
+      "/ʌndəˈpeɪ/"
+    ],
+    [
+      "swindle",
+      "/swɪndl/"
+    ],
+    [
+      "overcharge",
+      "/əʊvəˈtʃɑːdʒ/"
+    ],
+    [
+      "reimburse",
+      "/riːɪmˈbɜːs/"
+    ],
+    [
+      "pay in",
+      "/peɪ ɪn/"
+    ],
+    [
+      "itemise",
+      "/aɪtəmaɪz/"
+    ],
+    [
+      "stash",
+      "/stæʃ/"
+    ],
+    [
+      "well-paid",
+      "/wel ˈpeɪd/"
+    ],
+    [
+      "low-paid",
+      "/ləʊ ˈpeɪd/"
+    ],
+    [
+      "hard-earned",
+      "/hɑːd ˈɜːnd/"
+    ],
+    [
+      "out-of-pocket",
+      "/aʊt əv ˈpɒkɪt/"
+    ],
+    [
+      "non-refundable",
+      "/nɒn rɪˈfʌndəbl/"
+    ],
+    [
+      "itemised",
+      "/aɪtəmaɪzd/"
+    ],
+    [
+      "second-hand",
+      "/sekənd ˈhænd/"
+    ],
+    [
+      "good-value",
+      "/ɡʊd ˈvæljuː/"
+    ],
+    [
+      "free-of-charge",
+      "/friː əv ˈtʃɑːdʒ/"
+    ],
+    [
+      "paid-up",
+      "/peɪd ˈʌp/"
+    ],
+    [
+      "put by",
+      "/pʊt ˈbaɪ/"
+    ],
+    [
+      "run short of",
+      "/rʌn ʃɔːt əv/"
+    ],
+    [
+      "come into",
+      "/kʌm ˈɪntuː/"
+    ],
+    [
+      "live off",
+      "/lɪv ɒf/"
+    ],
+    [
+      "do without",
+      "/duː wɪˈðaʊt/"
+    ],
+    [
+      "stump up",
+      "/stʌmp ˈʌp/"
+    ],
+    [
+      "chip away at",
+      "/tʃɪp əˈweɪ æt/"
+    ],
+    [
+      "settle up",
+      "/setl ˈʌp/"
+    ],
+    [
+      "pay up",
+      "/peɪ ˈʌp/"
+    ],
+    [
+      "scrape together",
+      "/skreɪp təˈɡeðə/"
+    ],
+    [
+      "every penny counts",
+      "/evri ˌpeni ˈkaʊnts/"
+    ],
+    [
+      "watch the pennies",
+      "/wɒtʃ ðə ˈpeniz/"
+    ],
+    [
+      "on a shoestring",
+      "/ɒn ə ˈʃuːstrɪŋ/"
+    ],
+    [
+      "make do and mend",
+      "/meɪk duː ənd ˈmend/"
+    ],
+    [
+      "worth every penny",
+      "/wɜːθ ˌevri ˈpeni/"
+    ],
+    [
+      "down to the last penny",
+      "/daʊn tə ðə lɑːst ˈpeni/"
+    ],
+    [
+      "a pretty penny",
+      "/ə ˌprɪti ˈpeni/"
+    ],
+    [
+      "balance the books",
+      "/bæləns ðə ˈbʊks/"
+    ],
+    [
+      "strapped for cash",
+      "/stræpt fə ˈkæʃ/"
+    ],
+    [
+      "rob Peter to pay Paul",
+      "/rɒb ˌpiːtə tə peɪ ˈpɔːl/"
+    ]
+  ]
+}

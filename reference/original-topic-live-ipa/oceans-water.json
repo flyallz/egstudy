@@ -1,7 +1,7 @@
 {
   "source": "https://www.forumflashstudy.com/roadmap/tu-vung/oceans",
-  "checkedAt": "2026-11-20",
-  "method": "Chrome 登录态下主题全部词卡页，逐张核对第 1–70 张正面；网页显示第 1–5 课分别为 10、12、14、16、18 张；第 10 张背面已抽样核对",
+  "checkedAt": "2026-11-26",
+  "method": "Chrome 登录态下主题全部词卡页，逐张核对第 1–112 张正面；第 1–7 课分别为 10、12、14、16、18、20、22 张；第 6–7 课因登录账号进度 0/10、路线页锁定，改由“Toàn bộ thẻ”卡片库第 71–112 张逐张翻面核对；第 10 张背面已抽样核对",
   "cards": [
     [
       "seabed",
@@ -282,6 +282,526 @@
     [
       "porpoise",
       "/ˈpɔːpəs/"
+    ],
+    [
+      "seal",
+      "/siːl/"
+    ],
+    [
+      "sea turtle",
+      "/siː tɜːtl/"
+    ],
+    [
+      "shark",
+      "/ʃɑːk/"
+    ],
+    [
+      "jellyfish",
+      "/ˈdʒelifiʃ/"
+    ],
+    [
+      "seabird",
+      "/siːbɜːd/"
+    ],
+    [
+      "seaweed",
+      "/siːwiːd/"
+    ],
+    [
+      "ghost net",
+      "/ɡəʊst net/"
+    ],
+    [
+      "oceanography",
+      "/ˌəʊʃəˈnɒɡrəfi/"
+    ],
+    [
+      "marine biology",
+      "/məˈriːn baɪˈɒlədʒi/"
+    ],
+    [
+      "research vessel",
+      "/rɪˈsɜːtʃ ˈvesl/"
+    ],
+    [
+      "sonar",
+      "/ˈsəʊnɑː/"
+    ],
+    [
+      "submersible",
+      "/səbˈmɜːsəbl/"
+    ],
+    [
+      "buoy",
+      "/bɔɪ/"
+    ],
+    [
+      "lighthouse",
+      "/laɪthaʊs/"
+    ],
+    [
+      "tide table",
+      "/taɪd ˈteɪbl/"
+    ],
+    [
+      "nautical chart",
+      "/nɔːtɪkl ˈtʃɑːt/"
+    ],
+    [
+      "navigation",
+      "/ˌnævɪˈɡeɪʃn/"
+    ],
+    [
+      "shipwreck",
+      "/ˈʃɪprek/"
+    ],
+    [
+      "salvage",
+      "/sælvɪdʒ/"
+    ],
+    [
+      "fish",
+      "/fɪʃ/"
+    ],
+    [
+      "trawl",
+      "/trɔːl/"
+    ],
+    [
+      "dredge",
+      "/dredʒ/"
+    ],
+    [
+      "net",
+      "/net/"
+    ],
+    [
+      "spawn",
+      "/spɔːn/"
+    ],
+    [
+      "rear",
+      "/rɪə/"
+    ],
+    [
+      "scour",
+      "/skaʊə/"
+    ],
+    [
+      "submerge",
+      "/səbˈmɜːdʒ/"
+    ],
+    [
+      "capsize",
+      "/kæpˈsaɪz/"
+    ],
+    [
+      "moor",
+      "/mɔː/"
+    ],
+    [
+      "anchor",
+      "/ˈæŋkə/"
+    ],
+    [
+      "navigate",
+      "/nævɪɡeɪt/"
+    ],
+    [
+      "chart",
+      "/tʃɑːt/"
+    ],
+    [
+      "marine",
+      "/məriːn/"
+    ],
+    [
+      "seaside",
+      "/siːsaɪd/"
+    ],
+    [
+      "oceanic",
+      "/ˌəʊʃiˈænɪk/"
+    ],
+    [
+      "saline",
+      "/seɪlaɪn/"
+    ],
+    [
+      "brackish",
+      "/brækɪʃ/"
+    ],
+    [
+      "inshore",
+      "/ɪnˈʃɔː/"
+    ],
+    [
+      "deep-sea",
+      "/diːpˈsiː/"
+    ],
+    [
+      "shallow",
+      "/ʃæləʊ/"
+    ],
+    [
+      "rough",
+      "/rʌf/"
+    ],
+    [
+      "choppy",
+      "/tʃɒpi/"
+    ],
+    [
+      "calm",
+      "/kɑːm/"
+    ],
+    [
+      "edible",
+      "/edəbl/"
+    ],
+    [
+      "wash up",
+      "/wɒʃ ˈʌp/"
+    ],
+    [
+      "wash away",
+      "/wɒʃ əˈweɪ/"
+    ],
+    [
+      "set sail",
+      "/set ˈseɪl/"
+    ],
+    [
+      "run aground",
+      "/rʌn əˈɡraʊnd/"
+    ],
+    [
+      "put to sea",
+      "/pʊt tə ˈsiː/"
+    ],
+    [
+      "cast off",
+      "/kɑːst ˈɒf/"
+    ],
+    [
+      "haul in",
+      "/hɔːl ˈɪn/"
+    ],
+    [
+      "mean sea level",
+      "/miːn siː ˈlevl/"
+    ],
+    [
+      "plankton bloom",
+      "/plæŋktən ˈbluːm/"
+    ],
+    [
+      "coral bleaching",
+      "/kɒrəl ˈbliːtʃɪŋ/"
+    ],
+    [
+      "marine heatwave",
+      "/məˈriːn ˈhiːtweɪv/"
+    ],
+    [
+      "pack ice",
+      "/pæk aɪs/"
+    ],
+    [
+      "iceberg",
+      "/aɪsbɜːɡ/"
+    ],
+    [
+      "ice shelf",
+      "/aɪs ʃelf/"
+    ],
+    [
+      "water column",
+      "/wɔːtə ˈkɒləm/"
+    ],
+    [
+      "thermocline",
+      "/θɜːməklɑɪn/"
+    ],
+    [
+      "food web",
+      "/fuːd web/"
+    ],
+    [
+      "trophic level",
+      "/trofɪk ˈlevl/"
+    ],
+    [
+      "apex predator",
+      "/eɪpeks ˈpredətə/"
+    ],
+    [
+      "filter feeder",
+      "/fɪltə ˈfiːdə/"
+    ],
+    [
+      "spawning ground",
+      "/spɔːnɪŋ ˈɡraʊnd/"
+    ],
+    [
+      "nursery ground",
+      "/nɜːsəri ˈɡraʊnd/"
+    ],
+    [
+      "fishing ground",
+      "/ˌfɪʃɪŋ ˈɡraʊnd/"
+    ],
+    [
+      "landing obligation",
+      "/ˌlændɪŋ ˌɒblɪˈɡeɪʃən/"
+    ],
+    [
+      "discard",
+      "/dɪskɑːd/"
+    ],
+    [
+      "fishing gear",
+      "/ˌfɪʃɪŋ ˈɡɪə/"
+    ],
+    [
+      "lobster pot",
+      "/lɒbstə pɒt/"
+    ],
+    [
+      "gill net",
+      "/ɡɪl net/"
+    ],
+    [
+      "seine net",
+      "/seɪn net/"
+    ],
+    [
+      "hatchery",
+      "/hætʃəri/"
+    ],
+    [
+      "fish market",
+      "/fɪʃ ˌmɑːkɪt/"
+    ],
+    [
+      "quayside",
+      "/kiːsaɪd/"
+    ],
+    [
+      "slipway",
+      "/slɪpweɪ/"
+    ],
+    [
+      "boatyard",
+      "/bəʊtjɑːd/"
+    ],
+    [
+      "coastguard",
+      "/kəʊstɡɑːd/"
+    ],
+    [
+      "lifeboat",
+      "/laɪfbəʊt/"
+    ],
+    [
+      "harbour master",
+      "/hɑːbə ˌmɑːstə/"
+    ],
+    [
+      "drift",
+      "/drɪft/"
+    ],
+    [
+      "bob",
+      "/bɒb/"
+    ],
+    [
+      "sink",
+      "/sɪŋk/"
+    ],
+    [
+      "surface",
+      "/sɜːfɪs/"
+    ],
+    [
+      "tow",
+      "/təʊ/"
+    ],
+    [
+      "launch",
+      "/lɔːntʃ/"
+    ],
+    [
+      "offload",
+      "/ˌɒfləʊd/"
+    ],
+    [
+      "gut",
+      "/ɡʌt/"
+    ],
+    [
+      "forage",
+      "/fɒrɪdʒ/"
+    ],
+    [
+      "ebb",
+      "/eb/"
+    ],
+    [
+      "seaworthy",
+      "/siːwɜːði/"
+    ],
+    [
+      "waterlogged",
+      "/wɔːtəlɒɡd/"
+    ],
+    [
+      "windswept",
+      "/wɪndswept/"
+    ],
+    [
+      "exposed",
+      "/ɪkˈspəʊzd/"
+    ],
+    [
+      "sheltered",
+      "/ʃeltəd/"
+    ],
+    [
+      "landlocked",
+      "/lændlɒkt/"
+    ],
+    [
+      "navigable",
+      "/nævɪɡəbl/"
+    ],
+    [
+      "teeming",
+      "/tiːmɪŋ/"
+    ],
+    [
+      "head out",
+      "/hed ˈaʊt/"
+    ],
+    [
+      "dry out",
+      "/draɪ ˈaʊt/"
+    ],
+    [
+      "break up",
+      "/breɪk ˈʌp/"
+    ],
+    [
+      "close in",
+      "/kləʊz ˈɪn/"
+    ],
+    [
+      "stand off",
+      "/stænd ˈɒf/"
+    ],
+    [
+      "put in",
+      "/pʊt ˈɪn/"
+    ],
+    [
+      "blow over",
+      "/bləʊ ˈəʊvə/"
+    ],
+    [
+      "keep afloat",
+      "/kiːp əˈfləʊt/"
+    ],
+    [
+      "the ebb and flow",
+      "/ðiː eb ənd ˈfləʊ/"
+    ],
+    [
+      "sea fog",
+      "/siː fɒɡ/"
+    ],
+    [
+      "spring tide",
+      "/sprɪŋ taɪd/"
+    ],
+    [
+      "neap tide",
+      "/niːp taɪd/"
+    ],
+    [
+      "rip current",
+      "/rɪp ˌkʌrənt/"
+    ],
+    [
+      "beach clean",
+      "/biːtʃ kliːn/"
+    ],
+    [
+      "sea angling",
+      "/siː ˈæŋɡlɪŋ/"
+    ],
+    [
+      "sea kayak",
+      "/siː ˈkaɪæk/"
+    ],
+    [
+      "plain sailing",
+      "/pleɪn ˈseɪlɪŋ/"
+    ],
+    [
+      "out of one's depth",
+      "/aʊt əv wʌnz ˈdepθ/"
+    ],
+    [
+      "make waves",
+      "/meɪk ˈweɪvz/"
+    ],
+    [
+      "test the waters",
+      "/test ðə ˈwɔːtəz/"
+    ],
+    [
+      "go overboard",
+      "/ɡəʊ ˈəʊvəbɔːd/"
+    ],
+    [
+      "all at sea",
+      "/ɔːl ət ˈsiː/"
+    ],
+    [
+      "a sea change",
+      "/ə ˈsiː tʃeɪndʒ/"
+    ],
+    [
+      "scratch the surface",
+      "/skrætʃ ðə ˈsɜːfɪs/"
+    ],
+    [
+      "ride out the storm",
+      "/raɪd aʊt ðə ˈstɔːm/"
+    ],
+    [
+      "in the same boat",
+      "/ɪn ðə seɪm ˈbəʊt/"
+    ],
+    [
+      "a fish out of water",
+      "/ə fɪʃ aʊt əv ˈwɔːtə/"
+    ],
+    [
+      "the coast is clear",
+      "/ðə kəʊst ɪz ˈklɪə/"
+    ],
+    [
+      "sail close to the wind",
+      "/seɪl kləʊs tə ðə ˈwɪnd/"
+    ],
+    [
+      "rock the boat",
+      "/rɒk ðə ˈbəʊt/"
+    ],
+    [
+      "batten down the hatches",
+      "/bætn daʊn ðə ˈhætʃɪz/"
     ]
   ]
 }
