@@ -6414,6 +6414,231 @@ const CEFR_A1_L26_PRON_EASY: string[] = ["large", "left", "keep", "last", "langu
 const CEFR_A1_L26_PRON_MEDIUM: string[] = ["just", "leave", "let", "left", "late", "last", "kind", "large"];
 const CEFR_A1_L26_PRON_HARD: string[] = ["late", "last", "land", "laugh", "left", "lesson", "letter", "learn", "kitchen", "language"];
 
+// CEFR A1 第 27、28 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空）、发音三档。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课中等、困难均一次通过，未重做）。本轮简报完整记录了
+// 连线题左右两列的显示顺序，站内连线右列照原站显示顺序收录（与第 25–26 课按配对顺序收录不同，见 DATA-PLAN）。
+// 中等说明原文称“混够四种题型（选择、判断、连线、填空）”，实际抽题仍无判断题；困难填空作答前均无释义提示
+// （中等填空作答前有提示，站内填空本就无提示栏）。发音对话框百分比与结果页写法再次对不上（对话框简单 ≥70%、
+// 中等 ≥80%、困难 ≥85%，结果页三档一律写“CHƯA ĐẠT 80%”，最低通过数分别为 6/7、7/8、8/10），两种说法
+// 均如实记录，站内通过规则不变。两课音标与本地词库完全一致，0 处改动。第 28 课中等第 9 题起出现
+// “Chưa lưu được tiến độ”横幅、点了一次“马上保存”，第 10 题时消失，结果页正常（2/3 星、16/16，未重做）。
+// 第 27 课困难第 3、10 题与第 6 题的干扰选项出现了本课之外的词 mean、many（第 28 课的词），照原站收录。
+// 第 28 课中等第 9 题原站反馈字母写 C，但题面正确内容“已婚的”在 A 项：答案按文字收录（已婚的），字母冲突
+// 如实记录（站内答案按文字判定，不受字母影响）。每次进入练习/发音时加载画面闪现一张无关词卡 learn，不是
+// 本课内容，不收录。解释一律用词卡例句（即使简报反馈例句不同）。
+const CEFR_A1_L27_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“lose”是什么意思？", ["很多", "爱；非常喜欢", "丢失；输掉", "午餐"], "丢失；输掉", "“lose”的意思是“丢失；输掉”。例句：Be careful, don't lose your keys."),
+  matchQM(
+    [["like", "喜欢；像"], ["line", "线；行"], ["lion", "狮子"], ["list", "清单"]],
+    ["清单", "线；行", "狮子", "喜欢；像"],
+    "like = 喜欢；像 · line = 线；行 · lion = 狮子 · list = 清单",
+  ),
+  fillQM(
+    "I ___ my family.",
+    "I love my family.",
+    "love",
+    "“love” = 爱；非常喜欢。I love my family.",
+  ),
+  chQM("“list”是什么意思？", ["狮子", "午餐", "线；行", "清单"], "清单", "“list”的意思是“清单”。例句：I made a list of things to buy."),
+  chQM("哪个单词的意思是“小的；少的”？", ["lion", "local", "lunch", "little"], "little", "“little”的意思是“小的；少的”。例句：They have a little dog."),
+  matchQM(
+    [["local", "当地的；附近的"], ["long", "长的；久的"], ["look", "看；看起来"], ["lose", "丢失；输掉"]],
+    ["丢失；输掉", "当地的；附近的", "长的；久的", "看；看起来"],
+    "local = 当地的；附近的 · long = 长的；久的 · look = 看；看起来 · lose = 丢失；输掉",
+  ),
+  fillQM(
+    "I read a ___ about fashion every week.",
+    "I read a magazine about fashion every week.",
+    "magazine",
+    "“magazine” = 杂志。I read a magazine about fashion every week.",
+  ),
+  fillQM(
+    "He is ___ on the bed.",
+    "He is lying on the bed.",
+    "lie",
+    "“lie” = 躺；说谎。He is lying on the bed.",
+  ),
+  chQM(
+    "选一个包含“machine”的正确句子：",
+    ["The new machine washes clothes quickly.", "The new lion washes clothes quickly.", "The new library washes clothes quickly.", "The new magazine washes clothes quickly."],
+    "The new machine washes clothes quickly.",
+    "“machine”的意思是“机器”。例句：This machine makes coffee.",
+  ),
+  matchQM(
+    [["listen", "听"], ["little", "小的；少的"], ["live", "生活；居住"], ["local", "当地的；附近的"]],
+    ["听", "当地的；附近的", "小的；少的", "生活；居住"],
+    "listen = 听 · little = 小的；少的 · live = 生活；居住 · local = 当地的；附近的",
+  ),
+  fillQM(
+    "The students read books in the ___.",
+    "The students read books in the library.",
+    "library",
+    "“library” = 图书馆。The students read books in the library.",
+  ),
+  chQM("哪个单词的意思是“狮子”？", ["library", "lion", "line", "little"], "lion", "“lion”的意思是“狮子”。例句：The lion is a strong animal."),
+  chQM("哪个单词的意思是“线；行”？", ["lot", "line", "local", "lunch"], "line", "“line”的意思是“线；行”。例句：Draw a straight line here."),
+  matchQM(
+    [["lunch", "午餐"], ["machine", "机器"], ["magazine", "杂志"], ["main", "主要的"]],
+    ["午餐", "杂志", "主要的", "机器"],
+    "lunch = 午餐 · machine = 机器 · magazine = 杂志 · main = 主要的",
+  ),
+  fillQM(
+    "Please ___ at the blackboard.",
+    "Please look at the blackboard.",
+    "look",
+    "“look” = 看；看起来。Please look at the blackboard.",
+  ),
+  chQM("哪个单词的意思是“生活；居住”？", ["light", "live", "list", "like"], "live", "“live”的意思是“生活；居住”。例句：We live in a small town."),
+];
+
+const CEFR_A1_L27_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“lot”是什么意思？", ["当地的；附近的", "线；行", "很多", "午餐"], "很多", "“lot”的意思是“很多”。例句：I have a lot of homework tonight."),
+  fillQH(
+    "If you ___ to the news, you will know more.",
+    "If you listen to the news, you will know more.",
+    "listen",
+    "“listen” = 听。If you listen to the news, you will know more.",
+  ),
+  // 干扰选项 D “mean”是第 28 课的词，照原站收录。
+  chQH("哪个单词的意思是“机器”？", ["magazine", "main", "machine", "mean"], "machine", "“machine”的意思是“机器”。例句：This machine makes coffee."),
+  fillQH(
+    "Don't ___ your ticket.",
+    "Don't lose your ticket.",
+    "lose",
+    "“lose” = 丢失；输掉。Don't lose your ticket.",
+  ),
+  fillQH(
+    "I ___ my dog very much.",
+    "I love my dog very much.",
+    "love",
+    "“love” = 爱；非常喜欢。I love my dog very much.",
+  ),
+  // 干扰选项 D “many”是第 28 课的词，照原站收录。
+  chQH("哪个单词的意思是“主要的”？", ["lie", "local", "main", "many"], "main", "“main”的意思是“主要的”。例句：The main street is very busy."),
+  fillQH(
+    "I often ___ down after lunch.",
+    "I often lie down after lunch.",
+    "lie",
+    "“lie” = 躺；说谎。I often lie down after lunch.",
+  ),
+  chQH("哪个单词的意思是“当地的；附近的”？", ["little", "look", "local", "long"], "local", "“local”的意思是“当地的；附近的”。例句：There is a good local shop near my house."),
+  fillQH(
+    "The river is very ___.",
+    "The river is very long.",
+    "long",
+    "“long” = 长的；久的。The river is very long.",
+  ),
+  // 干扰选项 D “mean”是第 28 课的词，照原站收录。
+  chQH("哪个单词的意思是“杂志”？", ["library", "magazine", "machine", "mean"], "magazine", "“magazine”的意思是“杂志”。例句：She reads a fashion magazine every week."),
+];
+
+const CEFR_A1_L27_PRON_EASY: string[] = ["machine", "long", "lunch", "like", "light", "lion", "lie"];
+const CEFR_A1_L27_PRON_MEDIUM: string[] = ["live", "like", "lunch", "little", "library", "machine", "life", "lion"];
+const CEFR_A1_L27_PRON_HARD: string[] = ["magazine", "main", "live", "look", "line", "library", "machine", "lose", "love", "lunch"];
+
+const CEFR_A1_L28_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“May”是什么意思？", ["也许", "五月", "一餐", "我（宾格）"], "五月", "“May”的意思是“五月”。例句：We often go on holiday in May."),
+  matchQM(
+    [["meet", "见面"], ["meeting", "会议"], ["member", "成员"], ["menu", "菜单"]],
+    ["见面", "成员", "会议", "菜单"],
+    "meet = 见面 · meeting = 会议 · member = 成员 · menu = 菜单",
+  ),
+  fillQM(
+    "We need a ___ to find the hotel.",
+    "We need a map to find the hotel.",
+    "map",
+    "“map” = 地图。We need a map to find the hotel.",
+  ),
+  chQM("哪个单词的意思是“我（宾格）”？", ["mean", "me", "meat", "many"], "me", "“me”的意思是“我（宾格）”。例句：Can you call me tonight?"),
+  chQM("“make”是什么意思？", ["做；制作", "会议", "一餐", "比赛；火柴"], "做；制作", "“make”的意思是“做；制作”。例句：I make breakfast every morning."),
+  matchQM(
+    [["metre", "米（长度单位）"], ["make", "做；制作"], ["man", "男人"], ["many", "许多（用于可数名词复数）"]],
+    ["许多（用于可数名词复数）", "男人", "做；制作", "米（长度单位）"],
+    "metre = 米（长度单位） · make = 做；制作 · man = 男人 · many = 许多（用于可数名词复数）",
+  ),
+  fillQM(
+    "He never eats ___.",
+    "He never eats meat.",
+    "meat",
+    "“meat” = 肉。He never eats meat.",
+  ),
+  fillQM(
+    "What does this word ___?",
+    "What does this word mean?",
+    "mean",
+    "“mean” = 意思是。What does this word mean?",
+  ),
+  // 原站反馈字母写 C，但题面正确内容“已婚的”在 A 项：答案按文字收录（已婚的），字母冲突如实记录。
+  chQM("“married”是什么意思？", ["已婚的", "会议", "菜单", "一餐"], "已婚的", "“married”的意思是“已婚的”。例句：They are married and have two children."),
+  matchQM(
+    [["match", "比赛；火柴"], ["May", "五月"], ["maybe", "也许"], ["me", "我（宾格）"]],
+    ["五月", "我（宾格）", "也许", "比赛；火柴"],
+    "match = 比赛；火柴 · May = 五月 · maybe = 也许 · me = 我（宾格）",
+  ),
+  fillQM(
+    "She left a ___ for you.",
+    "She left a message for you.",
+    "message",
+    "“message” = 消息。She left a message for you.",
+  ),
+  chQM("哪个单词的意思是“也许”？", ["meeting", "maybe", "member", "mean"], "maybe", "“maybe”的意思是“也许”。例句：Maybe it will rain tomorrow."),
+  chQM("“many”是什么意思？", ["比赛；火柴", "会议", "许多（用于可数名词复数）", "五月"], "许多（用于可数名词复数）", "“many”的意思是“许多（用于可数名词复数）”。例句：How many brothers do you have?"),
+  matchQM(
+    [["market", "市场"], ["married", "已婚的"], ["match", "比赛；火柴"], ["May", "五月"]],
+    ["市场", "比赛；火柴", "已婚的", "五月"],
+    "market = 市场 · married = 已婚的 · match = 比赛；火柴 · May = 五月",
+  ),
+  fillQM(
+    "Dinner is my favourite ___ of the day.",
+    "Dinner is my favourite meal of the day.",
+    "meal",
+    "“meal” = 一餐。Dinner is my favourite meal of the day.",
+  ),
+  chQM("哪个单词的意思是“成员”？", ["market", "meeting", "match", "member"], "member", "“member”的意思是“成员”。例句：She is a member of the tennis club."),
+];
+
+const CEFR_A1_L28_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“me”是什么意思？", ["一餐", "我（宾格）", "也许", "比赛；火柴"], "我（宾格）", "“me”的意思是“我（宾格）”。例句：Can you call me tonight?"),
+  fillQH(
+    "Our football ___ ended at 4–1.",
+    "Our football match ended at 4–1.",
+    "match",
+    "“match” = 比赛；火柴。Our football match ended at 4–1.",
+  ),
+  chQH("哪个单词的意思是“菜单”？", ["meaning", "mean", "meet", "menu"], "menu", "“menu”的意思是“菜单”。例句：Can I see the menu, please?"),
+  fillQH(
+    "We plan to ___ our friends outside the cinema at seven.",
+    "We plan to meet our friends outside the cinema at seven.",
+    "meet",
+    "“meet” = 见面。We plan to meet our friends outside the cinema at seven.",
+  ),
+  fillQH(
+    "There are so ___ books in the shop.",
+    "There are so many books in the shop.",
+    "many",
+    "“many” = 许多（用于可数名词复数）。There are so many books in the shop.",
+  ),
+  chQH("哪个单词的意思是“米（长度单位）”？", ["meal", "meat", "make", "metre"], "metre", "“metre”的意思是“米（长度单位）”。例句：The room is five metres long."),
+  fillQH(
+    "Please leave a ___ for the manager.",
+    "Please leave a message for the manager.",
+    "message",
+    "“message” = 消息。Please leave a message for the manager.",
+  ),
+  chQH("“meal”是什么意思？", ["菜单", "五月", "一餐", "午餐"], "一餐", "“meal”的意思是“一餐”。例句：Dinner is my favourite meal of the day."),
+  fillQH(
+    "She explained the ___ of the phrase.",
+    "She explained the meaning of the phrase.",
+    "meaning",
+    "“meaning” = 意思。She explained the meaning of the phrase.",
+  ),
+  chQH("“mean”是什么意思？", ["一餐", "消息", "意思是", "比赛；火柴"], "意思是", "“mean”的意思是“意思是”。例句：What does this word mean?"),
+];
+
+const CEFR_A1_L28_PRON_EASY: string[] = ["member", "May", "meat", "make", "metre", "market", "mean"];
+const CEFR_A1_L28_PRON_MEDIUM: string[] = ["mean", "meat", "map", "man", "many", "member", "me", "March"];
+const CEFR_A1_L28_PRON_HARD: string[] = ["mean", "meeting", "member", "maybe", "man", "metre", "meal", "March", "make", "me"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -9528,12 +9753,19 @@ function applyExtractedCefrA1() {
   const l27 = CEFR_LESSONS.find((s) => s.id === "c-a1-27");
   if (l27) {
     l27.words = CEFR_A1_L27_WORDS.map(ewToWord);
-    l27.blurb = "CEFR A1 第 27 课（原站内容）：21 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l27.blurb = "CEFR A1 第 27 课（原站内容）：21 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l27.extracted = {
       practiceEasy: CEFR_A1_L27_PRACTICE,
+      practiceMedium: CEFR_A1_L27_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L27_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L27_PRON_EASY,
+      pronMedium: CEFR_A1_L27_PRON_MEDIUM,
+      pronHard: CEFR_A1_L27_PRON_HARD,
       dictationWords: ["local", "magazine", "lose", "light", "like", "line", "library", "list", "main", "listen"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -9541,12 +9773,19 @@ function applyExtractedCefrA1() {
   const l28 = CEFR_LESSONS.find((s) => s.id === "c-a1-28");
   if (l28) {
     l28.words = CEFR_A1_L28_WORDS.map(ewToWord);
-    l28.blurb = "CEFR A1 第 28 课（原站内容）：21 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l28.blurb = "CEFR A1 第 28 课（原站内容）：21 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l28.extracted = {
       practiceEasy: CEFR_A1_L28_PRACTICE,
+      practiceMedium: CEFR_A1_L28_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L28_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L28_PRON_EASY,
+      pronMedium: CEFR_A1_L28_PRON_MEDIUM,
+      pronHard: CEFR_A1_L28_PRON_HARD,
       dictationWords: ["mean", "meal", "many", "market", "maybe", "menu", "map", "match", "metre", "member"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };

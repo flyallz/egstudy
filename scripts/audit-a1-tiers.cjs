@@ -134,6 +134,16 @@ const EXPECTED_IPA = {
   laugh: '/lɑːf/', kilometre: '/ˈkɪləmiːtə/', let: '/let/',
   kitchen: '/ˈkɪtʃɪn/', just: '/dʒʌst/', leave: '/liːv/',
   kind: '/kaɪnd/',
+  machine: '/məˈʃiːn/', long: '/lɒŋ/', lunch: '/lʌntʃ/', like: '/laɪk/',
+  light: '/laɪt/', lion: '/ˈlaɪən/', lie: '/laɪ/', live: '/lɪv/',
+  little: '/ˈlɪtl/', library: '/ˈlaɪbrəri/', life: '/laɪf/',
+  magazine: '/ˌmæɡəˈziːn/', main: '/meɪn/', look: '/lʊk/',
+  line: '/laɪn/', lose: '/luːz/', love: '/lʌv/',
+  member: '/ˈmembə/', May: '/meɪ/', meat: '/miːt/', make: '/meɪk/',
+  metre: '/ˈmiːtə/', market: '/ˈmɑːkɪt/', mean: '/miːn/',
+  map: '/mæp/', man: '/mæn/', many: '/ˈmeni/', me: '/miː/',
+  March: '/mɑːtʃ/', meeting: '/ˈmiːtɪŋ/', maybe: '/ˈmeɪbi/',
+  meal: '/miːl/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -164,7 +174,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
       // 常规填空：完整句里须含答案词（允许复数形式，如 L5 困难第 9 题句中 bananas 对应 banana）；“按释义打词”题（题干即释义、无英文句）除外
       const sentence = q.sentence ?? '';
       const ans = (q.answerText ?? '').toLowerCase();
-      const hasAnswerToken = sentence.split(/[^A-Za-z'-]+/).some((t) => { const tl = t.toLowerCase().replace(/^'+|'+$/g, ''); return tl === ans || tl === ans + 's' || tl === ans + 'es'; });
+      const hasAnswerToken = sentence.split(/[^A-Za-z'-]+/).some((t) => { const tl = t.toLowerCase().replace(/^'+|'+$/g, ''); return tl === ans || tl === ans + 's' || tl === ans + 'es' || tl === ans + 'd' || tl === ans + 'ed' || tl === ans + 'ing' || (ans.endsWith('e') && tl === ans.slice(0, -1) + 'ing') || (ans.endsWith('ie') && tl === ans.slice(0, -2) + 'ying'); });
       const isTypeWord = q.q.includes('写出意思是');
       if (!hasAnswerToken && !isTypeWord) errors.push(`${label} Q${n} fill sentence lacks answer word`);
       if (isTypeWord && hasAnswerToken) errors.push(`${label} Q${n} type-word sentence leaks the answer`);
@@ -179,7 +189,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26', 'c-a1-27', 'c-a1-28']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
