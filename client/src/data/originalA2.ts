@@ -427,10 +427,10 @@ export const A2_TWENTY_SECOND_LESSON: OriginalA2Word[] = [
   ["insect", "/ɪnsekt/", "名词", "昆虫", "可数名词", "Bees are useful insects.", "Insects bite more in summer."],
   ["inside", "/ɪnˈsaɪd/", "介词", "在……里面", "反义词 outside", "Wait inside the building.", "There is a letter inside the box."],
 ];
-// 第 23 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
+// 第 23 课：英文内容按原站 CSV 顺序、课次词数重排；音标已按 2026-11-28 原站卡片逐张核对（第 25–40 课音标尚待核对）。
 export const A2_TWENTY_THIRD_LESSON: OriginalA2Word[] = [
   ["instead", "/ɪnˈsted/", "副词", "反而；代替", "常放在句尾", "The shop was closed, so we went home instead.", "I did not take the bus; I walked instead."],
-  ["instead of", "/ɪnˈsted əv/", "介词", "代替；而不是", "后接名词或 V-ing", "Drink water instead of soda.", "She walked instead of taking a taxi."],
+  ["instead of", "/ɪnˈstɛd ɒv/", "介词", "代替；而不是", "后接名词或 V-ing", "Drink water instead of soda.", "She walked instead of taking a taxi."],
   ["instruction", "/ɪnˈstrʌkʃn/", "名词", "指示；操作说明", "可数名词，常用复数 instructions", "Follow the instructions on the box.", "He gave clear instructions to the team."],
   ["instructor", "/ɪnˈstrʌktə/", "名词", "教练；指导员", "指教授驾驶、游泳等技能的人", "My driving instructor is patient.", "The swimming instructor helped the children."],
   ["instrument", "/ˈɪnstrəmənt/", "名词", "乐器；仪器", "可数名词；play an instrument = 演奏一种乐器", "Can you play any instrument?", "The doctor cleaned her instruments."],
@@ -451,7 +451,7 @@ export const A2_TWENTY_THIRD_LESSON: OriginalA2Word[] = [
   ["journalist", "/ˈdʒɜːnəlɪst/", "名词", "记者；新闻工作者", "指从事新闻报道的人", "A journalist interviewed the mayor.", "She works as a journalist for a daily paper."],
   ["jump", "/dʒʌmp/", "动词", "跳；跃", "jump over something = 跳过某物", "The cat jumped onto the table.", "He jumped over the fence."],
 ];
-// 第 24 课：英文内容按原站 CSV 顺序、课次词数重排；第 11–40 课音标尚待原站逐张核对。
+// 第 24 课：英文内容按原站 CSV 顺序、课次词数重排；音标已按 2026-11-28 原站卡片逐张核对（第 25–40 课音标尚待核对）。
 export const A2_TWENTY_FOURTH_LESSON: OriginalA2Word[] = [
   ["kid", "/kɪd/", "名词", "孩子；小孩", "口语词，比 child 更随意", "Their kids go to the same school.", "The kids are playing outside."],
   ["kill", "/kɪl/", "动词", "杀死；使死亡", "及物动词", "The frost killed all the young plants.", "Smoking kills thousands every year."],
@@ -469,7 +469,7 @@ export const A2_TWENTY_FOURTH_LESSON: OriginalA2Word[] = [
   ["law", "/lɔː/", "名词", "法律；法学", "against the law = 违法", "Parking here is against the law.", "She studies law at university."],
   ["lawyer", "/ˈlɔːjə/", "名词", "律师", "指从事法律工作的人", "My cousin is a lawyer.", "The lawyer read the contract carefully."],
   ["lazy", "/ˈleɪzi/", "形容词", "懒惰的；懒散的", "反义词 hard-working", "He is too lazy to cook.", "It was a lazy Sunday afternoon."],
-  ["lead", "/liːd/", "动词", "带领；通向", "不规则动词：lead–led–led", "She leads the research team.", "This path leads to the beach."],
+  ["lead", "/liːd/", "动词", "带领；通向", "不规则动词：lead–led–led", "She led the research team.", "This path leads to the beach."],
   ["leader", "/ˈliːdə/", "名词", "领袖；负责人", "指领导一个团队或组织的人", "She is a natural leader.", "The leaders met to sign the deal."],
   ["learning", "/ˈlɜːnɪŋ/", "名词", "学习；学问", "不可数名词", "Learning a language takes time.", "The school uses online learning."],
   ["least", "/liːst/", "限定词", "最少的；最小的", "at least = 至少", "At least ten people came.", "This is the least expensive option."],

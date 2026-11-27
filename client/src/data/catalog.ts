@@ -10480,6 +10480,115 @@ if (a2l22) {
   };
 }
 
+// CEFR A2 第 23、24 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课练习均一次通过，未重做）。词卡音标按原站改 1 处
+// （原站为准）：第 23 课 instead of /ɪnˈsted əv/ → /ɪnˈstɛd ɒv/（原站用美式元音 /ɛ/ 与 /ɒ/；第 24 课
+// 21 词音标全部与本地一致，零改动）。1 处例句按原站改时态（卡片背面遮住目标词，简报还原为所需形式）：
+// lead 例 1 “She leads the research team.” → “She led the research team.”（卡片为过去式；练习反馈
+// 例句用现在时 “She leads the research team.”，按惯例解释仍用卡片例 1）。第 23 课 instead 与 instead of
+// 经确认是两张独立卡片（词性、IPA、释义、用法、例句均不同）。第 24 课实为 21 词（派发简报标题误写
+// “（22）”，所列与原站均为 21 词，无第 22 个词）。新发现：简单练习对话框首次显示通过线“Đạt 60%
+// để qua màn”（此前简单档结果页未显示百分比通过线）；计时：判断/选择 45 秒、连线不显示计时、填空 60 秒。
+const CEFR_A2_L23_PRACTICE: QuizQuestion[] = [
+  tfQ("“invention”的意思是“涉及；包含”，对还是错？", "错", "“invention”的意思是“发明；发明物”。“涉及；包含”是“involve”的意思。"),
+  chQ("哪个单词的意思是“果酱；堵塞”？", ["jazz", "jam", "joke", "jewellery"], "jam", "“jam”的意思是“果酱；堵塞”。例句：She spread jam on her toast."),
+  matchQ(
+    [["jewellery", "珠宝；首饰"], ["joke", "笑话；玩笑"], ["journalist", "记者；新闻工作者"], ["jump", "跳；跃"]],
+    ["珠宝；首饰", "笑话；玩笑", "记者；新闻工作者", "跳；跃"],
+    "jewellery = 珠宝；首饰 · joke = 笑话；玩笑 · journalist = 记者；新闻工作者 · jump = 跳；跃",
+  ),
+  chQ("“instruction”是什么意思？", ["教练；指导员", "指示；操作说明", "聪明的；有智慧的", "乐器；仪器"], "指示；操作说明", "“instruction”的意思是“指示；操作说明”。例句：Follow the instructions on the box."),
+  tfQ("“instrument”的意思是“引言；介绍”，对还是错？", "错", "“instrument”的意思是“乐器；仪器”。“引言；介绍”是“introduction”的意思。"),
+  chQ("选一个意思是“爵士乐”的单词完成句子：He plays ______ on the piano.", ["jewellery", "jazz", "joke", "journalist"], "jazz", "“jazz”的意思是“爵士乐”。例句：He plays jazz on the piano."),
+  chQ("“involve”是什么意思？", ["涉及；包含", "它自己；它本身", "果酱；堵塞", "项目；一件物品"], "涉及；包含", "“involve”的意思是“涉及；包含”。例句：The job involves travelling."),
+  fillQ(
+    "We planned to walk, but it rained, so we took the bus ______.",
+    "We planned to walk, but it rained, so we took the bus instead.",
+    "instead",
+    "“instead” = 反而；代替。We planned to walk, but it rained, so we took the bus instead.",
+  ),
+  tfQ("“instructor”的意思是“教练；指导员”，对还是错？", "对", "“instructor”的意思是“教练；指导员”。"),
+  chQ("“joke”是什么意思？", ["跳；跃", "反而；代替", "笑话；玩笑", "记者；新闻工作者"], "笑话；玩笑", "“joke”的意思是“笑话；玩笑”。例句：He told a funny joke."),
+  matchQ(
+    [["invitation", "邀请；请柬"], ["invite", "邀请"], ["involve", "涉及；包含"], ["item", "项目；一件物品"]],
+    ["邀请；请柬", "邀请", "涉及；包含", "项目；一件物品"],
+    "invitation = 邀请；请柬 · invite = 邀请 · involve = 涉及；包含 · item = 项目；一件物品",
+  ),
+  chQ("选一个意思是“引言；介绍”的单词完成句子：Read the _____ before chapter one.", ["invitation", "invent", "invention", "introduction"], "introduction", "“introduction”的意思是“引言；介绍”。例句：Read the introduction before chapter one."),
+  tfQ("“jump”的意思是“跳；跃”，对还是错？", "对", "“jump”的意思是“跳；跃”。"),
+  chQ("哪个单词的意思是“发明；创造”？", ["invention", "invent", "invitation", "invite"], "invent", "“invent”的意思是“发明；创造”。例句：Who invented the telephone?"),
+  chQ("选一个意思是“它自己；它本身”的单词完成句子：The door closed by _____.", ["itself", "international", "introduction", "instruction"], "itself", "“itself”的意思是“它自己；它本身”。例句：The door closed by itself."),
+  fillQ(
+    "Please choose one ______ from the menu for your lunch.",
+    "Please choose one item from the menu for your lunch.",
+    "item",
+    "“item” = 项目；一件物品。Please choose one item from the menu for your lunch.",
+  ),
+];
+
+const a2l23 = CEFR_LESSONS.find((s) => s.id === "c-a2-23");
+if (a2l23) {
+  a2l23.blurb = "CEFR A2 第 23 课（原站内容）：21 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l23.extracted = {
+    practiceEasy: CEFR_A2_L23_PRACTICE,
+    dictationWords: ["joke", "instead", "intelligent", "jewellery", "jam", "instructor", "jazz", "itself", "international", "instruction"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L24_PRACTICE: QuizQuestion[] = [
+  tfQ("“learning”的意思是“孩子；小孩”，对还是错？", "错", "“learning”的意思是“学习；学问”。“孩子；小孩”是“kid”的意思。"),
+  chQ("哪个单词的意思是“杀死；使死亡”？", ["kill", "knee", "king", "knock"], "kill", "“kill”的意思是“杀死；使死亡”。例句：The frost killed all the young plants."),
+  matchQ(
+    [["lamp", "灯；台灯"], ["laptop", "笔记本电脑"], ["laughter", "笑声"], ["law", "法律；法学"]],
+    ["灯；台灯", "笔记本电脑", "笑声", "法律；法学"],
+    "lamp = 灯；台灯 · laptop = 笔记本电脑 · laughter = 笑声 · law = 法律；法学",
+  ),
+  chQ("“lecture”是什么意思？", ["讲座；授课", "法律；法学", "湖；湖泊", "灯；台灯"], "讲座；授课", "“lecture”的意思是“讲座；授课”。例句：The lecture starts at nine."),
+  tfQ("“law”的意思是“法律；法学”，对还是错？", "对", "“law”的意思是“法律；法学”。"),
+  chQ("选一个意思是“笑声”的单词完成句子：The room was full of _____.", ["lady", "lake", "laughter", "leader"], "laughter", "“laughter”的意思是“笑声”。例句：The room was full of laughter."),
+  chQ("“least”是什么意思？", ["敲；敲门", "知识；了解", "最少的；最小的", "带领；通向"], "最少的；最小的", "“least”的意思是“最少的；最小的”。例句：At least ten people came."),
+  fillQ(
+    "The scientists tested the samples in a university _____.",
+    "The scientists tested the samples in a university lab.",
+    "lab",
+    "“lab” = 实验室。The scientists tested the samples in a university lab.",
+  ),
+  tfQ("“knife”的意思是“刀；小刀”，对还是错？", "对", "“knife”的意思是“刀；小刀”。"),
+  chQ("“laptop”是什么意思？", ["律师", "国王；君主", "膝盖", "笔记本电脑"], "笔记本电脑", "“laptop”的意思是“笔记本电脑”。例句：I take my laptop to class."),
+  matchQ(
+    [["kid", "孩子；小孩"], ["kill", "杀死；使死亡"], ["king", "国王；君主"], ["knee", "膝盖"]],
+    ["孩子；小孩", "杀死；使死亡", "国王；君主", "膝盖"],
+    "kid = 孩子；小孩 · kill = 杀死；使死亡 · king = 国王；君主 · knee = 膝盖",
+  ),
+  chQ("哪个单词的意思是“带领；通向”？", ["lead", "lazy", "leader", "learning"], "lead", "“lead”的意思是“带领；通向”。例句：She led the research team."),
+  tfQ("“lake”的意思是“湖；湖泊”，对还是错？", "对", "“lake”的意思是“湖；湖泊”。"),
+  chQ("哪个单词的意思是“敲；敲门”？", ["knock", "knowledge", "kid", "king"], "knock", "“knock”的意思是“敲；敲门”。例句：Please knock before you come in."),
+  chQ("选一个意思是“国王；君主”的单词完成句子：The _____ lived in that castle.", ["king", "knee", "knife", "knowledge"], "king", "“king”的意思是“国王；君主”。例句：The king lived in that castle."),
+  fillQ(
+    "A _____ student might avoid doing homework even with plenty of time.",
+    "A lazy student might avoid doing homework even with plenty of time.",
+    "lazy",
+    "“lazy” = 懒惰的；懒散的。A lazy student might avoid doing homework even with plenty of time.",
+  ),
+];
+
+const a2l24 = CEFR_LESSONS.find((s) => s.id === "c-a2-24");
+if (a2l24) {
+  a2l24.blurb = "CEFR A2 第 24 课（原站内容）：21 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l24.extracted = {
+    practiceEasy: CEFR_A2_L24_PRACTICE,
+    dictationWords: ["lady", "king", "lazy", "knife", "lead", "laughter", "lecture", "laptop", "knock", "leader"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;

@@ -24,26 +24,27 @@ const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹ
 
 // Brief site IPAs (2026-11-28), to cross-check the stored card phonetics.
 const EXPECTED_IPA = {
-  hall: '/hɔːl/', happily: '/hæpɪli/', headache: '/hedeɪk/',
-  heart: '/hɑːt/', heat: '/hiːt/', heavy: '/hevi/', height: '/haɪt/',
-  helpful: '/helpfl/', hero: '/hɪərəʊ/', hers: '/hɜːz/',
-  herself: '/hɜːˈself/', hide: '/haɪd/', hike: '/haɪk/',
-  hill: '/hɪl/', himself: '/hɪmˈself/', hit: '/hɪt/',
-  hockey: '/hɒki/', hold: '/həʊld/', hole: '/həʊl/', huge: '/hjuːdʒ/',
-  human: '/hjuːmən/', hurt: '/hɜːt/', ideal: '/aɪˈdiːəl/',
-  identify: '/aɪˈdentɪfaɪ/', ill: '/ɪl/', illness: '/ɪlnəs/',
-  image: '/ɪmɪdʒ/', immediately: '/ɪˈmiːdiətli/',
-  impossible: '/ɪmˈpɒsəbl/', included: '/ɪnˈkluːdɪd/',
-  including: '/ɪnˈkluːdɪŋ/', increase: '/ɪnˈkriːs/',
-  incredible: '/ɪnˈkredəbl/', independent: '/ɪndɪˈpendənt/',
-  individual: '/ɪndɪˈvɪdʒuəl/', industry: '/ɪndəstri/',
-  informal: '/ɪnˈfɔːml/', injury: '/ɪndʒəri/', insect: '/ɪnsekt/',
-  inside: '/ɪnˈsaɪd/',
+  instead: '/ɪnˈsted/', 'instead of': '/ɪnˈstɛd ɒv/',
+  instruction: '/ɪnˈstrʌkʃn/', instructor: '/ɪnˈstrʌktə/',
+  instrument: '/ˈɪnstrəmənt/', intelligent: '/ɪnˈtelɪdʒənt/',
+  international: '/ˌɪntəˈnæʃnəl/', introduction: '/ˌɪntrəˈdʌkʃn/',
+  invent: '/ɪnˈvent/', invention: '/ɪnˈvenʃn/',
+  invitation: '/ˌɪnvɪˈteɪʃn/', invite: '/ɪnˈvaɪt/', involve: '/ɪnˈvɒlv/',
+  item: '/ˈaɪtəm/', itself: '/ɪtˈself/', jam: '/dʒæm/', jazz: '/dʒæz/',
+  jewellery: '/ˈdʒuːəlri/', joke: '/dʒəʊk/',
+  journalist: '/ˈdʒɜːnəlɪst/', jump: '/dʒʌmp/',
+  kid: '/kɪd/', kill: '/kɪl/', king: '/kɪŋ/', knee: '/niː/',
+  knife: '/naɪf/', knock: '/nɒk/', knowledge: '/ˈnɒlɪdʒ/',
+  lab: '/læb/', lady: '/ˈleɪdi/', lake: '/leɪk/', lamp: '/læmp/',
+  laptop: '/ˈlæptɒp/', laughter: '/ˈlɑːftə/', law: '/lɔː/',
+  lawyer: '/ˈlɔːjə/', lazy: '/ˈleɪzi/', lead: '/liːd/',
+  leader: '/ˈliːdə/', learning: '/ˈlɜːnɪŋ/', least: '/liːst/',
+  lecture: '/ˈlektʃə/',
 };
 
 const LESSONS = {
-  'c-a2-21': ['hole', 'helpful', 'hide', 'hers', 'heart', 'happily', 'heat', 'hit', 'hockey', 'hold'],
-  'c-a2-22': ['independent', 'injury', 'ideal', 'insect', 'hurt', 'incredible', 'human', 'increase', 'image', 'individual'],
+  'c-a2-23': ['joke', 'instead', 'intelligent', 'jewellery', 'jam', 'instructor', 'jazz', 'itself', 'international', 'instruction'],
+  'c-a2-24': ['lady', 'king', 'lazy', 'knife', 'lead', 'laughter', 'lecture', 'laptop', 'knock', 'leader'],
 };
 
 function sentenceHasAnswer(sentence, answer) {
