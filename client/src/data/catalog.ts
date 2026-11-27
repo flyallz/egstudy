@@ -5985,6 +5985,219 @@ const CEFR_A1_L22_PRON_EASY: string[] = ["grey", "green", "gym", "hat", "grow", 
 const CEFR_A1_L22_PRON_MEDIUM: string[] = ["happy", "group", "hard", "happen", "grandmother", "hair", "have", "hat"];
 const CEFR_A1_L22_PRON_HARD: string[] = ["happen", "grey", "grandmother", "happy", "grow", "gym", "have", "guitar", "half", "hard"];
 
+// CEFR A1 第 23、24 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空）、发音三档。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课中等、困难均一次通过，未重做）。派发简报的
+// 第 24 课预期词表误把 ice 写成 nice：本地词库本来就有 ice、无 nice，原站抽题与本地一致（ice 多次出现，
+// nice 全程未被抽到——仅说明本次未抽到，不断言它不在课内；路线图“20 mục từ”与本地 20 词一致）。1 处音标
+// 按原站改（原站为准）：第 24 课 ice cream /aɪs kriːm/ → /aɪs ˈkriːm/（重音在 cream 上）。发音对话框
+// 的百分比（简单 ≥70%、中等 ≥80%、困难 ≥85%）与结果页写法不一致：结果页三档一律写“CHƯA ĐẠT 80%”，
+// 最低通过数分别为 6/7、7/8、8/10（6/7≈85.7%、7/8=87.5%、8/10=80%），两种说法均如实记录，站内仍按
+// 对话框百分比与结果页最低通过数作通过规则（与第 1–22 课一致）。中等连线计时本轮显示 45 秒（第 21 课
+// 显示 60 秒、第 22 课不显示，站内连线仍不计时）。
+const CEFR_A1_L23_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“hobby”是什么意思？", ["假期；节日", "爱好", "家庭作业", "家"], "爱好", "“hobby”的意思是“爱好”。例句：My hobby is painting."),
+  matchQM(
+    [["hi", "嗨"], ["high", "高的（离地面、程度）"], ["him", "他（宾格）"], ["his", "他的"]],
+    ["他的", "他（宾格）", "高的（离地面、程度）", "嗨"],
+    "hi = 嗨 · high = 高的（离地面、程度） · him = 他（宾格） · his = 他的",
+  ),
+  fillQM(
+    "My sister has a lot of friends. She often says, “Come and visit me ____”.",
+    "My sister has a lot of friends. She often says, “Come and visit me here”.",
+    "here",
+    "“here” = 在这里。My sister has a lot of friends. She often says, “Come and visit me here”.",
+  ),
+  chQM("“him”是什么意思？", ["他（宾格）", "家", "听见", "马"], "他（宾格）", "“him”的意思是“他（宾格）”。例句：I called him yesterday."),
+  chQM("“holiday”是什么意思？", ["假期；节日", "爱好", "家", "听见"], "假期；节日", "“holiday”的意思是“假期；节日”。例句：We are on holiday this week."),
+  matchQM(
+    [["hello", "你好"], ["help", "帮助"], ["her", "她（宾格）；她的"], ["here", "在这里"]],
+    ["她（宾格）；她的", "在这里", "帮助", "你好"],
+    "hello = 你好 · help = 帮助 · her = 她（宾格）；她的 · here = 在这里",
+  ),
+  fillQM(
+    "The wall is very ____, so I cannot see over it.",
+    "The wall is very high, so I cannot see over it.",
+    "high",
+    "“high” = 高的（离地面、程度）。The wall is very high, so I cannot see over it.",
+  ),
+  fillQM(
+    "Eating vegetables helps you stay ____.",
+    "Eating vegetables helps you stay healthy.",
+    "healthy",
+    "“healthy” = 健康的。Eating vegetables helps you stay healthy.",
+  ),
+  chQM("“his”是什么意思？", ["他（宾格）", "马", "他的", "头"], "他的", "“his”的意思是“他的”。例句：This is his book."),
+  matchQM(
+    [["homework", "家庭作业"], ["hope", "希望"], ["horse", "马"], ["head", "头"]],
+    ["马", "希望", "家庭作业", "头"],
+    "homework = 家庭作业 · hope = 希望 · horse = 马 · head = 头",
+  ),
+  fillQM(
+    "We learn ____ at school.",
+    "We learn history at school.",
+    "history",
+    "“history” = 历史。We learn history at school.",
+  ),
+  chQM("“horse”是什么意思？", ["马", "家庭作业", "健康的", "家"], "马", "“horse”的意思是“马”。例句：The horse runs fast."),
+  chQM("“hey”是什么意思？", ["嗨", "嘿（叫人或亲切打招呼）", "健康的", "他的"], "嘿（叫人或亲切打招呼）", "“hey”的意思是“嘿（叫人或亲切打招呼）”。例句：Hey, look at this!"),
+  matchQM(
+    [["hear", "听见"], ["hello", "你好"], ["help", "帮助"], ["her", "她（宾格）；她的"]],
+    ["她（宾格）；她的", "听见", "帮助", "你好"],
+    "hear = 听见 · hello = 你好 · help = 帮助 · her = 她（宾格）；她的",
+  ),
+  fillQM(
+    "I am going ____ after school.",
+    "I am going home after school.",
+    "home",
+    "“home” = 家。I am going home after school.",
+  ),
+  chQM("“health”是什么意思？", ["健康", "健康的", "头", "历史"], "健康", "“health”的意思是“健康”。例句：Good food is important for your health."),
+];
+
+const CEFR_A1_L23_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“hey”是什么意思？", ["嗨", "嘿（叫人或亲切打招呼）", "高的（离地面、程度）", "他（宾格）"], "嘿（叫人或亲切打招呼）", "“hey”的意思是“嘿（叫人或亲切打招呼）”。例句：Hey, look at this!"),
+  fillQH(
+    "I answered the telephone with a friendly '____' before asking who was speaking.",
+    "I answered the telephone with a friendly 'hello' before asking who was speaking.",
+    "hello",
+    "“hello” = 你好。I answered the telephone with a friendly 'hello' before asking who was speaking.",
+  ),
+  chQH("“hope”是什么意思？", ["希望", "历史", "听见", "健康的"], "希望", "“hope”的意思是“希望”。例句：I hope it will be sunny tomorrow."),
+  fillQH(
+    "The teacher checked our ____ to see whether we had done the exercises.",
+    "The teacher checked our homework to see whether we had done the exercises.",
+    "homework",
+    "“homework” = 家庭作业。The teacher checked our homework to see whether we had done the exercises.",
+  ),
+  fillQH(
+    "I smiled and said '____' when I met my friend at the school gate.",
+    "I smiled and said 'hi' when I met my friend at the school gate.",
+    "hi",
+    "“hi” = 嗨。I smiled and said 'hi' when I met my friend at the school gate.",
+  ),
+  chQH("“healthy”是什么意思？", ["健康", "健康的", "家", "假期；节日"], "健康的", "“healthy”的意思是“健康的；有益健康的”。例句：Eating vegetables helps you stay healthy."),
+  fillQH(
+    "We went to the seaside for a week's ____ and did not work or study.",
+    "We went to the seaside for a week's holiday and did not work or study.",
+    "holiday",
+    "“holiday” = 假期；节日。We went to the seaside for a week's holiday and did not work or study.",
+  ),
+  chQH("“health”是什么意思？", ["他的", "马", "健康的", "健康"], "健康", "“health”的意思是“健康”。例句：Good food is important for your health."),
+  fillQH(
+    "Painting is my favourite ____, and I do it for fun in my free time.",
+    "Painting is my favourite hobby, and I do it for fun in my free time.",
+    "hobby",
+    "“hobby” = 爱好。Painting is my favourite hobby, and I do it for fun in my free time.",
+  ),
+  chQH("“horse”是什么意思？", ["家庭作业", "马", "家", "健康的"], "马", "“horse”的意思是“马”。例句：The horse runs fast."),
+];
+
+const CEFR_A1_L23_PRON_EASY: string[] = ["holiday", "hello", "his", "help", "hear", "health", "hey"];
+const CEFR_A1_L23_PRON_MEDIUM: string[] = ["here", "hope", "her", "homework", "hear", "high", "history", "help"];
+const CEFR_A1_L23_PRON_HARD: string[] = ["him", "head", "holiday", "hear", "hey", "homework", "hobby", "hi", "history", "her"];
+
+const CEFR_A1_L24_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“hundred”是什么意思？", ["一百", "改进；提高", "包括", "医院"], "一百", "“hundred”的意思是“一百（100）”。例句：There are a hundred students here."),
+  matchQM(
+    [["hot", "热的"], ["hotel", "酒店"], ["hour", "小时"], ["house", "房子"]],
+    ["酒店", "房子", "热的", "小时"],
+    "hot = 热的 · hotel = 酒店 · hour = 小时 · house = 房子",
+  ),
+  fillQM(
+    "Her ____ works in a big office.",
+    "Her husband works in a big office.",
+    "husband",
+    "“husband” = 丈夫。Her husband works in a big office.",
+  ),
+  chQM("“ice cream”是什么意思？", ["冰", "医院", "冰淇淋", "想法；意见"], "冰淇淋", "“ice cream”的意思是“冰淇淋”。例句：The children love ice cream."),
+  chQM("“hotel”是什么意思？", ["房子", "小时", "热的", "酒店"], "酒店", "“hotel”的意思是“酒店”。例句：We stayed in a hotel."),
+  matchQM(
+    [["in", "在……里；在……内"], ["include", "包括"], ["hospital", "医院"], ["hot", "热的"]],
+    ["热的", "医院", "包括", "在……里；在……内"],
+    "in = 在……里；在……内 · include = 包括 · hospital = 医院 · hot = 热的",
+  ),
+  fillQM(
+    "It was raining, ____ we went for a walk.",
+    "It was raining, however we went for a walk.",
+    "however",
+    "“however” = 然而。It was raining, however we went for a walk.",
+  ),
+  fillQM(
+    "She was ill and went to the ____.",
+    "She was ill and went to the hospital.",
+    "hospital",
+    "“hospital” = 医院。She was ill and went to the hospital.",
+  ),
+  chQM("“how”是什么意思？", ["小时", "怎样；多少", "包括", "酒店"], "怎样；多少", "“how”的意思是“怎样；多少”。例句：How are you?"),
+  matchQM(
+    [["I", "我"], ["ice", "冰"], ["ice cream", "冰淇淋"], ["idea", "想法；意见"]],
+    ["我", "想法；意见", "冰淇淋", "冰"],
+    "I = 我 · ice = 冰 · ice cream = 冰淇淋 · idea = 想法；意见",
+  ),
+  fillQM(
+    "____ it rains, we will stay at home.",
+    "If it rains, we will stay at home.",
+    "if",
+    "“if” = 如果。If it rains, we will stay at home.",
+  ),
+  chQM("“idea”是什么意思？", ["冰淇淋", "医院", "想法；意见", "冰"], "想法；意见", "“idea”的意思是“想法；意见”。例句：I have an idea."),
+  chQM("“important”是什么意思？", ["怎样；多少", "医院", "重要的", "想法；意见"], "重要的", "“important”的意思是“重要的”。例句：This is important."),
+  matchQM(
+    [["include", "包括"], ["hospital", "医院"], ["hot", "热的"], ["hotel", "酒店"]],
+    ["酒店", "医院", "包括", "热的"],
+    "include = 包括 · hospital = 医院 · hot = 热的 · hotel = 酒店",
+  ),
+  fillQM(
+    "She put some ____ into the drink to keep it cold.",
+    "She put some ice into the drink to keep it cold.",
+    "ice",
+    "“ice” = 冰。She put some ice into the drink to keep it cold.",
+  ),
+  chQM("“house”是什么意思？", ["房子", "热的", "酒店", "想法；意见"], "房子", "“house”的意思是“房子”。例句：They live in a small house."),
+];
+
+const CEFR_A1_L24_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“husband”是什么意思？", ["包括", "一百", "丈夫", "冰"], "丈夫", "“husband”的意思是“丈夫”。例句：Her husband works in a big office."),
+  fillQH(
+    "We booked a room in a ____ for three nights during our holiday.",
+    "We booked a room in a hotel for three nights during our holiday.",
+    "hotel",
+    "“hotel” = 酒店。We booked a room in a hotel for three nights during our holiday.",
+  ),
+  chQH("“imagine”是什么意思？", ["改进；提高", "想象", "重要的", "包括"], "想象", "“imagine”的意思是“想象”。例句：Can you imagine living on the moon?"),
+  fillQH(
+    "We can go to the park ____ it stops raining, but we will stay home otherwise.",
+    "We can go to the park if it stops raining, but we will stay home otherwise.",
+    "if",
+    "“if” = 如果。We can go to the park if it stops raining, but we will stay home otherwise.",
+  ),
+  fillQH(
+    "The pond was covered in ____ after several nights below zero degrees.",
+    "The pond was covered in ice after several nights below zero degrees.",
+    "ice",
+    "“ice” = 冰。The pond was covered in ice after several nights below zero degrees.",
+  ),
+  chQH("“however”是什么意思？", ["包括", "然而", "想法；意见", "改进；提高"], "然而", "“however”的意思是“然而”。例句：It was raining, however we went for a walk."),
+  fillQH(
+    "The class liked her ____ for using old bottles to make plant pots.",
+    "The class liked her idea for using old bottles to make plant pots.",
+    "idea",
+    "“idea” = 想法；意见。The class liked her idea for using old bottles to make plant pots.",
+  ),
+  chQH("“hour”是什么意思？", ["小时", "酒店", "重要的", "包括"], "小时", "“hour”的意思是“小时”。例句：I waited for an hour."),
+  fillQH(
+    "They are painting the outside of their ____ white.",
+    "They are painting the outside of their house white.",
+    "house",
+    "“house” = 房子。They are painting the outside of their house white.",
+  ),
+  chQH("“hospital”是什么意思？", ["一百", "怎样；多少", "小时", "医院"], "医院", "“hospital”的意思是“医院”。例句：She was ill and went to the hospital."),
+];
+
+const CEFR_A1_L24_PRON_EASY: string[] = ["imagine", "ice cream", "ice", "I", "husband", "hungry", "include"];
+const CEFR_A1_L24_PRON_MEDIUM: string[] = ["I", "hour", "husband", "include", "hospital", "idea", "hundred", "important"];
+const CEFR_A1_L24_PRON_HARD: string[] = ["if", "hot", "ice", "however", "how", "idea", "hundred", "improve", "important", "ice cream"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -7185,7 +7398,7 @@ const CEFR_A1_L24_WORDS: EW[] = [
   ["if", "/ɪf/", "连词", "如果", "表示条件的连词", "If it rains, we stay at home.", "Call me if you need help."],
   ["however", "/haʊˈevə/", "副词", "然而", "连接句子的副词，常放在句首", "I am tired. However, I must finish my work.", "The test was hard. However, she passed."],
   ["imagine", "/ɪˈmædʒɪn/", "动词", "想象", "动词；imagine doing something", "Imagine a world without cars.", "I can't imagine life without music."],
-  ["ice cream", "/aɪs kriːm/", "名词", "冰淇淋", "名词短语；冷着吃的甜食", "The children love ice cream.", "I eat a chocolate ice cream."],
+  ["ice cream", "/aɪs ˈkriːm/", "名词", "冰淇淋", "名词短语；冷着吃的甜食", "The children love ice cream.", "I eat a chocolate ice cream."],
   ["idea", "/aɪˈdɪə/", "名词", "想法；意见", "可数名词；a good idea", "That is a good idea.", "I have no idea where she is."],
   ["improve", "/ɪmˈpruːv/", "动词", "改进；提高", "动词；使变得更好", "I want to improve my English.", "Her health is improving now."],
   ["hospital", "/ˈhɒspɪtl/", "名词", "医院", "名词；in hospital 指住院", "My mother works in a hospital.", "He is in hospital now."],
@@ -9017,12 +9230,20 @@ function applyExtractedCefrA1() {
   const l23 = CEFR_LESSONS.find((s) => s.id === "c-a1-23");
   if (l23) {
     l23.words = CEFR_A1_L23_WORDS.map(ewToWord);
-    l23.blurb = "CEFR A1 第 23 课（原站内容）：20 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l23.blurb =
+      "CEFR A1 第 23 课（原站内容）：20 个词。词卡 +35 XP，练习简单 +50 XP / 1 星、听写 +50 XP / 1 星，中等 +65 XP、困难（须满分）+80 XP，发音三档各 1 星（发音通过奖励的 XP 原站未显示，这里不计 XP），满分共 +280 XP、8/10 星。";
     l23.extracted = {
       practiceEasy: CEFR_A1_L23_PRACTICE,
+      practiceMedium: CEFR_A1_L23_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L23_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L23_PRON_EASY,
+      pronMedium: CEFR_A1_L23_PRON_MEDIUM,
+      pronHard: CEFR_A1_L23_PRON_HARD,
       dictationWords: ["high", "hobby", "his", "hi", "head", "hey", "hope", "home", "horse", "hear"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -9030,12 +9251,20 @@ function applyExtractedCefrA1() {
   const l24 = CEFR_LESSONS.find((s) => s.id === "c-a1-24");
   if (l24) {
     l24.words = CEFR_A1_L24_WORDS.map(ewToWord);
-    l24.blurb = "CEFR A1 第 24 课（原站内容）：20 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l24.blurb =
+      "CEFR A1 第 24 课（原站内容）：20 个词。词卡 +35 XP，练习简单 +50 XP / 1 星、听写 +50 XP / 1 星，中等 +65 XP、困难（须满分）+80 XP，发音三档各 1 星（发音通过奖励的 XP 原站未显示，这里不计 XP），满分共 +280 XP、8/10 星。";
     l24.extracted = {
       practiceEasy: CEFR_A1_L24_PRACTICE,
+      practiceMedium: CEFR_A1_L24_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L24_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L24_PRON_EASY,
+      pronMedium: CEFR_A1_L24_PRON_MEDIUM,
+      pronHard: CEFR_A1_L24_PRON_HARD,
       dictationWords: ["house", "however", "hospital", "I", "hundred", "hot", "imagine", "improve", "important", "hour"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
