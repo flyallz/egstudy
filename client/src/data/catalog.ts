@@ -4420,6 +4420,13 @@ const fillQ = (stemBlanked: string, sentence: string, answerText: string, explai
   baseWord: "单词", // 原站填空无括号提示词：仅作显示占位，不泄露答案（语法第 5/8/11 课先例）
 });
 
+// 中等 / 困难档题目：与简单档同构，仅 difficulty 标档（计时由 TimedQuiz 的 tier 参数分档）。
+const chQM = (q: string, options: string[], answerText: string, explain: string): QuizQuestion => ({ ...chQ(q, options, answerText, explain), difficulty: "中等" });
+const chQH = (q: string, options: string[], answerText: string, explain: string): QuizQuestion => ({ ...chQ(q, options, answerText, explain), difficulty: "困难" });
+const matchQM = (pairs: [string, string][], rightOrder: string[], explain: string): QuizQuestion => ({ ...matchQ(pairs, rightOrder, explain), difficulty: "中等" });
+const fillQM = (stemBlanked: string, sentence: string, answerText: string, explain: string): QuizQuestion => ({ ...fillQ(stemBlanked, sentence, answerText, explain), difficulty: "中等" });
+const fillQH = (stemBlanked: string, sentence: string, answerText: string, explain: string): QuizQuestion => ({ ...fillQ(stemBlanked, sentence, answerText, explain), difficulty: "困难" });
+
 const CEFR_A1_L1_WORDS: EW[] = [
   ["address", "/əˈdres/", "名词", "地址", "指居住地或电子邮箱地址", "What is your home address?", "Write your address on the envelope."],
   ["activity", "/ækˈtɪvəti/", "名词", "活动", "可数名词，复数是 activities", "Swimming is my favourite activity.", "The school has many activities for children."],
@@ -4526,6 +4533,230 @@ const CEFR_A1_L2_PRACTICE: QuizQuestion[] = [
     "“afraid”= 害怕的。The little boy was afraid of the large dog and hid behind his mother.",
   ),
 ];
+
+// ---- CEFR A1 第 1、2 课：中等 / 困难练习与发音三档（2026-11-28 原站提取）----
+// 中等档：16 题（选择 / 连线 / 填空；本次两课均未出现判断题），通过 +65 XP，原站难度星级 2★；
+//   计时：选择 30 秒、填空 45 秒、连线不计时（原站连线题面显示 60 秒倒计时，本站连线一律不计时，见 DATA-PLAN）；
+//   过关线原站未标百分比，本站沿用简单档的 80 分。
+// 困难档：10 题（选择 / 填空；本次两课均无连线题），通过 +80 XP，原站难度星级 3★，须 100% 正确才通过；
+//   计时：选择 20 秒、填空 30 秒。
+// 发音三档：词表为原站顺序；简单 7 词（每词 ≥70%，至少读对 6/7）、中等 8 词（每词 ≥80%，至少读对 7/8）、
+//   困难 10 词（每词 ≥85%，至少读对 8/10）。发音通过奖励的 XP 原站未显示，不计 XP。
+//   浏览器因麦克风权限被拦截未能实际录音评分，词表系逐词用页面“跳过”按钮查看所得，星数在原站仍为 0。
+// 异常：
+// - 第 1 课中等第 10 题：原站右列把 a 的选项文字写成“元音前”，与反馈解释的“辅音前”矛盾（疑为原站文字问题），
+//   此处按反馈解释（正确含义）收录，见 DATA-PLAN。
+// - 第 2 课困难第 2 题与中等第 3 题同一句：原站题库重复出题，照原样保留，不去重。
+const CEFR_A1_L1_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“add”是什么意思？", ["一个（不定冠词，用于辅音前）", "地址", "增加", "成年人"], "增加", "“add”的意思是“增加；加”。例句：Please add some sugar to the tea."),
+  matchQM(
+    [["an", "一个（不定冠词，用于元音前）"], ["about", "关于、涉及"], ["above", "在……上方"], ["across", "穿过、对面"]],
+    ["穿过、对面", "关于、涉及", "在……上方", "一个（不定冠词，用于元音前）"],
+    "an = 一个（不定冠词，用于元音前） · about = 关于、涉及 · above = 在……上方 · across = 穿过、对面",
+  ),
+  fillQM(
+    "Swimming is a healthy ____ that students can enjoy after school.",
+    "Swimming is a healthy activity that students can enjoy after school.",
+    "activity",
+    "“activity”= 活动。Swimming is a healthy activity that students can enjoy after school.",
+  ),
+  chQM("“above”是什么意思？", ["在……下方", "在……上方", "增加", "地址"], "在……上方", "“above”的意思是“在……上方”。例句：The clock is above the door."),
+  chQM("哪个单词的意思是“穿过、对面”？", ["address", "across", "about", "activity"], "across", "“across”的意思是“穿过；对面”。例句：We walked across the street to the shop."),
+  matchQM(
+    [["a", "一个（不定冠词，用于辅音前）"], ["about", "关于、涉及"], ["above", "在……上方"], ["across", "穿过、对面"]],
+    ["在……上方", "一个（不定冠词，用于辅音前）", "穿过、对面", "关于、涉及"],
+    "a = 一个（不定冠词，用于辅音前） · about = 关于、涉及 · above = 在……上方 · across = 穿过、对面",
+  ),
+  fillQM(
+    "The council promised to take ____ to stop cars from speeding through the village.",
+    "The council promised to take action to stop cars from speeding through the village.",
+    "action",
+    "“action”= 行动。The council promised to take action to stop cars from speeding through the village.",
+  ),
+  fillQM(
+    "The film is ____ a boy and his dog.",
+    "The film is about a boy and his dog.",
+    "about",
+    "“about”= 关于。The film is about a boy and his dog.",
+  ),
+  chQM("哪个单词的意思是“地址”？", ["actor", "above", "activity", "address"], "address", "“address”的意思是“地址”。例句：What is your home address?"),
+  // 第 10 题原站右列把 a 的选项写成了“元音前”，与反馈解释的“辅音前”矛盾，此处按反馈解释（正确含义）收录
+  matchQM(
+    [["adult", "成年人"], ["a", "一个（不定冠词，用于辅音前）"], ["about", "关于、涉及"], ["above", "在……上方"]],
+    ["关于、涉及", "一个（不定冠词，用于辅音前）", "在……上方", "成年人"],
+    "adult = 成年人 · a = 一个（不定冠词，用于辅音前） · about = 关于、涉及 · above = 在……上方",
+  ),
+  fillQM(
+    "The ____ is famous for his role in the new film.",
+    "The actor is famous for his role in the new film.",
+    "actor",
+    "“actor”= 男演员。The actor is famous for his role in the new film.",
+  ),
+  chQM("“actress”是什么意思？", ["男演员", "女演员", "地址", "活动"], "女演员", "“actress”的意思是“女演员”。例句：The actress won an award for her role."),
+  chQM("哪个单词的意思是“一个（不定冠词，用于元音前）”？", ["an", "actor", "adult", "add"], "an", "“an”的意思是“一个（不定冠词，用于元音前）”。例句：She ate an apple for lunch."),
+  matchQM(
+    [["activity", "活动"], ["actor", "男演员"], ["actress", "女演员"], ["add", "增加"]],
+    ["女演员", "男演员", "增加", "活动"],
+    "activity = 活动 · actor = 男演员 · actress = 女演员 · add = 增加",
+  ),
+  fillQM(
+    "The shelf is just ____ the desk, so you can reach the books easily.",
+    "The shelf is just above the desk, so you can reach the books easily.",
+    "above",
+    "“above”= 在……上方。The shelf is just above the desk, so you can reach the books easily.",
+  ),
+  chQM("哪个单词的意思是“穿过、对面”？", ["action", "actor", "across", "adult"], "across", "“across”的意思是“穿过；对面”。例句：The cat ran across the road quickly."),
+];
+
+const CEFR_A1_L1_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“a”是什么意思？", ["一个（不定冠词，用于辅音前）", "增加", "地址", "成年人"], "一个（不定冠词，用于辅音前）", "“a”的意思是“一个（不定冠词，用于辅音前）”。例句：I saw a dog in the park."),
+  fillQH(
+    "The ____ learned his lines before performing in a school play.",
+    "The actor learned his lines before performing in a school play.",
+    "actor",
+    "“actor”= 男演员。The actor learned his lines before performing in a school play.",
+  ),
+  chQH("选一个意思是“女演员”的单词完成句子：She wants to be an _____ when she grows up.", ["actor", "address", "actress", "action"], "actress", "“actress”的意思是“女演员”。例句：She wants to be an actress when she grows up."),
+  // 原站题型为“按释义打词”（无句子）：题干即释义提示，sentence 照录题干（无目标词可遮），答后解析同填空题
+  {
+    q: "填入合适的单词：写出意思是“一个（不定冠词，用于元音前）”的英文单词。",
+    options: [],
+    answer: 0,
+    answerText: "an",
+    explain: "“an”的意思是“一个（不定冠词，用于元音前）”。例句：She ate an apple for lunch.",
+    difficulty: "困难",
+    kind: "blank",
+    sentence: "写出意思是“一个（不定冠词，用于元音前）”的英文单词。",
+  },
+  fillQH(
+    "Please ____ two more chairs to the table for our guests.",
+    "Please add two more chairs to the table for our guests.",
+    "add",
+    "“add”= 增加。Please add two more chairs to the table for our guests.",
+  ),
+  chQH("“adult”是什么意思？", ["成年人", "地址", "行动", "男演员"], "成年人", "“adult”的意思是“成年人”。例句：Only adults can watch this film."),
+  fillQH(
+    "We walked ____ the bridge to reach the village.",
+    "We walked across the bridge to reach the village.",
+    "across",
+    "“across”= 穿过。We walked across the bridge to reach the village.",
+  ),
+  chQH("“about”是什么意思？", ["关于、涉及", "在……上方", "增加", "地址"], "关于、涉及", "“about”的意思是“关于；涉及”。例句：Tell me about your school."),
+  fillQH(
+    "Please write your name and ____ on this form.",
+    "Please write your name and address on this form.",
+    "address",
+    "“address”= 地址。Please write your name and address on this form.",
+  ),
+  chQH("“action”是什么意思？", ["成年人", "增加", "行动", "地址"], "行动", "“action”的意思是“行动；行为”。例句：We must take action now to protect the forest."),
+];
+
+const CEFR_A1_L1_PRON_EASY: string[] = ["actor", "adult", "actress", "add", "a", "activity", "an"];
+const CEFR_A1_L1_PRON_MEDIUM: string[] = ["above", "an", "activity", "add", "actor", "adult", "address", "action"];
+const CEFR_A1_L1_PRON_HARD: string[] = ["about", "actor", "above", "action", "add", "activity", "actress", "across", "a", "an"];
+
+const CEFR_A1_L2_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“ago”是什么意思？", ["机场", "空气", "以前、……之前", "同意"], "以前、……之前", "“ago”的意思是“以前；……之前”。例句：They moved to a new house two years ago."),
+  matchQM(
+    [["after", "之后"], ["afternoon", "下午"], ["again", "再一次"], ["age", "年龄"]],
+    ["再一次", "年龄", "下午", "之后"],
+    "after = 之后 · afternoon = 下午 · again = 再一次 · age = 年龄",
+  ),
+  fillQM(
+    "We both think that cycling is a good idea, so we ____ with each other.",
+    "We both think that cycling is a good idea, so we agree with each other.",
+    "agree",
+    "“agree”= 同意。We both think that cycling is a good idea, so we agree with each other.",
+  ),
+  chQM("“also”是什么意思？", ["也、还", "全部、所有", "害怕", "年龄"], "也、还", "“also”的意思是“也、还”。例句：She can sing and she also plays the piano."),
+  chQM("哪个单词的意思是“总是、一直”？", ["after", "afternoon", "always", "again"], "always", "“always”的意思是“总是、一直”。例句：The sun always rises in the east."),
+  matchQM(
+    [["advice", "建议"], ["afraid", "害怕"], ["after", "之后"], ["afternoon", "下午"]],
+    ["害怕", "建议", "之后", "下午"],
+    "advice = 建议 · afraid = 害怕 · after = 之后 · afternoon = 下午",
+  ),
+  fillQM(
+    "The park has fresh ____ to breathe and lots of green trees.",
+    "The park has fresh air to breathe and lots of green trees.",
+    "air",
+    "“air”= 空气。The park has fresh air to breathe and lots of green trees.",
+  ),
+  fillQM(
+    "The soup was so tasty that I asked my father to make it ____.",
+    "The soup was so tasty that I asked my father to make it again.",
+    "again",
+    "“again”= 再一次。The soup was so tasty that I asked my father to make it again.",
+  ),
+  chQM("选一个意思是“全部、所有”的单词完成句子：_____ the children are happy.", ["again", "all", "afternoon", "age"], "all", "“all”的意思是“全部、所有”。例句：All the children are happy."),
+  matchQM(
+    [["age", "年龄"], ["ago", "以前"], ["agree", "同意"], ["air", "空气"]],
+    ["空气", "以前", "同意", "年龄"],
+    "age = 年龄 · ago = 以前 · agree = 同意 · air = 空气",
+  ),
+  fillQM(
+    "The little boy was ____ of the large dog, so he hid behind his mother.",
+    "The little boy was afraid of the large dog, so he hid behind his mother.",
+    "afraid",
+    "“afraid”= 害怕的。The little boy was afraid of the large dog, so he hid behind his mother.",
+  ),
+  chQM("选一个意思是“机场”的单词完成句子：We met her at the _____ to welcome her home.", ["afternoon", "advice", "age", "airport"], "airport", "“airport”的意思是“机场”。例句：We met her at the airport to welcome her home."),
+  chQM("“afternoon”是什么意思？", ["同意", "下午", "害怕", "以前、……之前"], "下午", "“afternoon”的意思是“下午”。例句：She usually does her homework in the afternoon."),
+  matchQM(
+    [["ago", "以前"], ["agree", "同意"], ["air", "空气"], ["airport", "机场"]],
+    ["机场", "同意", "空气", "以前"],
+    "ago = 以前 · agree = 同意 · air = 空气 · airport = 机场",
+  ),
+  fillQM(
+    "We usually brush our teeth ____ breakfast, not before we eat.",
+    "We usually brush our teeth after breakfast, not before we eat.",
+    "after",
+    "“after”= 之后。We usually brush our teeth after breakfast, not before we eat.",
+  ),
+  chQM("“agree”是什么意思？", ["空气", "同意", "年龄", "机场"], "同意", "“agree”的意思是“同意”。例句：I agree with you."),
+];
+
+const CEFR_A1_L2_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“after”是什么意思？", ["之后", "总是、一直", "再一次", "下午"], "之后", "“after”的意思是“在……之后”。例句：We will play football after lunch."),
+  // 与中等第 3 题同一句：原站题库重复出题，照原样保留，不去重
+  fillQH(
+    "We both think that cycling is a good idea, so we ____ with each other.",
+    "We both think that cycling is a good idea, so we agree with each other.",
+    "agree",
+    "“agree”= 同意。We both think that cycling is a good idea, so we agree with each other.",
+  ),
+  chQH("选一个意思是“也、还”的单词完成句子：She sings and she _____ dances.", ["again", "also", "agree", "advice"], "also", "“also”的意思是“也、还”。例句：She sings and she also dances."),
+  fillQH(
+    "The shop closed two hours ____ because of the storm.",
+    "The shop closed two hours ago because of the storm.",
+    "ago",
+    "“ago”= 以前。The shop closed two hours ago because of the storm.",
+  ),
+  fillQH(
+    "We arrived at the ____ two hours before our plane was due to take off.",
+    "We arrived at the airport two hours before our plane was due to take off.",
+    "airport",
+    "“airport”= 机场。We arrived at the airport two hours before our plane was due to take off.",
+  ),
+  chQH("选一个意思是“再一次”的单词完成句子：Please say that _____ so I can hear it.", ["after", "always", "again", "advice"], "again", "“again”的意思是“再一次”。例句：Please say that again so I can hear it."),
+  fillQH(
+    "There are twelve students in the class, and ____ twelve passed the test.",
+    "There are twelve students in the class, and all twelve passed the test.",
+    "all",
+    "“all”= 全部。There are twelve students in the class, and all twelve passed the test.",
+  ),
+  chQH("哪个单词的意思是“年龄”？", ["afternoon", "age", "airport", "agree"], "age", "“age”的意思是“年龄”。例句：What is your age?"),
+  fillQH(
+    "Our lesson starts at two o'clock in the ____ , several hours after lunch.",
+    "Our lesson starts at two o'clock in the afternoon, several hours after lunch.",
+    "afternoon",
+    "“afternoon”= 下午。Our lesson starts at two o'clock in the afternoon, several hours after lunch.",
+  ),
+  chQH("“afraid”是什么意思？", ["害怕", "同意", "机场", "全部、所有"], "害怕", "“afraid”的意思是“害怕的；担心的”。例句：Are you afraid of snakes?"),
+];
+
+const CEFR_A1_L2_PRON_EASY: string[] = ["always", "afraid", "all", "again", "air", "advice", "also"];
+const CEFR_A1_L2_PRON_MEDIUM: string[] = ["airport", "agree", "again", "age", "always", "ago", "after", "air"];
+const CEFR_A1_L2_PRON_HARD: string[] = ["afraid", "airport", "air", "after", "again", "always", "advice", "agree", "also", "ago"];
 
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
@@ -7117,12 +7348,19 @@ function applyExtractedCefrA1() {
   const l1 = CEFR_LESSONS.find((s) => s.id === "c-a1-1");
   if (l1) {
     l1.words = CEFR_A1_L1_WORDS.map(ewToWord);
-    l1.blurb = "CEFR A1 第 1 课（原站内容）：12 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l1.blurb = "CEFR A1 第 1 课（原站内容）：12 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l1.extracted = {
       practiceEasy: CEFR_A1_L1_PRACTICE,
+      practiceMedium: CEFR_A1_L1_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L1_PRACTICE_HARD,
       dictationWords: ["a", "above", "an", "across", "actor", "activity", "address", "adult", "about", "action"],
+      pronEasy: CEFR_A1_L1_PRON_EASY,
+      pronMedium: CEFR_A1_L1_PRON_MEDIUM,
+      pronHard: CEFR_A1_L1_PRON_HARD,
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -7130,12 +7368,19 @@ function applyExtractedCefrA1() {
   const l2 = CEFR_LESSONS.find((s) => s.id === "c-a1-2");
   if (l2) {
     l2.words = CEFR_A1_L2_WORDS.map(ewToWord);
-    l2.blurb = "CEFR A1 第 2 课（原站内容）：13 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l2.blurb = "CEFR A1 第 2 课（原站内容）：13 个词。先学完词卡，再做练习三档（简单 / 中等 / 困难），做完简单档解锁听写；发音三档亦已收录。";
     l2.extracted = {
       practiceEasy: CEFR_A1_L2_PRACTICE,
+      practiceMedium: CEFR_A1_L2_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L2_PRACTICE_HARD,
       dictationWords: ["afraid", "afternoon", "airport", "air", "ago", "also", "after", "advice", "age", "agree"],
+      pronEasy: CEFR_A1_L2_PRON_EASY,
+      pronMedium: CEFR_A1_L2_PRON_MEDIUM,
+      pronHard: CEFR_A1_L2_PRON_HARD,
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -7702,6 +7947,81 @@ function applyExtractedCefrA1() {
 }
 applyExtractedCefrA1();
 
+// CEFR 词汇 A2 第 1–2 课简单练习（原站提取，2026-11-28；原站每次重开练习会重新随机出题，以下为第一次完整通关的 16 题）
+const CEFR_A2_L1_PRACTICE: QuizQuestion[] = [
+  tfQ("“abroad”的意思是“根据；按照”，对还是错？", "错", "“abroad”的意思是“在国外；到国外”。“根据；按照”是“according to”的意思。"),
+  chQ("哪个单词的意思是“接受；答应”？", ["achieve", "accept", "accident", "according to"], "accept", "“accept”的意思是“接受；答应”。例句：She accepted the job offer."),
+  matchQ(
+    [["advantage", "优势；有利条件"], ["adventure", "冒险；奇遇"], ["ability", "能力；本领"], ["able", "能够的；有能力的"]],
+    ["能力；本领", "优势；有利条件", "能够的；有能力的", "冒险；奇遇"],
+    "advantage = 优势；有利条件 · adventure = 冒险；奇遇 · ability = 能力；本领 · able = 能够的；有能力的",
+  ),
+  chQ("“ability”是什么意思？", ["能力；本领", "接受；答应", "能够的；有能力的", "在国外；到国外"], "能力；本领", "“ability”的意思是“能力；本领”。例句：She has the ability to learn languages fast."),
+  tfQ("“active”的意思是“冒险；奇遇”，对还是错？", "错", "“active”的意思是“活跃的；积极的”。“冒险；奇遇”是“adventure”的意思。"),
+  chQ("选一个意思是“能够的；有能力的”的单词完成句子：I was _____ to finish the work on time.", ["accident", "abroad", "able", "accept"], "able", "“able”的意思是“能够的；有能力的”。例句：I was able to finish the work on time."),
+  chQ("“actually”是什么意思？", ["优势；有利条件", "实际上；其实", "能力；本领", "冒险；奇遇"], "实际上；其实", "“actually”的意思是“实际上；其实”。例句：It looks hard, but it is actually easy."),
+  fillQ(
+    "When the fire alarm rang, the teacher told us to ___ quickly.",
+    "When the fire alarm rang, the teacher told us to act quickly.",
+    "act",
+    "“act” = 行动；表演。When the fire alarm rang, the teacher told us to act quickly.",
+  ),
+  tfQ("“achieve”的意思是“实现；取得”，对还是错？", "对", "“achieve”的意思是“实现；取得”。"),
+  chQ("“adventure”是什么意思？", ["能够的；有能力的", "能力；本领", "在国外；到国外", "冒险；奇遇"], "冒险；奇遇", "“adventure”的意思是“冒险；奇遇”。例句：Our trip to the mountains was a real adventure."),
+  matchQ(
+    [["accident", "事故；意外事件"], ["according to", "根据；按照"], ["achieve", "实现；取得"], ["act", "行动；表演"]],
+    ["事故；意外事件", "实现；取得", "行动；表演", "根据；按照"],
+    "accident = 事故；意外事件 · according to = 根据；按照 · achieve = 实现；取得 · act = 行动；表演",
+  ),
+  chQ("选一个意思是“根据；按照”的单词完成句子：_____ the map, the hotel is near here.", ["active", "according to", "act", "achieve"], "according to", "“according to”的意思是“根据；按照”。例句：According to the map, the hotel is near here."),
+  tfQ("“accept”的意思是“接受；答应”，对还是错？", "对", "“accept”的意思是“接受；答应”。"),
+  chQ("哪个单词的意思是“优势；有利条件”？", ["adventure", "ability", "advantage", "able"], "advantage", "“advantage”的意思是“优势；有利条件”。例句：Living near school is a big advantage."),
+  chQ("选一个意思是“能力；本领”的单词完成句子：She has the _____ to learn languages fast.", ["ability", "accept", "able", "abroad"], "ability", "“ability”的意思是“能力；本领”。例句：She has the ability to learn languages fast."),
+  fillQ(
+    "Children need to be physically ___, not sit in front of a screen all afternoon.",
+    "Children need to be physically active, not sit in front of a screen all afternoon.",
+    "active",
+    "“active” = 活跃的；积极的。Children need to be physically active, not sit in front of a screen all afternoon.",
+  ),
+];
+
+const CEFR_A2_L2_PRACTICE: QuizQuestion[] = [
+  tfQ("“affect”的意思是“航空公司”，对还是错？", "错", "“affect”的意思是“影响”。“航空公司”是“airline”的意思。"),
+  chQ("哪个单词的意思是“航空公司”？", ["airline", "advertising", "all right", "almost"], "airline", "“airline”的意思是“航空公司”。例句：The airline lost my suitcase."),
+  matchQ(
+    [["along", "沿着"], ["advertise", "做广告；刊登广告"], ["advertisement", "广告；广告内容"], ["advertising", "广告活动；广告业"]],
+    ["做广告；刊登广告", "广告活动；广告业", "广告；广告内容", "沿着"],
+    "along = 沿着 · advertise = 做广告；刊登广告 · advertisement = 广告；广告内容 · advertising = 广告活动；广告业",
+  ),
+  chQ("“alone”是什么意思？", ["反对；与……相反；靠着", "影响", "几乎；差点", "独自的；独自地"], "独自的；独自地", "“alone”的意思是“独自的；独自地”。例句：She lives alone in a small flat."),
+  tfQ("“advertisement”的意思是“广告；广告内容”，对还是错？", "对", "“advertisement”的意思是“广告；广告内容”。"),
+  chQ("选一个意思是“几乎；差点”的单词完成句子：It is _____ ten o'clock.", ["almost", "against", "alive", "alone"], "almost", "“almost”的意思是“几乎；差点”。例句：It is almost ten o'clock."),
+  chQ("“all right”是什么意思？", ["独自的；独自地", "影响", "没事的；可以的；好的", "啊；哦"], "没事的；可以的；好的", "“all right”的意思是“没事的；可以的；好的”。例句：Are you all right after the fall?"),
+  fillQ(
+    "The lost dog was found ___ after three days in the forest.",
+    "The lost dog was found alive after three days in the forest.",
+    "alive",
+    "“alive” = 活着的；仍在世的。The lost dog was found alive after three days in the forest.",
+  ),
+  tfQ("“allow”的意思是“沿着”，对还是错？", "错", "“allow”的意思是“允许”。“沿着”是“along”的意思。"),
+  chQ("“advertise”是什么意思？", ["做广告；刊登广告", "广告活动；广告业", "广告；广告内容", "活着的；仍在世的"], "做广告；刊登广告", "“advertise”的意思是“做广告；刊登广告”。例句：The company advertises on television."),
+  matchQ(
+    [["advertising", "广告活动；广告业"], ["affect", "影响"], ["against", "反对；与……相反；靠着"], ["ah", "啊；哦"]],
+    ["影响", "反对；与……相反；靠着", "啊；哦", "广告活动；广告业"],
+    "advertising = 广告活动；广告业 · affect = 影响 · against = 反对；与……相反；靠着 · ah = 啊；哦",
+  ),
+  chQ("选一个意思是“反对；与……相反；靠着”的单词完成句子：Our team plays _____ theirs on Sunday.", ["allow", "alone", "all right", "against"], "against", "“against”的意思是“反对；与……相反；靠着”。例句：Our team plays against theirs on Sunday."),
+  tfQ("“ah”的意思是“没事的；可以的；好的”，对还是错？", "错", "“ah”的意思是“啊；哦”。“没事的；可以的；好的”是“all right”的意思。"),
+  chQ("哪个单词的意思是“影响”？", ["affect", "against", "airline", "along"], "affect", "“affect”的意思是“影响”。例句：Bad weather affects the harvest."),
+  chQ("选一个意思是“航空公司”的单词完成句子：The _____ lost my suitcase.", ["advertise", "airline", "against", "along"], "airline", "“airline”的意思是“航空公司”。例句：The airline lost my suitcase."),
+  fillQ(
+    "We walked ___ the river, keeping the water on our left.",
+    "We walked along the river, keeping the water on our left.",
+    "along",
+    "“along” = 沿着。We walked along the river, keeping the water on our left.",
+  ),
+];
+
 for (const [index, sourceWords] of [A2_FIRST_LESSON, A2_SECOND_LESSON, A2_THIRD_LESSON, A2_FOURTH_LESSON, A2_FIFTH_LESSON, A2_SIXTH_LESSON, A2_SEVENTH_LESSON, A2_EIGHTH_LESSON, A2_NINTH_LESSON, A2_TENTH_LESSON, A2_ELEVENTH_LESSON, A2_TWELFTH_LESSON, A2_THIRTEENTH_LESSON, A2_FOURTEENTH_LESSON, A2_FIFTEENTH_LESSON, A2_SIXTEENTH_LESSON, A2_SEVENTEENTH_LESSON, A2_EIGHTEENTH_LESSON, A2_NINETEENTH_LESSON, A2_TWENTIETH_LESSON, A2_TWENTY_FIRST_LESSON, A2_TWENTY_SECOND_LESSON, A2_TWENTY_THIRD_LESSON, A2_TWENTY_FOURTH_LESSON, A2_TWENTY_FIFTH_LESSON, A2_TWENTY_SIXTH_LESSON, A2_TWENTY_SEVENTH_LESSON, A2_TWENTY_EIGHTH_LESSON, A2_TWENTY_NINTH_LESSON, A2_THIRTIETH_LESSON, A2_THIRTY_FIRST_LESSON, A2_THIRTY_SECOND_LESSON, A2_THIRTY_THIRD_LESSON, A2_THIRTY_FOURTH_LESSON, A2_THIRTY_FIFTH_LESSON, A2_THIRTY_SIXTH_LESSON, A2_THIRTY_SEVENTH_LESSON, A2_THIRTY_EIGHTH_LESSON, A2_THIRTY_NINTH_LESSON, A2_FORTIETH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-a2-${index + 1}`);
   if (!set) continue;
@@ -7710,6 +8030,32 @@ for (const [index, sourceWords] of [A2_FIRST_LESSON, A2_SECOND_LESSON, A2_THIRD_
   set.extracted = {
     practiceEasy: [],
     dictationWords: [],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+// CEFR 词汇 A2 第 1–2 课：简单练习与听写已按原站提取（2026-11-28）；词卡顺序原站每次进入重排，站内按词库顺序存储。
+const a2l1 = CEFR_LESSONS.find((s) => s.id === "c-a2-1");
+if (a2l1) {
+  a2l1.blurb = "CEFR A2 第 1 课（原站内容）：12 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l1.extracted = {
+    practiceEasy: CEFR_A2_L1_PRACTICE,
+    dictationWords: ["abroad", "accident", "adventure", "achieve", "able", "ability", "active", "advantage", "accept", "actually"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+const a2l2 = CEFR_LESSONS.find((s) => s.id === "c-a2-2");
+if (a2l2) {
+  a2l2.blurb = "CEFR A2 第 2 课（原站内容）：13 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l2.extracted = {
+    practiceEasy: CEFR_A2_L2_PRACTICE,
+    dictationWords: ["allow", "alone", "along", "ah", "all right", "against", "almost", "advertise", "alive", "advertisement"],
     cardsXp: 35,
     practiceXp: 50,
     dictationXp: 50,

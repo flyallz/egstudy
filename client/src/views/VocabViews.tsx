@@ -2,7 +2,7 @@ import { useMemo, useRef, useState } from "react";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { api } from "../api";
 import { speak, todayStr } from "../lib";
-import { VOCAB_XP, type QuizQuestion, type VocabSet, type Word } from "../data/content";
+import { PRON_TIERS, VOCAB_XP, type PronTierKey, type QuizQuestion, type VocabSet, type Word } from "../data/content";
 import { buildVocabPractice } from "../data/catalog";
 import { TimedQuiz, type AnswerDetail } from "./Quiz";
 import { ResultPanel } from "./LessonViews";
@@ -38,25 +38,57 @@ export function VocabSetView({
   onBack: () => void;
   initialMode?: Mode;
   // 原站提取课的环节通过状态（练习 / 听写分别记在分项课时上，由 App 按完成记录算出）
-  componentPassed?: { practice: boolean; dictation: boolean };
+  // practice = 简单档（解锁听写）；practiceMedium / practiceHard = 中等 / 困难档；
+  // pronEasy / pronMedium / pronHard = 发音三档
+  componentPassed?: {
+    practice: boolean;
+    dictation: boolean;
+    practiceMedium?: boolean;
+    practiceHard?: boolean;
+    pronEasy?: boolean;
+    pronMedium?: boolean;
+    pronHard?: boolean;
+  };
 }) {
   const queryClient = useQueryClient();
   const ex = set.extracted;
   const [mode, setMode] = useState<Mode>(() => {
     if (initialMode === "cards" || !cardsDone) return "cards";
-    if (ex && initialMode === "pronounce") return "cards"; // 发音待补，不直接进入
+    if (ex && initialMode === "pronounce" && !(ex.pronEasy?.length || ex.pronMedium?.length || ex.pronHard?.length)) return "cards"; // 发音待补，不直接进入
     if (ex && initialMode === "practice" && ex.practiceEasy.length === 0) return "cards";
     if (ex && initialMode === "dictation" && ex.dictationWords.length === 0) return "cards";
     if (ex && initialMode === "dictation" && !componentPassed?.practice) return "cards";
     return initialMode;
   });
   const [practiceStarted, setPracticeStarted] = useState(false);
+  const [practiceTier, setPracticeTier] = useState<"简单" | "中等" | "困难">("简单");
   const [localPracticePassed, setLocalPracticePassed] = useState(false);
+  const [localMediumPassed, setLocalMediumPassed] = useState(false);
+  const [localHardPassed, setLocalHardPassed] = useState(false);
   const [localDictPassed, setLocalDictPassed] = useState(false);
+  const [pronTier, setPronTier] = useState<PronTierKey | null>(null);
+  const [pronOk, setPronOk] = useState<Record<string, string[]>>({});
+  const [localPronPassed, setLocalPronPassed] = useState<Record<string, boolean>>({});
   const [resultFrom, setResultFrom] = useState<"practice" | "dictation">("practice");
   const [resultMaxXp, setResultMaxXp] = useState(VOCAB_XP);
   const practicePassed = (componentPassed?.practice ?? false) || localPracticePassed;
   const dictPassed = (componentPassed?.dictation ?? false) || localDictPassed;
+  const mediumPassed = (componentPassed?.practiceMedium ?? false) || localMediumPassed;
+  const hardPassed = (componentPassed?.practiceHard ?? false) || localHardPassed;
+  const pronPassed = (key: PronTierKey) => {
+    const fromServer =
+      key === "easy" ? componentPassed?.pronEasy : key === "medium" ? componentPassed?.pronMedium : componentPassed?.pronHard;
+    return (fromServer ?? false) || localPronPassed[key] === true;
+  };
+  // 发音三档是否已提取（任一档有词表即开放发音入口）
+  const hasPron = !!ex && (!!ex.pronEasy?.length || !!ex.pronMedium?.length || !!ex.pronHard?.length);
+  // 发音词表（原站顺序）映射回本课词卡（取音标与中文释义）
+  const pronWords = (key: PronTierKey): Word[] => {
+    const list = key === "easy" ? ex?.pronEasy : key === "medium" ? ex?.pronMedium : ex?.pronHard;
+    return (list ?? [])
+      .map((w) => set.words.find((x) => x.word.toLowerCase() === w.toLowerCase()))
+      .filter((w): w is Word => !!w);
+  };
   const [cardIndex, setCardIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [frontCn, setFrontCn] = useState(false);
@@ -199,10 +231,11 @@ export function VocabSetView({
   const finishQuiz = (
     difficulty: string,
     maxXp: number,
-    opts?: { lessonId?: string; title?: string; starOnPass?: boolean; from?: "practice" | "dictation" },
+    opts?: { lessonId?: string; title?: string; starOnPass?: boolean; from?: "practice" | "dictation"; passAt?: number },
   ) => (correct: number, detail: AnswerDetail[], interrupted: boolean, total: number) => {
     const score = total > 0 ? Math.round((correct / total) * 100) : 0;
-    const passedNow = !interrupted && score >= 80;
+    // 过关线：缺省 80 分；困难档原站要求 100% 正确（passAt 由调用方传 100）
+    const passedNow = !interrupted && score >= (opts?.passAt ?? 80);
     setResult({
       score,
       correct,
@@ -247,13 +280,63 @@ export function VocabSetView({
     })(correct, detail, interrupted, total);
   };
 
+  // 原站提取课：练习中等 / 困难档分别记账、分别给星（困难档须满分才通过）
+  const finishExtractedPracticeMedium = (correct: number, detail: AnswerDetail[], interrupted: boolean) => {
+    if (!ex?.practiceMedium) return;
+    const total = ex.practiceMedium.length;
+    const score = total > 0 ? Math.round((correct / total) * 100) : 0;
+    if (!interrupted && score >= 80) setLocalMediumPassed(true);
+    finishQuiz("中等", ex.mediumXp ?? 0, { lessonId: `${set.id}#practice-medium`, starOnPass: true, from: "practice" })(
+      correct,
+      detail,
+      interrupted,
+      total,
+    );
+  };
+  const finishExtractedPracticeHard = (correct: number, detail: AnswerDetail[], interrupted: boolean) => {
+    if (!ex?.practiceHard) return;
+    const total = ex.practiceHard.length;
+    const score = total > 0 ? Math.round((correct / total) * 100) : 0;
+    if (!interrupted && score >= 100) setLocalHardPassed(true);
+    finishQuiz("困难", ex.hardXp ?? 0, { lessonId: `${set.id}#practice-hard`, starOnPass: true, from: "practice", passAt: 100 })(
+      correct,
+      detail,
+      interrupted,
+      total,
+    );
+  };
+
+  // 原站提取课：发音某档读对够数后记为通过（自评：本站无法像原站一样录音打分）。
+  // 难度记 "发音"、maxXp 0（原站未显示发音 XP 奖励，不计 XP）；服务端仍留最佳成绩供通过判定用。
+  const recordPronTier = (key: PronTierKey) => {
+    if (!ex) return;
+    const tier = PRON_TIERS.find((t) => t.key === key)!;
+    const words = pronWords(key);
+    const okCount = (pronOk[key] ?? []).length;
+    if (okCount < tier.minCorrect || words.length === 0) return;
+    record.mutate(
+      {
+        difficulty: "发音",
+        total: words.length,
+        correct: okCount,
+        interrupted: false,
+        detail: [],
+        maxXp: 0,
+        lessonId: `${set.id}#pronounce-${key}`,
+        title: `${set.titleCn} · 发音（${tier.label}）`,
+      },
+      { onSuccess: () => setLocalPronPassed((prev) => ({ ...prev, [key]: true })) },
+    );
+  };
+
   const cardsUnlocked = cardsDone || completedRef.current;
   const modes: { key: Mode; label: string; locked: boolean }[] = ex
     ? [
         { key: "cards", label: "学卡片", locked: false },
         { key: "practice", label: ex.practiceEasy.length ? "练习" : "练习（待补）", locked: !cardsUnlocked || ex.practiceEasy.length === 0 },
         { key: "dictation", label: ex.dictationWords.length ? "听写" : "听写（待补）", locked: !practicePassed || ex.dictationWords.length === 0 },
-        { key: "pronounce", label: "发音（待补）", locked: true },
+        // 发音在原站是词课页的独立环节，不以后面的练习 / 听写为前提：学完卡片即解锁
+        { key: "pronounce", label: hasPron ? "发音" : "发音（待补）", locked: !cardsUnlocked || !hasPron },
       ]
     : [
         { key: "cards", label: "学卡片", locked: false },
@@ -261,7 +344,43 @@ export function VocabSetView({
         { key: "dictation", label: "听写", locked: !cardsDone && !completedRef.current },
         { key: "pronounce", label: "发音", locked: !cardsDone && !completedRef.current },
       ];
-  const earnedStars = ex ? (cardsUnlocked ? 1 : 0) + (practicePassed ? 1 : 0) + (dictPassed ? 1 : 0) : 0;
+  // 本课已获星数（按环节计，每通过一档得 1 星）：词卡 1 + 练习三档各 1 + 听写 1 + 发音三档各 1，最高 8/10 星
+  const earnedStars = ex
+    ? (cardsUnlocked ? 1 : 0) +
+      (practicePassed ? 1 : 0) +
+      (mediumPassed ? 1 : 0) +
+      (hardPassed ? 1 : 0) +
+      (dictPassed ? 1 : 0) +
+      (pronPassed("easy") ? 1 : 0) +
+      (pronPassed("medium") ? 1 : 0) +
+      (pronPassed("hard") ? 1 : 0)
+    : 0;
+  const practiceXpText =
+    ex && ex.mediumXp !== undefined && ex.hardXp !== undefined
+      ? `练习 +${ex.practiceXp}/+${ex.mediumXp}/+${ex.hardXp} XP`
+      : ex
+        ? `练习 +${ex.practiceXp} XP`
+        : "";
+  const totalXp = ex
+    ? ex.cardsXp + ex.practiceXp + (ex.mediumXp ?? 0) + (ex.hardXp ?? 0) + ex.dictationXp
+    : 0;
+  const pendingParts: string[] = [];
+  if (ex) {
+    if (!ex.practiceMedium) pendingParts.push("练习中等档待补");
+    if (!ex.practiceHard) pendingParts.push("练习困难档待补");
+    if (!hasPron) pendingParts.push("发音待补");
+  }
+  const unlockHint = ex
+    ? ex.practiceEasy.length === 0
+      ? "词卡按原站收录；练习、听写和发音题目待补。"
+      : !cardsUnlocked
+        ? "先学完本课全部卡片，练习与发音随即解锁；做完练习（简单档）后听写解锁。"
+        : !practicePassed
+          ? "做完练习（简单档）并达到 80 分后，听写解锁。"
+          : pendingParts.length > 0
+            ? `${pendingParts.join("、")}，其余环节都已解锁。`
+            : "本课全部环节都已解锁。"
+    : "练习、听写、发音会在学完本课全部卡片后解锁。";
 
   return (
     <div className="mx-auto max-w-3xl">
@@ -278,7 +397,7 @@ export function VocabSetView({
           <span className="rounded-full bg-[#fdf0cd] px-3 py-1 text-sm font-bold text-[#8a6100]">
             {ex.practiceEasy.length === 0
               ? `词卡 +${ex.cardsXp} XP · 练习和听写题目待补 · 已获 ${earnedStars}/${ex.totalStars} 星`
-              : `词卡 +${ex.cardsXp} XP · 练习 +${ex.practiceXp} XP · 听写 +${ex.dictationXp} XP · 本课共 +${ex.cardsXp + ex.practiceXp + ex.dictationXp} XP · 已获 ${earnedStars}/${ex.totalStars} 星`}
+              : `词卡 +${ex.cardsXp} XP · ${practiceXpText} · 听写 +${ex.dictationXp} XP · 本课共 +${totalXp} XP · 已获 ${earnedStars}/${ex.totalStars} 星`}
           </span>
         ) : (
           <span className="rounded-full bg-[#fdf0cd] px-3 py-1 text-sm font-bold text-[#8a6100]">
@@ -323,18 +442,8 @@ export function VocabSetView({
           卡片正面：{frontCn ? "中文" : "英文"}（点我切换）
         </button>
       </div>
-      {modes.some((m) => m.locked) ? (
-        <p className="mt-2 text-sm text-[var(--dim)]">
-          {ex
-            ? ex.practiceEasy.length === 0
-              ? "词卡按原站收录；练习、听写和发音题目待补。"
-              : !cardsUnlocked
-              ? "先学完本课全部卡片，练习随即解锁；做完练习后听写解锁。发音内容待补。"
-              : !practicePassed
-                ? "做完练习（简单档）并达到 80 分后，听写解锁。发音内容待补。"
-                : "发音内容待补，其余环节都已解锁。"
-            : "练习、听写、发音会在学完本课全部卡片后解锁。"}
-        </p>
+      {modes.some((m) => m.locked) || pendingParts.length > 0 ? (
+        <p className="mt-2 text-sm text-[var(--dim)]">{unlockHint}</p>
       ) : null}
 
       {mode === "cards" && card ? (
@@ -530,15 +639,43 @@ export function VocabSetView({
       {mode === "practice" && ex ? (
         practiceStarted ? (
           <div className="mt-3">
-            <p className="text-sm font-bold text-[var(--dim)]">
-              {set.titleCn} · 练习（简单）· 选择题 45 秒 / 填空题 60 秒 / 连线题不计时
-            </p>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="text-sm font-bold text-[var(--dim)]">
+                {set.titleCn} · 练习（{practiceTier}）·{" "}
+                {practiceTier === "简单"
+                  ? "选择题 45 秒 / 填空题 60 秒 / 连线题不计时"
+                  : practiceTier === "中等"
+                    ? "选择题 30 秒 / 填空题 45 秒 / 连线题不计时"
+                    : "选择题 20 秒 / 填空题 30 秒 / 连线题不计时 · 须 100% 正确才通过"}
+              </p>
+              <button
+                type="button"
+                onClick={() => setPracticeStarted(false)}
+                title="返回档位选择（当前这轮不计分）"
+                className="min-h-10 rounded-full border-2 border-[var(--border)] bg-white px-4 py-1.5 text-sm font-bold text-[var(--ink)]"
+              >
+                ← 换一档（本轮不计分）
+              </button>
+            </div>
             <div className="mt-2">
               <TimedQuiz
-                key={`ep-${quizKey}`}
-                questions={ex.practiceEasy}
-                onFinish={(correct, detail) => finishExtractedPractice(correct, detail, false)}
-                onExit={(correct, detail) => finishExtractedPractice(correct, detail, true)}
+                key={`ep-${practiceTier}-${quizKey}`}
+                questions={practiceTier === "简单" ? ex.practiceEasy : practiceTier === "中等" ? ex.practiceMedium ?? [] : ex.practiceHard ?? []}
+                tier={practiceTier}
+                onFinish={(correct, detail) =>
+                  practiceTier === "简单"
+                    ? finishExtractedPractice(correct, detail, false)
+                    : practiceTier === "中等"
+                      ? finishExtractedPracticeMedium(correct, detail, false)
+                      : finishExtractedPracticeHard(correct, detail, false)
+                }
+                onExit={(correct, detail) =>
+                  practiceTier === "简单"
+                    ? finishExtractedPractice(correct, detail, true)
+                    : practiceTier === "中等"
+                      ? finishExtractedPracticeMedium(correct, detail, true)
+                      : finishExtractedPracticeHard(correct, detail, true)
+                }
               />
             </div>
           </div>
@@ -546,30 +683,59 @@ export function VocabSetView({
           <div className="mt-5 rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
             <h2 className="font-display text-xl text-[var(--ink)]">{set.titleCn} · 练习</h2>
             <p className="mt-1 text-sm text-[var(--dim)]">
-              计时：选择题每题 45 秒，填空题每题 60 秒，连线配对题不计时。得分达到 80% 算通过。
+              计时：简单档选择题 45 秒、填空题 60 秒；中等档选择题 30 秒、填空题 45 秒；困难档选择题 20 秒、填空题 30 秒；连线配对题不计时。简单、中等档 80 分通过，困难档须满分。原站难度星级：简单 1★、中等 2★、困难 3★；每档通过各得本课 1 星。
             </p>
             <div className="mt-4 grid gap-2">
               <button
                 type="button"
-                onClick={() => setPracticeStarted(true)}
+                onClick={() => {
+                  setPracticeTier("简单");
+                  setPracticeStarted(true);
+                }}
                 className="min-h-12 rounded-2xl bg-[var(--ink)] px-4 py-2 text-left font-bold text-white"
               >
-                简单 · {ex.practiceEasy.length} 题 · 通过 +{ex.practiceXp} XP · 1 星 →
+                简单 · {ex.practiceEasy.length} 题 · 通过 +{ex.practiceXp} XP · 1 星{practicePassed ? " · ✓ 已通过" : ""} →
               </button>
-              <button
-                type="button"
-                disabled
-                className="min-h-12 cursor-not-allowed rounded-2xl bg-[#e8e6da] px-4 py-2 text-left font-bold text-[var(--dim)]"
-              >
-                中等 · 原站题目待补
-              </button>
-              <button
-                type="button"
-                disabled
-                className="min-h-12 cursor-not-allowed rounded-2xl bg-[#e8e6da] px-4 py-2 text-left font-bold text-[var(--dim)]"
-              >
-                困难 · 原站题目待补
-              </button>
+              {ex.practiceMedium ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPracticeTier("中等");
+                    setPracticeStarted(true);
+                  }}
+                  className="min-h-12 rounded-2xl bg-[var(--ink)] px-4 py-2 text-left font-bold text-white"
+                >
+                  中等 · {ex.practiceMedium.length} 题 · 通过 +{ex.mediumXp ?? 0} XP · 1 星{mediumPassed ? " · ✓ 已通过" : ""} →
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  disabled
+                  className="min-h-12 cursor-not-allowed rounded-2xl bg-[#e8e6da] px-4 py-2 text-left font-bold text-[var(--dim)]"
+                >
+                  中等 · 原站题目待补
+                </button>
+              )}
+              {ex.practiceHard ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPracticeTier("困难");
+                    setPracticeStarted(true);
+                  }}
+                  className="min-h-12 rounded-2xl bg-[var(--ink)] px-4 py-2 text-left font-bold text-white"
+                >
+                  困难 · {ex.practiceHard.length} 题 · 通过 +{ex.hardXp ?? 0} XP · 1 星{hardPassed ? " · ✓ 已通过" : ""} →
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  disabled
+                  className="min-h-12 cursor-not-allowed rounded-2xl bg-[#e8e6da] px-4 py-2 text-left font-bold text-[var(--dim)]"
+                >
+                  困难 · 原站题目待补
+                </button>
+              )}
             </div>
           </div>
         )
@@ -622,12 +788,88 @@ export function VocabSetView({
       )}
 
       {mode === "pronounce" && ex ? (
-        <div className="mt-5 rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
-          <h2 className="font-display text-xl text-[var(--ink)]">{set.titleCn} · 发音</h2>
-          <p className="mt-1 leading-relaxed text-[var(--dim)]">
-            发音内容尚未提取（原站录音受限），先标待补，提取回来后开放。可以先在词卡上点「🔊 听」听每个词的发音。
-          </p>
-        </div>
+        hasPron ? (
+          <div className="mt-5 rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
+            <h2 className="font-display text-xl text-[var(--ink)]">{set.titleCn} · 发音</h2>
+            <p className="mt-1 text-sm leading-relaxed text-[var(--dim)]">
+              本站无法像原站一样录音打分：先听标准发音，再大声跟读，读对的自己点「读对了」。每档读对够数即算通过（原站要求：简单至少读对 6/7、中等 7/8、困难 8/10）。发音通过奖励的 XP 原站未显示，这里不计 XP。原站难度星级：简单 1★、中等 2★、困难 3★；每档通过各得本课 1 星。
+            </p>
+            <div className="mt-4 grid gap-2">
+              {PRON_TIERS.map((t) => {
+                const words = pronWords(t.key);
+                if (words.length === 0) {
+                  return (
+                    <button
+                      key={t.key}
+                      type="button"
+                      disabled
+                      className="min-h-12 cursor-not-allowed rounded-2xl bg-[#e8e6da] px-4 py-2 text-left font-bold text-[var(--dim)]"
+                    >
+                      {t.label} · 原站词表待补
+                    </button>
+                  );
+                }
+                return (
+                  <button
+                    key={t.key}
+                    type="button"
+                    onClick={() => setPronTier(t.key)}
+                    className={`min-h-12 rounded-2xl px-4 py-2 text-left font-bold ${
+                      pronTier === t.key ? "bg-[var(--teal)] text-white" : "bg-[var(--ink)] text-white"
+                    }`}
+                  >
+                    {t.label} · {words.length} 词 · 每词 ≥{t.threshold}% · 1 星{pronPassed(t.key) ? " · ✓ 已通过" : ""} →
+                  </button>
+                );
+              })}
+            </div>
+            {pronTier ? (
+              <div className="mt-4">
+                <ul className="grid gap-2">
+                  {pronWords(pronTier).map((wd) => (
+                    <PronounceTierRow
+                      key={wd.word}
+                      wd={wd}
+                      ok={(pronOk[pronTier] ?? []).includes(wd.word.toLowerCase())}
+                      onToggle={(ok) =>
+                        setPronOk((prev) => {
+                          const cur = prev[pronTier] ?? [];
+                          const next = ok
+                            ? [...new Set([...cur, wd.word.toLowerCase()])]
+                            : cur.filter((w) => w !== wd.word.toLowerCase());
+                          return { ...prev, [pronTier]: next };
+                        })
+                      }
+                    />
+                  ))}
+                </ul>
+                <p className="mt-3 text-sm font-bold text-[var(--ink)]">
+                  已读对 {(pronOk[pronTier] ?? []).length} / {pronWords(pronTier).length} 词（通过需 ≥{" "}
+                  {PRON_TIERS.find((t) => t.key === pronTier)!.minCorrect} 个）
+                </p>
+                {pronPassed(pronTier) ? (
+                  <p className="mt-2 font-bold text-[var(--teal-dark)]">本档已通过 ✓</p>
+                ) : (
+                  <button
+                    type="button"
+                    disabled={(pronOk[pronTier] ?? []).length < PRON_TIERS.find((t) => t.key === pronTier)!.minCorrect}
+                    onClick={() => recordPronTier(pronTier)}
+                    className="mt-2 min-h-12 rounded-full bg-[var(--teal)] px-6 py-2 font-bold text-white disabled:opacity-40"
+                  >
+                    记为通过本档
+                  </button>
+                )}
+              </div>
+            ) : null}
+          </div>
+        ) : (
+          <div className="mt-5 rounded-[2rem] border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6">
+            <h2 className="font-display text-xl text-[var(--ink)]">{set.titleCn} · 发音</h2>
+            <p className="mt-1 leading-relaxed text-[var(--dim)]">
+              发音内容尚未提取（原站录音受限），先标待补，提取回来后开放。可以先在词卡上点「🔊 听」听每个词的发音。
+            </p>
+          </div>
+        )
       ) : null}
 
       {mode === "pronounce" && !ex && (
@@ -743,6 +985,44 @@ function PronounceRow({ wd }: { wd: Word }) {
         onClick={() => setState("again")}
         aria-pressed={state === "again"}
         className={`min-h-10 rounded-full px-4 py-1.5 text-sm font-bold ${state === "again" ? "bg-[var(--coral)] text-white" : "bg-[#fbe3da] text-[var(--coral)]"}`}
+      >
+        再练练
+      </button>
+    </li>
+  );
+}
+
+// 原站提取课发音档的受控行：读对状态由父组件持有（供“记为通过本档”计数用）
+function PronounceTierRow({ wd, ok, onToggle }: { wd: Word; ok: boolean; onToggle: (ok: boolean) => void }) {
+  return (
+    <li className="flex flex-wrap items-center gap-3 rounded-2xl border border-[var(--border)] bg-white px-4 py-3">
+      <button
+        type="button"
+        onClick={() => speak(wd.word)}
+        aria-label={`播放 ${wd.word} 的发音`}
+        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[var(--teal)] text-white"
+      >
+        🔊
+      </button>
+      <span className="min-w-0 flex-1">
+        <span className="block font-bold text-[var(--ink)]">
+          {wd.word} <span className="text-sm font-medium text-[var(--dim)]">{wd.phonetic}</span>
+        </span>
+        <span className="block text-sm text-[var(--dim)]">{wd.meaning}</span>
+      </span>
+      <button
+        type="button"
+        onClick={() => onToggle(true)}
+        aria-pressed={ok}
+        className={`min-h-10 rounded-full px-4 py-1.5 text-sm font-bold ${ok ? "bg-[var(--teal)] text-white" : "bg-[var(--mint)] text-[var(--teal-dark)]"}`}
+      >
+        读对了 ✓
+      </button>
+      <button
+        type="button"
+        onClick={() => onToggle(false)}
+        aria-pressed={!ok}
+        className={`min-h-10 rounded-full px-4 py-1.5 text-sm font-bold ${ok ? "bg-[#fbe3da] text-[var(--coral)]" : "bg-[var(--coral)] text-white"}`}
       >
         再练练
       </button>

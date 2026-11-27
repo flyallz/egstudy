@@ -78,16 +78,36 @@ export interface Word {
   usage?: string; // 用法说明（原站提取课的词卡背面展示）
 }
 
-// 原站提取的词汇课（词卡 / 练习 / 听写全部按原站内容与规则）：
-// 练习只收已提取的简单档，中等、困难档与发音待补；XP 按环节分别记账。
+// 原站提取的词汇课（词卡 / 练习 / 听写 / 发音全部按原站内容与规则）：
+// 练习三档与发音三档按已提取的课收录，未提取的档位留空（界面标待补）；XP 按环节分别记账。
 export interface ExtractedVocab {
   practiceEasy: QuizQuestion[]; // 简单档练习（原站顺序，含重复题，不去重）
+  practiceMedium?: QuizQuestion[]; // 中等档练习（原站顺序，含重复题，不去重）
+  practiceHard?: QuizQuestion[]; // 困难档练习（原站顺序，含重复题，不去重）
   dictationWords: string[]; // 听写词（原站顺序，每题 30 秒、最多听 3 遍、无文字解析）
+  pronEasy?: string[]; // 发音简单档词表（原站顺序）
+  pronMedium?: string[]; // 发音中等档词表（原站顺序）
+  pronHard?: string[]; // 发音困难档词表（原站顺序）
   cardsXp: number;
-  practiceXp: number;
+  practiceXp: number; // 简单档通过 XP
+  mediumXp?: number; // 中等档通过 XP（原站 +65），未提取为 undefined
+  hardXp?: number; // 困难档通过 XP（原站 +80），未提取为 undefined
   dictationXp: number;
-  totalStars: number; // 本课星数总格（如 10），当前可获：词卡 1 + 练习简单 1 + 听写 1
+  totalStars: number; // 本课星数总格（如 10）；当前可获：词卡 1 + 练习三档各 1 + 听写 1 + 发音三档各 1 = 8；原站 10 星口径另有 2 星未明（见 DATA-PLAN）
 }
+
+// 发音三档的原站规则（2026-11-28 第 1、2 课实测，两课一致）：
+// 简单 7 词、每词 ≥70%、1★，结果页要求至少读对 6/7；
+// 中等 8 词、每词 ≥80%、2★，至少读对 7/8；
+// 困难 10 词、每词 ≥85%、3★，至少读对 8/10。
+// 星数为原站难度星级；本课星数按环节计（每档通过各得 1 星），见 ExtractedVocab。
+// 发音通过奖励的 XP 原站任何位置均未显示，故不计 XP。
+export const PRON_TIERS = [
+  { key: "easy", label: "简单", threshold: 70, stars: 1, size: 7, minCorrect: 6 },
+  { key: "medium", label: "中等", threshold: 80, stars: 2, size: 8, minCorrect: 7 },
+  { key: "hard", label: "困难", threshold: 85, stars: 3, size: 10, minCorrect: 8 },
+] as const;
+export type PronTierKey = (typeof PRON_TIERS)[number]["key"];
 
 export interface VocabSet {
   id: string;

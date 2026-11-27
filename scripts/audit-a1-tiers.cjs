@@ -1,0 +1,117 @@
+// 核对 CEFR A1 第 1、2 课的中等 / 困难练习与发音三档（2026-11-28 原站提取）：
+// 题量、题型分布、难度标注、选择题答案按文字可解、连线右列为配对右值的精确排列、
+// 填空答案为本课词、发音词表为本课词的子集且音标与词卡一致、XP/星数字段、无越南语字符残留。
+const path = require('path');
+const esbuild = require('../local-run/node_modules/esbuild');
+
+async function loadCatalog() {
+  const result = await esbuild.build({
+    entryPoints: [path.join(__dirname, '../client/src/data/catalog.ts')],
+    bundle: true, platform: 'node', format: 'cjs', write: false, logLevel: 'silent',
+  });
+  const module = { exports: {} };
+  new Function('module', 'exports', result.outputFiles[0].text)(module, module.exports);
+  return module.exports;
+}
+
+// 简报中的发音页音标（原站实测），与词卡音标逐词比对
+const EXPECTED_IPA = {
+  actor: '/ˈæktə/', adult: '/ˈædʌlt/', actress: '/ˈæktrəs/', add: '/æd/', a: '/ə/',
+  activity: '/ækˈtɪvəti/', an: '/ən/', above: '/əˈbʌv/', address: '/əˈdres/',
+  action: '/ˈækʃn/', about: '/əˈbaʊt/', across: '/əˈkrɒs/',
+  always: '/ˈɔːlweɪz/', afraid: '/əˈfreɪd/', all: '/ɔːl/', again: '/əˈɡen/', air: '/eə/',
+  advice: '/ədˈvaɪs/', also: '/ˈɔːlsəʊ/', airport: '/ˈeəpɔːt/', agree: '/əˈɡriː/',
+  age: '/eɪdʒ/', ago: '/əˈɡəʊ/', after: '/ˈɑːftə/',
+};
+
+const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
+
+function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
+  const errors = [];
+  const kinds = {};
+  for (let i = 0; i < questions.length; i++) {
+    const q = questions[i];
+    const n = i + 1;
+    const kind = q.kind ?? 'choice';
+    kinds[kind] = (kinds[kind] ?? 0) + 1;
+    if (q.difficulty !== expectedDifficulty) errors.push(`${label} Q${n} difficulty=${q.difficulty}`);
+    if (kind === 'choice') {
+      if (!q.options || q.options.length < 2) errors.push(`${label} Q${n} options<2`);
+      else if (q.options.indexOf(q.options[q.answer]) < 0 || q.answer < 0 || q.answer >= q.options.length) errors.push(`${label} Q${n} answer index bad`);
+      // 答案按文字可解：answer 下标指向的选项必须非空
+      if (!q.options[q.answer]) errors.push(`${label} Q${n} empty answer option`);
+    } else if (kind === 'match') {
+      const rights = (q.pairs ?? []).map((p) => p.right);
+      const sorted = (arr) => [...arr].sort().join('|');
+      if (sorted(q.matchRight ?? []) !== sorted(rights)) errors.push(`${label} Q${n} matchRight not a permutation of pair rights`);
+      for (const p of q.pairs ?? []) {
+        if (!lessonWords.has(p.left.toLowerCase())) errors.push(`${label} Q${n} match left not a lesson word: ${p.left}`);
+      }
+    } else if (kind === 'blank') {
+      if (!lessonWords.has((q.answerText ?? '').toLowerCase())) errors.push(`${label} Q${n} fill answer not a lesson word: ${q.answerText}`);
+      // 常规填空：完整句里须含答案词；“按释义打词”题（题干即释义、无英文句）除外
+      const sentence = q.sentence ?? '';
+      const hasAnswerToken = sentence.split(/[^A-Za-z'-]+/).some((t) => t.toLowerCase() === (q.answerText ?? '').toLowerCase());
+      const isTypeWord = q.q.includes('写出意思是');
+      if (!hasAnswerToken && !isTypeWord) errors.push(`${label} Q${n} fill sentence lacks answer word`);
+      if (isTypeWord && hasAnswerToken) errors.push(`${label} Q${n} type-word sentence leaks the answer`);
+    } else {
+      errors.push(`${label} Q${n} unexpected kind ${kind}`);
+    }
+    if (!q.explain) errors.push(`${label} Q${n} missing explain`);
+  }
+  return { errors, kinds };
+}
+
+async function main() {
+  const { CEFR_LESSONS } = await loadCatalog();
+  let failures = 0;
+  for (const id of ['c-a1-1', 'c-a1-2']) {
+    const lesson = CEFR_LESSONS.find((s) => s.id === id);
+    const ex = lesson.extracted;
+    const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
+    const errors = [];
+    // 题量
+    if (ex.practiceEasy.length !== 16) errors.push(`easy count ${ex.practiceEasy.length}/16`);
+    if ((ex.practiceMedium ?? []).length !== 16) errors.push(`medium count ${(ex.practiceMedium ?? []).length}/16`);
+    if ((ex.practiceHard ?? []).length !== 10) errors.push(`hard count ${(ex.practiceHard ?? []).length}/10`);
+    if (ex.dictationWords.length !== 10) errors.push(`dictation count ${ex.dictationWords.length}/10`);
+    // XP / 星数
+    if (ex.cardsXp !== 35 || ex.practiceXp !== 50 || ex.mediumXp !== 65 || ex.hardXp !== 80 || ex.dictationXp !== 50) {
+      errors.push(`XP mismatch cards=${ex.cardsXp} easy=${ex.practiceXp} medium=${ex.mediumXp} hard=${ex.hardXp} dict=${ex.dictationXp}`);
+    }
+    if (ex.totalStars !== 10) errors.push(`totalStars ${ex.totalStars}/10`);
+    // 题目内容
+    const m = checkQuestions(`${id} medium`, ex.practiceMedium ?? [], lessonWords, '中等');
+    const h = checkQuestions(`${id} hard`, ex.practiceHard ?? [], lessonWords, '困难');
+    errors.push(...m.errors, ...h.errors);
+    // 发音词表：长度、子集、音标
+    const pron = [['easy', ex.pronEasy, 7], ['medium', ex.pronMedium, 8], ['hard', ex.pronHard, 10]];
+    for (const [key, list, size] of pron) {
+      if ((list ?? []).length !== size) errors.push(`pron ${key} count ${(list ?? []).length}/${size}`);
+      for (const w of list ?? []) {
+        if (!lessonWords.has(w.toLowerCase())) errors.push(`pron ${key} not a lesson word: ${w}`);
+        const wd = lesson.words.find((x) => x.word.toLowerCase() === w.toLowerCase());
+        if (EXPECTED_IPA[w] && wd && wd.phonetic !== EXPECTED_IPA[w]) {
+          errors.push(`pron ${key} IPA mismatch ${w}: stored ${wd.phonetic} vs brief ${EXPECTED_IPA[w]}`);
+        }
+        if (!EXPECTED_IPA[w]) errors.push(`pron ${key} word ${w} has no brief IPA to cross-check`);
+      }
+    }
+    // 无越南语字符：新档题目与发音词表
+    const newText = JSON.stringify([ex.practiceMedium, ex.practiceHard, ex.pronEasy, ex.pronMedium, ex.pronHard]);
+    if (VIETNAMESE.test(newText)) errors.push('Vietnamese characters found in new tier data');
+    // 第 1 课中等第 10 题：a 的配对须为正确含义“辅音前”（原站右列误写“元音前”，按反馈解释收录）
+    if (id === 'c-a1-1') {
+      const q10 = (ex.practiceMedium ?? [])[9];
+      const pairA = (q10?.pairs ?? []).find((p) => p.left === 'a');
+      if (pairA?.right !== '一个（不定冠词，用于辅音前）') errors.push(`L1 M10 pair for a is not the correct meaning: ${pairA?.right}`);
+    }
+    failures += errors.length;
+    console.log(`${id}: medium kinds ${JSON.stringify(m.kinds)} | hard kinds ${JSON.stringify(h.kinds)} | ${errors.length} errors${errors.length ? ` (${errors.slice(0, 10).join('; ')})` : ''}`);
+  }
+  console.log(failures === 0 ? 'AUDIT PASS' : `AUDIT FAIL: ${failures} errors`);
+  if (failures) process.exitCode = 1;
+}
+
+main().catch((error) => { console.error(error); process.exitCode = 1; });

@@ -362,9 +362,18 @@ export const Actions = {
       const prog = await touchStudyDay(ctx, args.today);
       const answered = args.detail.length > 0 ? args.detail.filter((d) => d.picked !== null).length : Math.min(args.correct, args.total);
       const score = args.total > 0 ? Math.round((args.correct / args.total) * 100) : 0;
-      const passScore = args.kind === "grammar" && args.difficulty === "困难" ? 100 : 80;
+      // 困难档一律须满分才通过（原站规则；语法与词汇提取课均如此）
+      const passScore = args.difficulty === "困难" ? 100 : 80;
       const passed = !args.interrupted && score >= passScore;
-      const diffStars = args.difficulty === "简单" ? 1 : args.difficulty === "中等" ? 2 : args.difficulty === "困难" ? 3 : 0;
+      // 星数：语法按难度星级（简单 1 / 中等 2 / 困难 3）；
+      // 原站提取的词汇分项课时（lessonId 带 #，如 #practice-medium / #pronounce-easy）
+      // 按环节计，每通过一档得 1 星——与原站路线图每课 5/10 星的口径一致
+      // （词卡 1 + 练习三档各 1 + 听写 1，见 content.ts 的 ExtractedVocab 注释）。
+      const isExtractedVocabPart =
+        args.lessonId.includes("#") && (args.kind === "vocab-cefr" || args.kind === "vocab-topic");
+      const diffStars = isExtractedVocabPart
+        ? passed ? 1 : 0
+        : args.difficulty === "简单" ? 1 : args.difficulty === "中等" ? 2 : args.difficulty === "困难" ? 3 : 0;
       const stars = passed ? diffStars : 0;
 
       await db.insert(schema.attempts).values({
@@ -383,8 +392,10 @@ export const Actions = {
       await logEvent(ctx, args.today, "lesson", 1);
 
       let gained = 0;
-      if (!args.interrupted && args.kind !== "placement" && args.maxXp > 0) {
-        const earned = Math.round((args.maxXp * score) / 100);
+      // 课时进度（最佳成绩）每次未中断的尝试都记，XP 只在 maxXp > 0 时发：
+      // 发音档原站不显示 XP 奖励、记 maxXp 0，但仍需留最佳成绩供“通过”判定用。
+      if (!args.interrupted && args.kind !== "placement") {
+        const earned = args.maxXp > 0 ? Math.round((args.maxXp * score) / 100) : 0;
         const existing = await db
           .select()
           .from(schema.lessonProgress)

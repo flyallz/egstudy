@@ -182,9 +182,16 @@ export function App() {
   }, [data, completedMap]);
 
   // 原站提取课的环节通过状态（练习 / 听写记在分项课时上）
+  // practice = 简单档（解锁听写）；practiceMedium / practiceHard = 中等 / 困难档（困难须满分）；
+  // pronEasy / pronMedium / pronHard = 发音三档（读对够数：6/7、7/8、8/10）
   const componentPassedFor = (id: string) => ({
     practice: (completedMap.get(`${id}#practice`)?.bestScore ?? 0) >= 80,
+    practiceMedium: (completedMap.get(`${id}#practice-medium`)?.bestScore ?? 0) >= 80,
+    practiceHard: (completedMap.get(`${id}#practice-hard`)?.bestScore ?? 0) >= 100,
     dictation: (completedMap.get(`${id}#dictation`)?.bestScore ?? 0) >= 80,
+    pronEasy: (completedMap.get(`${id}#pronounce-easy`)?.bestScore ?? 0) >= 80,
+    pronMedium: (completedMap.get(`${id}#pronounce-medium`)?.bestScore ?? 0) >= 80,
+    pronHard: (completedMap.get(`${id}#pronounce-hard`)?.bestScore ?? 0) >= 80,
   });
 
   const marksMap = useMemo(() => {
@@ -1070,17 +1077,26 @@ function VocabModal({
   set: VocabSet;
   stats?: LessonStats;
   cardsDone: boolean;
-  componentPassed?: { practice: boolean; dictation: boolean };
+  componentPassed?: {
+    practice: boolean;
+    dictation: boolean;
+    practiceMedium?: boolean;
+    practiceHard?: boolean;
+    pronEasy?: boolean;
+    pronMedium?: boolean;
+    pronHard?: boolean;
+  };
   onClose: () => void;
   onOpen: (mode: "cards" | "practice" | "dictation" | "pronounce") => void;
 }) {
   const ex = set.extracted;
+  const hasPron = !!ex && (!!ex.pronEasy?.length || !!ex.pronMedium?.length || !!ex.pronHard?.length);
   const modes: { key: "cards" | "practice" | "dictation" | "pronounce"; label: string; locked: boolean }[] = ex
     ? [
         { key: "cards", label: "学卡片", locked: false },
         { key: "practice", label: ex.practiceEasy.length ? "练习" : "练习（待补）", locked: !cardsDone || ex.practiceEasy.length === 0 },
         { key: "dictation", label: ex.dictationWords.length ? "听写" : "听写（待补）", locked: !(componentPassed?.practice ?? false) || ex.dictationWords.length === 0 },
-        { key: "pronounce", label: "发音（待补）", locked: true },
+        { key: "pronounce", label: hasPron ? "发音" : "发音（待补）", locked: !cardsDone || !hasPron },
       ]
     : [
         { key: "cards", label: "学卡片", locked: false },
@@ -1088,6 +1104,20 @@ function VocabModal({
         { key: "dictation", label: "听写", locked: !cardsDone },
         { key: "pronounce", label: "发音", locked: !cardsDone },
       ];
+  // 本课当前可获星数（按环节计）：词卡 1 + 练习三档各 1 + 听写 1 + 发音三档各 1；XP 合计不含发音（原站未标）
+  const attainableStars = ex
+    ? 1 +
+      (ex.practiceEasy.length ? 1 : 0) +
+      (ex.practiceMedium ? 1 : 0) +
+      (ex.practiceHard ? 1 : 0) +
+      (ex.dictationWords.length ? 1 : 0) +
+      (ex.pronEasy?.length ? 1 : 0) +
+      (ex.pronMedium?.length ? 1 : 0) +
+      (ex.pronHard?.length ? 1 : 0)
+    : 0;
+  const totalXp = ex
+    ? ex.cardsXp + ex.practiceXp + (ex.mediumXp ?? 0) + (ex.hardXp ?? 0) + ex.dictationXp
+    : 0;
   return (
     <div className="animate-backdrop-in fixed inset-0 z-50 flex items-end justify-center bg-black/50 p-0 sm:items-center sm:p-4" role="dialog" aria-modal="true" aria-label={`词汇课：${set.titleCn}`}>
       <div className="animate-modal-in w-full max-w-lg rounded-t-[2rem] bg-[var(--surface)] p-6 sm:rounded-[2rem]">
@@ -1104,7 +1134,9 @@ function VocabModal({
           {ex
             ? ex.practiceEasy.length === 0
               ? `原站的 ${set.words.length} 张词卡已收录并译成中文；练习、听写和发音题目待补。学完词卡可得 +${ex.cardsXp} XP。`
-              : `学完词卡 +${ex.cardsXp} XP 并解锁练习；练习（简单档）通过 +${ex.practiceXp} XP、1 星，解锁听写；听写通过 +${ex.dictationXp} XP、1 星。本课共 +${ex.cardsXp + ex.practiceXp + ex.dictationXp} XP、3/${ex.totalStars} 星（中等、困难档与发音待补）。`
+              : ex.practiceMedium && ex.practiceHard && hasPron
+                ? `学完词卡 +${ex.cardsXp} XP 并解锁练习与发音；练习三档通过各 +${ex.practiceXp}/+${ex.mediumXp}/+${ex.hardXp} XP、1 星（困难档须满分），简单档通过解锁听写；听写通过 +${ex.dictationXp} XP、1 星；发音三档各通过得 1 星（XP 未标）。本课共 +${totalXp} XP、${attainableStars}/${ex.totalStars} 星。`
+                : `学完词卡 +${ex.cardsXp} XP 并解锁练习；练习（简单档）通过 +${ex.practiceXp} XP、1 星，解锁听写；听写通过 +${ex.dictationXp} XP、1 星。本课共 +${ex.cardsXp + ex.practiceXp + ex.dictationXp} XP、3/${ex.totalStars} 星（中等、困难档与发音待补）。`
             : `学完本课全部卡片即算通过（+${VOCAB_XP} XP），练习、听写、发音随即解锁。`}
           {stats ? ` 你已尝试 ${stats.attempts} 次，最佳成绩 ${stats.bestScore} 分。` : ""}
         </p>

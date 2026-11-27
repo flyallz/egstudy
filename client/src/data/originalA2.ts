@@ -1,35 +1,35 @@
-// A2 第 1–40 课：词条、词性、英文例句按原站 CSV 核对；课次边界按原站每课词数重排；第 1–8 课音标按原站词库逐张核对，第 9–40 课音标待核。
+// A2 第 1–40 课：词条、词性、英文例句按原站 CSV 核对；课次边界按原站每课词数重排；第 1–2 课音标与例句已按原站卡片正面逐张核对（2026-11-28），第 3–8 课音标按原站词库逐张核对，第 9–40 课音标待核。
 // 释义与用法译自原站越南语字段。原站学卡顺序每次进入会重排，故这里按词库顺序存储。
 export type OriginalA2Word = [string, string, string, string, string, string, string];
 
-// 第 1 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 1 课：2026-11-28 原站逐张核对——词集一致；accident、actually、active 音标无重音符（词库有，照原站改）；act 例 2 原站为 acted（词库为 acts，照原站改）；able 音标简报卡片列表作 /eɪbl/ 但其“已放大核对”清单未列，本地沿用词库的 /ˈeɪbl/，留待复核。
 export const A2_FIRST_LESSON: OriginalA2Word[] = [
   ["ability", "/əˈbɪləti/", "名词", "能力；本领", "可数名词；the ability to do something = 做某事的能力", "She has the ability to learn languages fast.", "Reading ability improves with practice."],
   ["able", "/ˈeɪbl/", "形容词", "能够的；有能力的", "be able to do something = 能做某事；可用于 can 不适用的时态", "I was able to finish the work on time.", "He is able to swim across the lake."],
   ["abroad", "/əˈbrɔːd/", "副词", "在国外；到国外", "副词，前面不用介词：说 go abroad，不说 go to abroad", "My sister is studying abroad.", "They go abroad every summer."],
   ["accept", "/əkˈsept/", "动词", "接受；答应", "动词；与 refuse（拒绝）相反", "She accepted the job offer.", "Please accept my apology."],
-  ["accident", "/ˈæksɪdənt/", "名词", "事故；意外事件", "可数名词；by accident = 偶然地", "There was an accident on the main road.", "I found the key by accident."],
+  ["accident", "/æksɪdənt/", "名词", "事故；意外事件", "可数名词；by accident = 偶然地", "There was an accident on the main road.", "I found the key by accident."],
   ["according to", "/əˈkɔːdɪŋ tuː/", "介词", "根据；按照", "复合介词，用于引用他人或其他来源的信息", "According to the map, the hotel is near here.", "According to my teacher, the test is on Friday."],
   ["achieve", "/əˈtʃiːv/", "动词", "实现；取得", "动词；常与 goal、result、success 搭配", "She achieved a high score in the exam.", "We achieved our sales target this month."],
-  ["act", "/ækt/", "动词", "行动；表演", "动词；act as = 担任，起……的作用", "We must act quickly to save water.", "He acts in a popular TV series."],
-  ["active", "/ˈæktɪv/", "形容词", "活跃的；积极的", "形容词；与 inactive（不活跃的）相反", "My grandmother is still very active.", "She is an active member of the club."],
-  ["actually", "/ˈæktʃuəli/", "副词", "实际上；其实", "副词，用于说明事实与听者先前所想的不同", "It looks hard, but it is actually easy.", "I thought he was Korean; actually he is Japanese."],
+  ["act", "/ækt/", "动词", "行动；表演", "动词；act as = 担任，起……的作用", "We must act quickly to save water.", "He acted in a popular TV series."],
+  ["active", "/æktɪv/", "形容词", "活跃的；积极的", "形容词；与 inactive（不活跃的）相反", "My grandmother is still very active.", "She is an active member of the club."],
+  ["actually", "/æktʃuəli/", "副词", "实际上；其实", "副词，用于说明事实与听者先前所想的不同", "It looks hard, but it is actually easy.", "I thought he was Korean; actually he is Japanese."],
   ["advantage", "/ədˈvɑːntɪdʒ/", "名词", "优势；有利条件", "可数名词；与 disadvantage（劣势）相反", "Living near school is a big advantage.", "Knowing English is an advantage at work."],
   ["adventure", "/ədˈventʃə/", "名词", "冒险；奇遇", "可数名词；常用 go on an adventure = 去冒险", "Our trip to the mountains was a real adventure.", "He wrote a book about his adventures at sea."],
 ];
-// 第 2 课：英文内容按原站 CSV 顺序、课次词数重排；第 9–40 课音标尚待原站逐张核对。
+// 第 2 课：2026-11-28 原站逐张核对——词集一致；advertising、almost、airline、advertise 音标无重音符（词库有，照原站改）；all right 音标原站为 /ɔːl ˈraɪt/（词库缺重音符，照原站改）；advertise 例 2 原站为 advertise（词库为 advertised，照原站改）。
 export const A2_SECOND_LESSON: OriginalA2Word[] = [
-  ["advertise", "/ˈædvətaɪz/", "动词", "做广告；刊登广告", "动词；advertise a product = 为产品做广告；advertise for staff = 登广告招人", "The company advertises on television.", "They advertised for a new cook."],
+  ["advertise", "/ædvətaɪz/", "动词", "做广告；刊登广告", "动词；advertise a product = 为产品做广告；advertise for staff = 登广告招人", "The company advertises on television.", "They advertise for a new cook."],
   ["advertisement", "/ədˈvɜːtɪsmənt/", "名词", "广告；广告内容", "可数名词，常缩写为 ad", "I saw an advertisement for cheap flights.", "The advertisement was in yesterday's newspaper."],
-  ["advertising", "/ˈædvətaɪzɪŋ/", "名词", "广告活动；广告业", "不可数名词", "The shop spends a lot on advertising.", "She works in advertising."],
+  ["advertising", "/ædvətaɪzɪŋ/", "名词", "广告活动；广告业", "不可数名词", "The shop spends a lot on advertising.", "She works in advertising."],
   ["affect", "/əˈfekt/", "动词", "影响", "及物动词，后面直接接宾语；不用 affect to", "Bad weather affects the harvest.", "The noise affects my sleep."],
   ["against", "/əˈɡenst/", "介词", "反对；与……相反；靠着", "介词；play against someone = 与某人比赛", "Our team plays against theirs on Sunday.", "He leaned his bike against the wall."],
   ["ah", "/ɑː/", "感叹词", "啊；哦", "表示恍然明白或惊讶的感叹词", "Ah, now I understand.", "Ah, that smells wonderful!"],
-  ["airline", "/ˈeəlaɪn/", "名词", "航空公司", "可数名词", "The airline lost my suitcase.", "Which airline are you flying with?"],
+  ["airline", "/eəlaɪn/", "名词", "航空公司", "可数名词", "The airline lost my suitcase.", "Which airline are you flying with?"],
   ["alive", "/əˈlaɪv/", "形容词", "活着的；仍在世的", "通常作表语，放在系动词后；不直接放在名词前", "The fish is still alive.", "His grandparents are both alive."],
-  ["all right", "/ɔːl raɪt/", "形容词", "没事的；可以的；好的", "可作形容词或感叹词；口语中也写作 alright", "Are you all right after the fall?", "All right, I will do it."],
+  ["all right", "/ɔːl ˈraɪt/", "形容词", "没事的；可以的；好的", "可作形容词或感叹词；口语中也写作 alright", "Are you all right after the fall?", "All right, I will do it."],
   ["allow", "/əˈlaʊ/", "动词", "允许", "allow somebody to do something = 允许某人做某事", "My parents allow me to stay up late on Friday.", "Smoking is not allowed here."],
-  ["almost", "/ˈɔːlməʊst/", "副词", "几乎；差点", "副词，通常放在所修饰的词前面", "It is almost ten o'clock.", "I almost missed the bus."],
+  ["almost", "/ɔːlməʊst/", "副词", "几乎；差点", "副词，通常放在所修饰的词前面", "It is almost ten o'clock.", "I almost missed the bus."],
   ["alone", "/əˈləʊn/", "形容词", "独自的；独自地", "可作形容词或副词，通常放在动词后面", "She lives alone in a small flat.", "I do not like eating alone."],
   ["along", "/əˈlɒŋ/", "介词", "沿着", "介词，表示沿着某物的长度方向移动", "We walked along the river.", "There are shops along this street."],
 ];
