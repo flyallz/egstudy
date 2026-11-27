@@ -9307,6 +9307,117 @@ if (a2l12) {
   };
 }
 
+// CEFR A2 第 13、14 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题）。词卡音标按原站改 3 处（原站为准）；第 13 课
+// 音标 0 处改动——自第 13 课起原站首音节重读也显示 ˈ（cupboard、curly、cycle、daily、danger、data、
+// definitely、dentist、desert、diary、differently、digital），与第 1–12 课“首音节重读一般不标”不同，
+// 按每课实测收录，不套用旧规律。两处例句按原站改时态（原站卡片背面遮住目标词，简报按越南语译文还原为
+// 现在时）：cycle 例 2 “They cycled around the lake.” → “They cycle around the lake.”、
+// disagree 例 2 “The two doctors disagreed about the cause.” → “The two doctors disagree about the cause.”。
+// 练习中有跨课干扰项（原站原样）：第 13 课第 6 题选项 doctor、第 7 题选项“数字的；数码的”；
+// 第 14 课第 2 题选项 death/decide、第 12 题选项 depend/danger、第 14 题选项 design、
+// 第 15 题选项 dentist/degree——照原站收录。
+const CEFR_A2_L13_PRACTICE: QuizQuestion[] = [
+  tfQ("“dead”的意思是“死的；没电的”，对还是错？", "错", "“dead”的意思是“死的；没电的”。“决定；抉择”是“decision”的意思。"),
+  chQ("哪个单词的意思是“危险；危险因素”？", ["data", "danger", "deal", "dead"], "danger", "“danger”的意思是“危险；危险因素”。例句：The driver was in danger."),
+  matchQ(
+    [["depend", "取决于；依靠"], ["cry", "哭；大声喊叫"], ["cupboard", "橱柜；储物柜"], ["curly", "卷曲的；鬈曲的"]],
+    ["取决于；依靠", "哭；大声喊叫", "橱柜；储物柜", "卷曲的；鬈曲的"],
+    "depend = 取决于；依靠 · cry = 哭；大声喊叫 · cupboard = 橱柜；储物柜 · curly = 卷曲的；鬈曲的",
+  ),
+  chQ("“death”是什么意思？", ["决定；抉择", "肯定；确实；一定", "深的；深沉的", "死亡；去世"], "死亡；去世", "“death”的意思是“死亡；去世”。例句：His death shocked the whole village."),
+  tfQ("“decision”的意思是“决定；抉择”，对还是错？", "对", "“decision”的意思是“决定；抉择”。"),
+  chQ("选一个意思是“牙医”的单词完成句子：I go to the _____ twice a year.", ["department", "dentist", "degree", "doctor"], "dentist", "“dentist”的意思是“牙医”。例句：I go to the dentist twice a year."),
+  chQ("“definitely”是什么意思？", ["数字的；数码的", "深的；深沉的", "死的；没电的", "肯定；确实；一定"], "肯定；确实；一定", "“definitely”的意思是“肯定；确实；一定”。例句：That is definitely the right answer."),
+  fillQ(
+    "He opened the _____ to look for a clean coffee mug.",
+    "He opened the cupboard to look for a clean coffee mug.",
+    "cupboard",
+    "“cupboard” = 橱柜；储物柜。He opened the cupboard to look for a clean coffee mug.",
+  ),
+  tfQ("“cry”的意思是“哭；大声喊叫”，对还是错？", "对", "“cry”的意思是“哭；大声喊叫”。"),
+  chQ("“daily”是什么意思？", ["每日的；每天的", "橱柜；储物柜", "卷曲的；鬈曲的", "深的；深沉的"], "每日的；每天的", "“daily”的意思是“每日的；每天的”。例句：She takes a daily walk."),
+  matchQ(
+    [["department", "部门；院系"], ["depend", "取决于；依靠"], ["cry", "哭；大声喊叫"], ["cupboard", "橱柜；储物柜"]],
+    ["部门；院系", "取决于；依靠", "哭；大声喊叫", "橱柜；储物柜"],
+    "department = 部门；院系 · depend = 取决于；依靠 · cry = 哭；大声喊叫 · cupboard = 橱柜；储物柜",
+  ),
+  chQ("选一个意思是“学位；度”的单词完成句子：She has a _____ in history.", ["data", "department", "degree", "dentist"], "degree", "“degree”的意思是“学位；度”。例句：She has a degree in history."),
+  tfQ("“curly”的意思是“危险；危险因素”，对还是错？", "错", "“curly”的意思是“卷曲的；鬈曲的”。“危险；危险因素”是“danger”的意思。"),
+  chQ("选一个意思是“深的；深沉的”的单词完成句子：The river is very _____ here.", ["deal", "death", "decision", "deep"], "deep", "“deep”的意思是“深的；深沉的”。例句：The river is very deep here."),
+  chQ("选一个意思是“处理；应对”的单词完成句子：I will _____ this problem today.", ["deal", "danger", "dead", "degree"], "deal", "“deal”的意思是“处理；应对”。例句：I will deal with this problem today."),
+  fillQ(
+    "The _____ shows a clear trend.",
+    "The data shows a clear trend.",
+    "data",
+    "“data” = 数据；资料。The data shows a clear trend.",
+  ),
+];
+
+const a2l13 = CEFR_LESSONS.find((s) => s.id === "c-a2-13");
+if (a2l13) {
+  a2l13.blurb = "CEFR A2 第 13 课（原站内容）：17 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l13.extracted = {
+    practiceEasy: CEFR_A2_L13_PRACTICE,
+    dictationWords: ["data", "curly", "death", "definitely", "cry", "decision", "cupboard", "dead", "degree", "deal"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L14_PRACTICE: QuizQuestion[] = [
+  tfQ("“direct”的意思是“不同意；意见不合”，对还是错？", "错", "“direct”的意思是“直接的；直达的”。“不同意；意见不合”是“disagree”的意思。"),
+  chQ("哪个单词的意思是“沙漠”？", ["death", "desert", "decide", "degree"], "desert", "“desert”的意思是“沙漠”。例句：Few plants grow in the desert."),
+  matchQ(
+    [["diary", "日记；日程本"], ["differently", "不同地；以另一种方式"], ["digital", "数字的；数码的"], ["direct", "直接的；直达的"]],
+    ["日记；日程本", "不同地；以另一种方式", "数字的；数码的", "直接的；直达的"],
+    "diary = 日记；日程本 · differently = 不同地；以另一种方式 · digital = 数字的；数码的 · direct = 直接的；直达的",
+  ),
+  chQ("“director”是什么意思？", ["设计师", "消失；不见", "侦探；调查员", "主管；董事；导演"], "主管；董事；导演", "“director”的意思是“主管；董事；导演”。例句：Who is the director of this film?"),
+  tfQ("“device”的意思是“数字的；数码的”，对还是错？", "错", "“device”的意思是“设备；装置”。“数字的；数码的”是“digital”的意思。"),
+  chQ("哪个单词的意思是“灾难；惨败”？", ["detective", "device", "disaster", "develop"], "disaster", "“disaster”的意思是“灾难；惨败”。例句：The flood was a disaster for the village."),
+  chQ("“dessert”是什么意思？", ["发展；培养；冲洗（照片）", "沙漠", "不同地；以另一种方式", "甜点；餐后甜食"], "甜点；餐后甜食", "“dessert”的意思是“甜点；餐后甜食”。例句：We had ice cream for dessert."),
+  // 原站填空接受原形 discover，完整句为过去式 discovered（与第 6 课 behaved 同类，屈折形式照原站收录）。
+  fillQ(
+    "Scientists _____ a new planet.",
+    "Scientists discovered a new planet.",
+    "discover",
+    "“discover” = 发现；查明。Scientists discovered a new planet.",
+  ),
+  tfQ("“develop”的意思是“发展；培养；冲洗（照片）”，对还是错？", "对", "“develop”的意思是“发展；培养；冲洗（照片）”。"),
+  chQ("“disagree”是什么意思？", ["数字的；数码的", "不同意；意见不合", "方向；路线指引", "设计师"], "不同意；意见不合", "“disagree”的意思是“不同意；意见不合”。例句：I disagree with that idea."),
+  matchQ(
+    [["designer", "设计师"], ["dessert", "甜点；餐后甜食"], ["destroy", "毁坏；摧毁"], ["detective", "侦探；调查员"]],
+    ["设计师", "甜点；餐后甜食", "毁坏；摧毁", "侦探；调查员"],
+    "designer = 设计师 · dessert = 甜点；餐后甜食 · destroy = 毁坏；摧毁 · detective = 侦探；调查员",
+  ),
+  chQ("选一个意思是“不同地；以另一种方式”的单词完成句子：He sees the problem _____.", ["depend", "differently", "disagree", "danger"], "differently", "“differently”的意思是“不同地；以另一种方式”。例句：He sees the problem differently."),
+  tfQ("“destroy”的意思是“毁坏；摧毁”，对还是错？", "对", "“destroy”的意思是“毁坏；摧毁”。"),
+  chQ("选一个意思是“方向；路线指引”的单词完成句子：We walked in the wrong _____.", ["destroy", "detective", "design", "direction"], "direction", "“direction”的意思是“方向；路线指引”。例句：We walked in the wrong direction."),
+  chQ("选一个意思是“数字的；数码的”的单词完成句子：Children need _____ skills.", ["dentist", "degree", "disagree", "digital"], "digital", "“digital”的意思是“数字的；数码的”。例句：Children need digital skills."),
+  fillQ(
+    "She reads _____ stories.",
+    "She reads detective stories.",
+    "detective",
+    "“detective” = 侦探；调查员。She reads detective stories.",
+  ),
+];
+
+const a2l14 = CEFR_LESSONS.find((s) => s.id === "c-a2-14");
+if (a2l14) {
+  a2l14.blurb = "CEFR A2 第 14 课（原站内容）：17 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l14.extracted = {
+    practiceEasy: CEFR_A2_L14_PRACTICE,
+    dictationWords: ["direct", "discover", "disagree", "develop", "designer", "disaster", "desert", "digital", "dessert", "differently"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;
