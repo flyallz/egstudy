@@ -59,6 +59,16 @@ const EXPECTED_IPA = {
   company: '/ˈkʌmpəni/', cold: '/kəʊld/', correct: '/kəˈrekt/', come: '/kʌm/',
   concert: '/ˈkɒnsət/', computer: '/kəmˈpjuːtə/', conversation: '/ˌkɒnvəˈseɪʃn/',
   cool: '/kuːl/',
+  create: '/kriˈeɪt/', dance: '/dɑːns/', customer: '/ˈkʌstəmə(r)/',
+  dangerous: '/ˈdeɪndʒərəs/', cup: '/kʌp/', cream: '/kriːm/', could: '/kʊd/',
+  course: '/kɔːs/', dancing: '/ˈdɑːnsɪŋ/', cousin: '/ˈkʌzn/', cut: '/kʌt/',
+  dancer: '/ˈdɑːnsə/', dad: '/dæd/', cow: '/kaʊ/', country: '/ˈkʌntri/',
+  culture: '/ˈkʌltʃə/',
+  dark: '/dɑːk/', December: '/dɪˈsembə/', decide: '/dɪˈsaɪd/',
+  describe: '/dɪˈskraɪb/', dialogue: '/ˈdaɪəlɒɡ/', delicious: '/dɪˈlɪʃəs/',
+  dictionary: '/ˈdɪkʃənri/', design: '/dɪˈzaɪn/', date: '/deɪt/',
+  description: '/dɪˈskrɪpʃn/', detail: '/ˈdiːteɪl/', daughter: '/ˈdɔːtə/',
+  diet: '/ˈdaɪət/', day: '/deɪ/', die: '/daɪ/', dear: '/dɪə/', desk: '/desk/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -89,7 +99,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
       // 常规填空：完整句里须含答案词（允许复数形式，如 L5 困难第 9 题句中 bananas 对应 banana）；“按释义打词”题（题干即释义、无英文句）除外
       const sentence = q.sentence ?? '';
       const ans = (q.answerText ?? '').toLowerCase();
-      const hasAnswerToken = sentence.split(/[^A-Za-z'-]+/).some((t) => { const tl = t.toLowerCase(); return tl === ans || tl === ans + 's' || tl === ans + 'es'; });
+      const hasAnswerToken = sentence.split(/[^A-Za-z'-]+/).some((t) => { const tl = t.toLowerCase().replace(/^'+|'+$/g, ''); return tl === ans || tl === ans + 's' || tl === ans + 'es'; });
       const isTypeWord = q.q.includes('写出意思是');
       if (!hasAnswerToken && !isTypeWord) errors.push(`${label} Q${n} fill sentence lacks answer word`);
       if (isTypeWord && hasAnswerToken) errors.push(`${label} Q${n} type-word sentence leaks the answer`);
@@ -104,7 +114,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));

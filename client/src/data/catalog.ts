@@ -5424,6 +5424,116 @@ const CEFR_A1_L12_PRON_EASY: string[] = ["correct", "cost", "colour", "concert",
 const CEFR_A1_L12_PRON_MEDIUM: string[] = ["cooking", "come", "cold", "computer", "compare", "common", "college", "concert"];
 const CEFR_A1_L12_PRON_HARD: string[] = ["computer", "cold", "come", "complete", "compare", "company", "colour", "concert", "conversation", "cool"];
 
+// CEFR A1 第 13、14 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空），
+// 发音三档词表按原站呈现顺序。原站题干与反馈为越南语原文，此处译成中文；英文例句照录原站卡片 ex1；
+// 答案按答案文字定位，不按字母。第 13 课发音三档合起来漏 customer 与 dance，第 14 课漏 delicious、
+// date 与 detail（原站词表安排，不补编）。
+const CEFR_A1_L13_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“cow”是什么意思？", ["创造；创作", "母牛", "奶油；奶油色", "文化"], "母牛", "“cow”的意思是“母牛”。例句：The farmer has ten cows."),
+  matchQM(
+    [["dance", "跳舞；（名词）舞蹈"], ["dancer", "舞者"], ["dangerous", "危险的"], ["could", "能（can 的过去式）；用于礼貌请求"]],
+    ["能（can 的过去式）；用于礼貌请求", "危险的", "跳舞；（名词）舞蹈", "舞者"],
+    "dance = 跳舞；（名词）舞蹈 · dancer = 舞者 · dangerous = 危险的 · could = 能（can 的过去式）；用于礼貌请求",
+  ),
+  fillQM("She poured hot tea into a ____ and held it by the handle.", "She poured hot tea into a cup and held it by the handle.", "cup", "“cup”= 杯子。She poured hot tea into a cup and held it by the handle."),
+  chQM("“dad”是什么意思？", ["文化", "爸爸", "表兄弟姐妹；堂兄弟姐妹", "能（can 的过去式）；用于礼貌请求"], "爸爸", "“dad”的意思是“爸爸”。例句：My dad works in a bank."),
+  chQM("哪个单词的意思是“能（can 的过去式）；用于礼貌请求”？", ["create", "culture", "cow", "could"], "could", "“could”的意思是“能（can 的过去式）；用于礼貌请求”。例句：She could swim when she was five."),
+  matchQM(
+    [["customer", "顾客"], ["cut", "切；割"], ["dad", "爸爸"], ["dance", "跳舞；（名词）舞蹈"]],
+    ["跳舞；（名词）舞蹈", "切；割", "爸爸", "顾客"],
+    "customer = 顾客 · cut = 切；割 · dad = 爸爸 · dance = 跳舞；（名词）舞蹈",
+  ),
+  fillQM("My dad put fresh ____ on the fruit cake.", "My dad put fresh cream on the fruit cake.", "cream", "“cream”= 奶油；奶油色。My dad put fresh cream on the fruit cake."),
+  fillQM("This English ____ runs from Monday to Friday for eight weeks.", "This English course runs from Monday to Friday for eight weeks.", "course", "“course”= 课程。This English course runs from Monday to Friday for eight weeks."),
+  chQM("选一个意思是“跳舞”的单词完成句子：_____ is fun, but my legs get tired quickly.", ["dad", "culture", "customer", "dancing"], "dancing", "“dancing”的意思是“跳舞”。例句：I love dancing."),
+  matchQM(
+    [["country", "国家；乡下"], ["course", "课程"], ["cousin", "表兄弟姐妹；堂兄弟姐妹"], ["cow", "母牛"]],
+    ["表兄弟姐妹；堂兄弟姐妹", "课程", "母牛", "国家；乡下"],
+    "country = 国家；乡下 · course = 课程 · cousin = 表兄弟姐妹；堂兄弟姐妹 · cow = 母牛",
+  ),
+  fillQM("Do not stand near the edge of the cliff because it is very ____.", "Do not stand near the edge of the cliff because it is very dangerous.", "dangerous", "“dangerous”= 危险的。Do not stand near the edge of the cliff because it is very dangerous."),
+  chQM("“cut”是什么意思？", ["奶油；奶油色", "切；割", "课程", "文化"], "切；割", "“cut”的意思是“切；割”。例句：Please cut the paper in half."),
+  chQM("哪个单词的意思是“文化”？", ["dance", "dancer", "course", "culture"], "culture", "“culture”的意思是“文化”。例句：I want to learn about Japanese culture."),
+  matchQM(
+    [["create", "创造；创作"], ["culture", "文化"], ["cup", "杯子"], ["customer", "顾客"]],
+    ["杯子", "创造；创作", "文化", "顾客"],
+    "create = 创造；创作 · culture = 文化 · cup = 杯子 · customer = 顾客",
+  ),
+  fillQM("My sister is a ballet ____ and she performs on stage every weekend.", "My sister is a ballet dancer and she performs on stage every weekend.", "dancer", "“dancer”= 舞者。My sister is a ballet dancer and she performs on stage every weekend."),
+  chQM("哪个单词的意思是“表兄弟姐妹；堂兄弟姐妹”？", ["cut", "cow", "cousin", "cream"], "cousin", "“cousin”的意思是“表兄弟姐妹；堂兄弟姐妹”。例句：My cousin lives in Hanoi."),
+];
+
+const CEFR_A1_L13_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“customer”是什么意思？", ["切；割", "顾客", "跳舞；（名词）舞蹈", "爸爸"], "顾客", "“customer”的意思是“顾客”。例句：The shop has many customers."),
+  fillQH("Food, music and traditional clothes are all part of a community's ____.", "Food, music and traditional clothes are all part of a community's culture.", "culture", "“culture”= 文化。Food, music and traditional clothes are all part of a community's culture."),
+  chQH("选一个意思是“表兄弟姐妹；堂兄弟姐妹”的单词完成句子：My _____ lives in Hanoi.", ["cream", "cow", "cousin", "create"], "cousin", "“cousin”的意思是“表兄弟姐妹；堂兄弟姐妹”。例句：My cousin lives in Hanoi."),
+  fillQH("It is ____ to drive fast on icy roads because you might lose control.", "It is dangerous to drive fast on icy roads because you might lose control.", "dangerous", "“dangerous”= 危险的。It is dangerous to drive fast on icy roads because you might lose control."),
+  fillQH("Japan is an island ____ in Asia with its own government and borders.", "Japan is an island country in Asia with its own government and borders.", "country", "“country”= 国家；乡下。Japan is an island country in Asia with its own government and borders."),
+  chQH("选一个意思是“杯子”的单词完成句子：Please wash the tea _____ and put it on the shelf.", ["cup", "cut", "country", "culture"], "cup", "“cup”的意思是“杯子”。例句：Can I have a cup of tea?"),
+  fillQH("She signed up for a three-month English ____ with lessons twice a week.", "She signed up for a three-month English course with lessons twice a week.", "course", "“course”= 课程。She signed up for a three-month English course with lessons twice a week."),
+  chQH("选一个意思是“舞者”的单词完成句子：The _____ wore a red dress and moved gracefully across the stage.", ["dad", "dancing", "course", "dancer"], "dancer", "“dancer”的意思是“舞者”。例句：She is a famous dancer."),
+  fillQH("When I was five, I ____ not ride a bicycle, but now I can.", "When I was five, I could not ride a bicycle, but now I can.", "could", "“could”= 能（can 的过去式）；用于礼貌请求。When I was five, I could not ride a bicycle, but now I can."),
+  chQH("选一个意思是“奶油；奶油色”的单词完成句子：I like strawberry ice _____ on top of the cake.", ["dad", "course", "cream", "cousin"], "cream", "“cream”的意思是“奶油；奶油色”。例句：I like cream in my coffee."),
+];
+
+const CEFR_A1_L13_PRON_EASY: string[] = ["cut", "dad", "create", "cow", "cream", "culture", "cup"];
+const CEFR_A1_L13_PRON_MEDIUM: string[] = ["culture", "cow", "cut", "could", "course", "cream", "cousin", "country"];
+const CEFR_A1_L13_PRON_HARD: string[] = ["dad", "cousin", "culture", "cut", "course", "create", "dancing", "dangerous", "dancer", "cow"];
+
+const CEFR_A1_L14_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“dark”是什么意思？", ["日期；约会", "亲爱的", "黑暗的；深色的", "女儿"], "黑暗的；深色的", "“dark”的意思是“黑暗的；深色的”。例句：It is dark outside."),
+  matchQM(
+    [["detail", "细节"], ["dialogue", "对话"], ["dictionary", "词典"], ["die", "死"]],
+    ["死", "对话", "细节", "词典"],
+    "detail = 细节 · dialogue = 对话 · dictionary = 词典 · die = 死",
+  ),
+  fillQM("We need to ____ whether to take the train or the bus before buying tickets.", "We need to decide whether to take the train or the bus before buying tickets.", "decide", "“decide”= 决定。We need to decide whether to take the train or the bus before buying tickets."),
+  chQM("“delicious”是什么意思？", ["词典", "对话", "决定", "好吃的；美味的"], "好吃的；美味的", "“delicious”的意思是“好吃的；美味的”。例句：This cake is delicious."),
+  chQM("哪个单词的意思是“十二月”？", ["date", "detail", "December", "die"], "December", "“December”的意思是“十二月”。例句：My birthday is in December."),
+  matchQM(
+    [["design", "设计；款式；（动词）设计"], ["desk", "书桌；办公桌"], ["detail", "细节"], ["dialogue", "对话"]],
+    ["设计；款式；（动词）设计", "对话", "书桌；办公桌", "细节"],
+    "design = 设计；款式；（动词）设计 · desk = 书桌；办公桌 · detail = 细节 · dialogue = 对话",
+  ),
+  fillQM("She began her letter with '____ Grandma' to show affection.", "She began her letter with 'Dear Grandma' to show affection.", "dear", "“dear”= 亲爱的。She began her letter with 'Dear Grandma' to show affection."),
+  fillQM("Their ____ started school this year, while their son is still a baby.", "Their daughter started school this year, while their son is still a baby.", "daughter", "“daughter”= 女儿。Their daughter started school this year, while their son is still a baby."),
+  chQM("选一个意思是“天；日子”的单词完成句子：I go to school every _____.", ["December", "decide", "dear", "day"], "day", "“day”的意思是“天；日子”。例句：I go to school every day."),
+  matchQM(
+    [["dialogue", "对话"], ["dictionary", "词典"], ["die", "死"], ["diet", "饮食；节食"]],
+    ["词典", "死", "饮食；节食", "对话"],
+    "dialogue = 对话 · dictionary = 词典 · die = 死 · diet = 饮食；节食",
+  ),
+  fillQM("Can you ____ the lost dog, including its size and colour, so we can find it?", "Can you describe the lost dog, including its size and colour, so we can find it?", "describe", "“describe”= 描述。Can you describe the lost dog, including its size and colour, so we can find it?"),
+  chQM("哪个单词的意思是“死”？", ["die", "decide", "daughter", "December"], "die", "“die”的意思是“死”。例句：The old man died last winter."),
+  chQM("“dictionary”是什么意思？", ["词典", "女儿", "亲爱的", "饮食；节食"], "词典", "“dictionary”的意思是“词典”。例句：I use a dictionary to find new words."),
+  matchQM(
+    [["description", "描述"], ["design", "设计；款式；（动词）设计"], ["desk", "书桌；办公桌"], ["detail", "细节"]],
+    ["书桌；办公桌", "细节", "设计；款式；（动词）设计", "描述"],
+    "description = 描述 · design = 设计；款式；（动词）设计 · desk = 书桌；办公桌 · detail = 细节",
+  ),
+  fillQM("The doctor suggested a healthy ____ with more vegetables and less sugar.", "The doctor suggested a healthy diet with more vegetables and less sugar.", "diet", "“diet”= 饮食；节食。The doctor suggested a healthy diet with more vegetables and less sugar."),
+  chQM("“date”是什么意思？", ["天；日子", "日期；约会", "黑暗的；深色的", "十二月"], "日期；约会", "“date”的意思是“日期；约会”。例句：What is the date today?"),
+];
+
+const CEFR_A1_L14_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“dialogue”是什么意思？", ["日期；约会", "对话", "设计；款式；（动词）设计", "书桌；办公桌"], "对话", "“dialogue”的意思是“对话”。例句：Listen to the dialogue and answer the questions."),
+  fillQH("After looking at all the options, we will ____ which hotel to book.", "After looking at all the options, we will decide which hotel to book.", "decide", "“decide”= 决定。After looking at all the options, we will decide which hotel to book."),
+  chQH("选一个意思是“女儿”的单词完成句子：Their _____ is six years old.", ["daughter", "date", "dark", "die"], "daughter", "“daughter”的意思是“女儿”。例句：Their daughter is six years old."),
+  fillQH("The witness tried to ____ the thief's face to the police.", "The witness tried to describe the thief's face to the police.", "describe", "“describe”= 描述。The witness tried to describe the thief's face to the police."),
+  fillQH("I like the ____ of this phone because it is thin and easy to hold.", "I like the design of this phone because it is thin and easy to hold.", "design", "“design”= 设计；款式；（动词）设计。I like the design of this phone because it is thin and easy to hold."),
+  chQH("选一个意思是“细节”的单词完成句子：Tell me every _____.", ["date", "detail", "dark", "dictionary"], "detail", "“detail”的意思是“细节”。例句：Tell me every detail."),
+  fillQH("Without water for many days, the flowers will ____ and no longer be alive.", "Without water for many days, the flowers will die and no longer be alive.", "die", "“die”= 死。Without water for many days, the flowers will die and no longer be alive."),
+  // 原站题库重复出题，照原样保留：与本课中等第 13 题同一题。
+  chQH("哪个单词的意思是“词典”？", ["decide", "describe", "design", "dictionary"], "dictionary", "“dictionary”的意思是“词典”。例句：I use a dictionary to find new words."),
+  fillQH("There are twenty-four hours in one ____.", "There are twenty-four hours in one day.", "day", "“day”= 天；日子。There are twenty-four hours in one day."),
+  // 原站题库重复出题，照原样保留：与本课中等第 1 题同一题。
+  chQH("“dark”是什么意思？", ["决定", "女儿", "十二月", "黑暗的；深色的"], "黑暗的；深色的", "“dark”的意思是“黑暗的；深色的”。例句：It is dark outside."),
+];
+
+const CEFR_A1_L14_PRON_EASY: string[] = ["decide", "dictionary", "diet", "daughter", "describe", "dear", "dialogue"];
+const CEFR_A1_L14_PRON_MEDIUM: string[] = ["describe", "dictionary", "dialogue", "dark", "desk", "design", "die", "daughter"];
+const CEFR_A1_L14_PRON_HARD: string[] = ["daughter", "description", "December", "diet", "design", "die", "day", "describe", "decide", "desk"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -8254,12 +8364,19 @@ function applyExtractedCefrA1() {
   const l13 = CEFR_LESSONS.find((s) => s.id === "c-a1-13");
   if (l13) {
     l13.words = CEFR_A1_L13_WORDS.map(ewToWord);
-    l13.blurb = "CEFR A1 第 13 课（原站内容）：16 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l13.blurb = "CEFR A1 第 13 课（原站内容）：16 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l13.extracted = {
       practiceEasy: CEFR_A1_L13_PRACTICE,
+      practiceMedium: CEFR_A1_L13_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L13_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L13_PRON_EASY,
+      pronMedium: CEFR_A1_L13_PRON_MEDIUM,
+      pronHard: CEFR_A1_L13_PRON_HARD,
       dictationWords: ["course", "cow", "dangerous", "country", "create", "culture", "dad", "could", "cup", "cream"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -8267,12 +8384,19 @@ function applyExtractedCefrA1() {
   const l14 = CEFR_LESSONS.find((s) => s.id === "c-a1-14");
   if (l14) {
     l14.words = CEFR_A1_L14_WORDS.map(ewToWord);
-    l14.blurb = "CEFR A1 第 14 课（原站内容）：17 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l14.blurb = "CEFR A1 第 14 课（原站内容）：17 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l14.extracted = {
       practiceEasy: CEFR_A1_L14_PRACTICE,
+      practiceMedium: CEFR_A1_L14_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L14_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L14_PRON_EASY,
+      pronMedium: CEFR_A1_L14_PRON_MEDIUM,
+      pronHard: CEFR_A1_L14_PRON_HARD,
       dictationWords: ["delicious", "daughter", "dear", "dark", "date", "describe", "die", "detail", "dialogue", "description"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
