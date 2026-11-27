@@ -11162,6 +11162,122 @@ if (a2l26) {
   };
 }
 
+// CEFR A2 第 27、28 课：2026-11-28 原站逐题提取——简单练习 16 题（判断 / 选择 / 连线 / 填空）、听写 10 词。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课练习均一次通过，未重做）。词集与本地文件完全一致：
+// 第 27 课 22 词（monkey、moon 为首两词，与 CSV 顺序一致）、第 28 课 23 词。音标按原站改 34 处（原站为准）：
+// 第 27 课 17 处（monkey、mostly、motorcycle、movement、musical、narrow、national、nature、nearly、necessary、
+// neither、nervous、network、noisy、normal、normally 去 ˈ；musician /mjuˈzɪʃn/ → /mjuːˈzɪʃn/，长元音
+// 且重音在第二音节；myself /maɪˈself/ 带 ˈ，与本地一致）、第 28 课 17 处（notice、novel、nowhere、ocean、
+// offer、officer、onto、option、ordinary、organize、oven、owner、painter、palace 去 ˈ；opportunity
+// /ˌɒpəˈtjuːnəti/ → /ɒpəˈtjuːnəti/，去次重音 ˌ；organization /ˌɔːɡənaɪˈzeɪʃn/ → /ɔːɡənəˈzeɪʃn/，
+// 去次重音且 /ɡənaɪ/ → /ɡənə/；ourselves /aʊəˈselvz/ → /ɑːˈselvz/，元音不同；original /əˈrɪdʒənl/
+// 带 ˈ，与本地一致）。例句改 1 处（原站为准）：第 27 课 monkey 例 2 “A monkey took the food from his hand.”
+// → “A monkey took the food from the table.”。第 27 课听写 7/10 未通过（normally 超时、nervous 答成 noise、
+// normal 超时），未重做，词表照首次播放顺序收录；该课在原站路线图上为 2/10 星（词卡 1 + 练习 1 + 听写 0）。
+// 第 28 课听写 10/10。难度选择页的简单档说明称“只一题须自填”，实际每课抽到两道打字填空，与描述不符，
+// 如实记录；练习结果页不显示百分比通过线（只有听写结果页显示 80% / 8 题线）。练习与听写中偶现
+// “Chưa lưu được tiến độ”横幅，最终路线图星级已确认保存成功。第 28 课做完后路线图指针移至第 29 课“正在学”，
+// 未打开第 29 课。
+const CEFR_A2_L27_PRACTICE: QuizQuestion[] = [
+  tfQ("“myself”的意思是“自然；本性”，对还是错？", "错", "“myself”的意思是“我自己；亲自”。“自然；本性”是“nature”的意思。"),
+  chQ("哪个单词的意思是“移动；运动；运动组织”？", ["movement", "myself", "musician", "musical"], "movement", "“movement”的意思是“移动；运动；运动组织”。例句：She noticed a movement behind the curtain."),
+  matchQ(
+    [["narrow", "狭窄的"], ["national", "国家的；全国性的"], ["nature", "自然；本性"], ["nearly", "几乎；差不多"]],
+    ["几乎；差不多", "国家的；全国性的", "狭窄的", "自然；本性"],
+    "narrow = 狭窄的 · national = 国家的；全国性的 · nature = 自然；本性 · nearly = 几乎；差不多",
+  ),
+  chQ("“nervous”是什么意思？", ["噪声；响声", "吵闹的；嘈杂的", "网络；关系网", "紧张的；焦虑的"], "紧张的；焦虑的", "“nervous”的意思是“紧张的；焦虑的”。例句：She feels nervous before exams."),
+  tfQ("“neither”的意思是“噪声；响声”，对还是错？", "错", "“neither”的意思是“两者都不”。“噪声；响声”是“noise”的意思。"),
+  chQ("选一个意思是“摩托车”的单词完成句子：He rides a _____ to work.", ["musical", "motorcycle", "movement", "musician"], "motorcycle", "“motorcycle”的意思是“摩托车”。例句：He rides a motorcycle to work."),
+  chQ("“necessary”是什么意思？", ["两者都不", "脖子；颈部", "必要的；必需的", "紧张的；焦虑的"], "必要的；必需的", "“necessary”的意思是“必要的；必需的”。例句：Sleep is necessary for health."),
+  fillQ(
+    "The restaurant was too _____ for us to hear each other.",
+    "The restaurant was too noisy for us to hear each other.",
+    "noisy",
+    "“noisy” = 吵闹的；嘈杂的。The restaurant was too noisy for us to hear each other.",
+  ),
+  tfQ("“nearly”的意思是“几乎；差不多”，对还是错？", "对", "“nearly”的意思是“几乎；差不多”。"),
+  chQ("“normally”是什么意思？", ["月亮", "猴子", "主要地；大部分情况下", "通常；一般情况下"], "通常；一般情况下", "“normally”的意思是“通常；一般情况下”。例句：I normally get up at six."),
+  matchQ(
+    [["musical", "音乐的；有音乐天赋的"], ["musician", "音乐家；乐手"], ["myself", "我自己；亲自"], ["narrow", "狭窄的"]],
+    ["音乐家；乐手", "音乐的；有音乐天赋的", "我自己；亲自", "狭窄的"],
+    "musical = 音乐的；有音乐天赋的 · musician = 音乐家；乐手 · myself = 我自己；亲自 · narrow = 狭窄的",
+  ),
+  chQ("选一个意思是“正常的；平常的”的单词完成句子：It is _____ to feel tired after a flight.", ["moon", "monkey", "normal", "normally"], "normal", "“normal”的意思是“正常的；平常的”。例句：It is normal to feel tired after a flight."),
+  tfQ("“neck”的意思是“网络；关系网”，对还是错？", "错", "“neck”的意思是“脖子；颈部”。“网络；关系网”是“network”的意思。"),
+  chQ("哪个单词的意思是“主要地；大部分情况下”？", ["movement", "mostly", "musical", "motorcycle"], "mostly", "“mostly”的意思是“主要地；大部分情况下”。例句：The students are mostly from this district."),
+  chQ("选一个意思是“国家的；全国性的”的单词完成句子：Tet is a _____ holiday.", ["musical", "musician", "national", "necessary"], "national", "“national”的意思是“国家的；全国性的”。例句：Tet is a national holiday."),
+  fillQ(
+    "We enjoy spending time in _____, surrounded by trees and birds.",
+    "We enjoy spending time in nature, surrounded by trees and birds.",
+    "nature",
+    "“nature” = 自然；本性。We enjoy spending time in nature, surrounded by trees and birds.",
+  ),
+];
+
+const a2l27 = CEFR_LESSONS.find((s) => s.id === "c-a2-27");
+if (a2l27) {
+  a2l27.blurb = "CEFR A2 第 27 课（原站内容）：22 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l27.extracted = {
+    practiceEasy: CEFR_A2_L27_PRACTICE,
+    dictationWords: ["normally", "nervous", "narrow", "necessary", "none", "network", "noisy", "nature", "normal", "myself"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+const CEFR_A2_L28_PRACTICE: QuizQuestion[] = [
+  tfQ("“original”的意思是“所有者；主人”，对还是错？", "错", "“original”的意思是“原来的；原作的”。“所有者；主人”是“owner”的意思。"),
+  chQ("哪个单词的意思是“无处；哪里都不”？", ["offer", "ocean", "nut", "nowhere"], "nowhere", "“nowhere”的意思是“无处；哪里都不”。例句：There is nowhere to sit."),
+  matchQ(
+    [["option", "选择；可选方案"], ["ordinary", "普通的；平常的"], ["organization", "组织；机构"], ["original", "原来的；原作的"]],
+    ["普通的；平常的", "原来的；原作的", "选择；可选方案", "组织；机构"],
+    "option = 选择；可选方案 · ordinary = 普通的；平常的 · organization = 组织；机构 · original = 原来的；原作的",
+  ),
+  chQ("“officer”是什么意思？", ["军官；官员", "油；石油", "机会；时机", "到……上面"], "军官；官员", "“officer”的意思是“军官；官员”。例句：A police officer stopped the car."),
+  tfQ("“novel”的意思是“长篇小说”，对还是错？", "对", "“novel”的意思是“长篇小说”。"),
+  chQ("哪个单词的意思是“组织；安排”？", ["oven", "original", "ourselves", "organize"], "organize", "“organize”的意思是“组织；安排”。例句：They organized a charity concert."),
+  chQ("“notice”是什么意思？", ["注意到；察觉", "无处；哪里都不", "坚果", "长篇小说"], "注意到；察觉", "“notice”的意思是“注意到；察觉”。例句：Did you notice her new haircut?"),
+  fillQ(
+    "A house _____ covered the walls with fresh white paint.",
+    "A house painter covered the walls with fresh white paint.",
+    "painter",
+    "“painter” = 画家；油漆工。A house painter covered the walls with fresh white paint.",
+  ),
+  tfQ("“pain”的意思是“裤子（美式）；内裤（英式）”，对还是错？", "错", "“pain”的意思是“疼痛；痛苦”。“裤子（美式）；内裤（英式）”是“pants”的意思。"),
+  chQ("“onto”是什么意思？", ["机会；时机", "选择；可选方案", "普通的；平常的", "到……上面"], "到……上面", "“onto”的意思是“到……上面”。例句：The cat jumped onto the roof."),
+  matchQ(
+    [["nut", "坚果"], ["ocean", "海洋；大洋"], ["offer", "提供；提议"], ["officer", "军官；官员"]],
+    ["提供；提议", "军官；官员", "海洋；大洋", "坚果"],
+    "nut = 坚果 · ocean = 海洋；大洋 · offer = 提供；提议 · officer = 军官；官员",
+  ),
+  chQ("选一个意思是“宫殿”的单词完成句子：The king lived in a huge _____.", ["pants", "palace", "novel", "notice"], "palace", "“palace”的意思是“宫殿”。例句：The king lived in a huge palace."),
+  tfQ("“pack”的意思是“打包；收拾行李”，对还是错？", "对", "“pack”的意思是“打包；收拾行李”。"),
+  chQ("哪个单词的意思是“我们自己；亲自”？", ["pack", "ourselves", "owner", "oven"], "ourselves", "“ourselves”的意思是“我们自己；亲自”。例句：We painted the room ourselves."),
+  chQ("选一个意思是“海洋；大洋”的单词完成句子：The Pacific is the largest _____.", ["oil", "offer", "officer", "ocean"], "ocean", "“ocean”的意思是“海洋；大洋”。例句：The Pacific is the largest ocean."),
+  fillQ(
+    "He put the pizza into the hot _____ to cook.",
+    "He put the pizza into the hot oven to cook.",
+    "oven",
+    "“oven” = 烤箱；烤炉。He put the pizza into the hot oven to cook.",
+  ),
+];
+
+const a2l28 = CEFR_LESSONS.find((s) => s.id === "c-a2-28");
+if (a2l28) {
+  a2l28.blurb = "CEFR A2 第 28 课（原站内容）：23 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l28.extracted = {
+    practiceEasy: CEFR_A2_L28_PRACTICE,
+    dictationWords: ["oil", "nut", "palace", "officer", "onto", "painter", "ourselves", "pack", "notice", "oven"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;

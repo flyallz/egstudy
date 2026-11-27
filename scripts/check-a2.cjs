@@ -38,11 +38,28 @@ const EXPECTED_IPA = {
   method: '/meθəd/', middle: '/mɪdl/', might: '/maɪt/',
   mind: '/maɪnd/', mine: '/maɪn/', mirror: '/mɪrə/',
   missing: '/mɪsɪŋ/', mobile: '/məʊbaɪl/',
+  monkey: '/mʌŋki/', moon: '/muːn/', mostly: '/məʊstli/',
+  motorcycle: '/məʊtəsaɪkl/', movement: '/muːvmənt/',
+  musical: '/mjuːzɪkl/', musician: '/mjuːˈzɪʃn/',
+  myself: '/maɪˈself/', narrow: '/nærəʊ/', national: '/næʃnəl/',
+  nature: '/neɪtʃə/', nearly: '/nɪəli/', necessary: '/nesəsəri/',
+  neck: '/nek/', neither: '/naɪðə/', nervous: '/nɜːvəs/',
+  network: '/netwɜːk/', noise: '/nɔɪz/', noisy: '/nɔɪzi/',
+  none: '/nʌn/', normal: '/nɔːml/', normally: '/nɔːməli/',
+  notice: '/nəʊtɪs/', novel: '/nɒvl/', nowhere: '/nəʊweə/',
+  nut: '/nʌt/', ocean: '/əʊʃn/', offer: '/ɒfə/',
+  officer: '/ɒfɪsə/', oil: '/ɔɪl/', onto: '/ɒntu/',
+  opportunity: '/ɒpəˈtjuːnəti/', option: '/ɒpʃn/',
+  ordinary: '/ɔːdnri/', organization: '/ɔːɡənəˈzeɪʃn/',
+  organize: '/ɔːɡənaɪz/', original: '/əˈrɪdʒənl/',
+  ourselves: '/ɑːˈselvz/', oven: '/ʌvn/', owner: '/əʊnə/',
+  pack: '/pæk/', pain: '/peɪn/', painter: '/peɪntə/',
+  palace: '/pæləs/', pants: '/pænts/',
 };
 
 const LESSONS = {
-  'c-a2-25': ['level', 'likely', 'manage', 'lovely', 'lifestyle', 'lift', 'lemon', 'lorry', 'lend', 'loud'],
-  'c-a2-26': ['method', 'mirror', 'manager', 'matter', 'missing', 'marry', 'medicine', 'medical', 'mind', 'might'],
+  'c-a2-27': ['normally', 'nervous', 'narrow', 'necessary', 'none', 'network', 'noisy', 'nature', 'normal', 'myself'],
+  'c-a2-28': ['oil', 'nut', 'palace', 'officer', 'onto', 'painter', 'ourselves', 'pack', 'notice', 'oven'],
 };
 
 function sentenceHasAnswer(sentence, answer) {
