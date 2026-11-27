@@ -6198,6 +6198,222 @@ const CEFR_A1_L24_PRON_EASY: string[] = ["imagine", "ice cream", "ice", "I", "hu
 const CEFR_A1_L24_PRON_MEDIUM: string[] = ["I", "hour", "husband", "include", "hospital", "idea", "hundred", "important"];
 const CEFR_A1_L24_PRON_HARD: string[] = ["if", "hot", "ice", "however", "how", "idea", "hundred", "improve", "important", "ice cream"];
 
+// CEFR A1 第 25、26 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空）、发音三档。
+// 只收每课第一次完整做题（原站题目每次重开都会换题；两课中等、困难均一次通过，未重做）。本轮简报未记录连线题
+// 右列的显示顺序，站内连线右列按配对顺序排列（配对本身与原站一致）。中等未在任何位置显示百分比门槛；困难填空
+// 作答前均无释义提示（中等填空作答前有“Gợi ý nghĩa”提示，站内填空本就无提示栏）。发音对话框百分比与结果页
+// 写法再次对不上（对话框简单 ≥70%、中等 ≥80%、困难 ≥85%，结果页三档一律写“CHƯA ĐẠT 80%”，最低通过数
+// 分别为 6/7、7/8、8/10），两种说法均如实记录，站内通过规则不变。第 25 课困难第 8 题时出现“Chưa lưu được
+// tiến độ”横幅、点了一次“Lưu lại ngay”后消失，结果页正常（3/3 星、10/10，未重做）。第 25 课发音困难档
+// 两次中断后丢弃（第一次标签页在第 1 词 jeans 显示后读取失败，第二次在第 1 词 job 的跳过点击返回错误），以下
+// 困难档词表为首次完整通过的抽取。两课音标与本地词库完全一致，0 处改动。
+const CEFR_A1_L25_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“into”是什么意思？", ["岛", "它", "介绍", "进入……里面"], "进入……里面", "“into”的意思是“进入……里面”。例句：The cat jumps into the box."),
+  matchQM(
+    [["jeans", "牛仔裤"], ["job", "工作"], ["join", "参加；加入"], ["journey", "旅程"]],
+    ["牛仔裤", "工作", "参加；加入", "旅程"],
+    "jeans = 牛仔裤 · job = 工作 · join = 参加；加入 · journey = 旅程",
+  ),
+  fillQM(
+    "The article was ___ because it explained a strange new discovery.",
+    "The article was interesting because it explained a strange new discovery.",
+    "interesting",
+    "“interesting” = 有趣的。The article was interesting because it explained a strange new discovery.",
+  ),
+  chQM("“introduce”是什么意思？", ["岛", "它", "它的", "介绍"], "介绍", "“introduce”的意思是“介绍”。例句：Let me introduce my friend to you."),
+  chQM("哪个单词的意思是“旅程”？", ["June", "journey", "July", "juice"], "journey", "“journey”的意思是“旅程”。例句：The journey to London takes three hours."),
+  matchQM(
+    [["interest", "兴趣"], ["interested", "感兴趣的"], ["interesting", "有趣的"], ["internet", "互联网"]],
+    ["兴趣", "感兴趣的", "有趣的", "互联网"],
+    "interest = 兴趣 · interested = 感兴趣的 · interesting = 有趣的 · internet = 互联网",
+  ),
+  fillQM(
+    "The guide gave us useful ___ about the museum's opening hours.",
+    "The guide gave us useful information about the museum's opening hours.",
+    "information",
+    "“information” = 信息。The guide gave us useful information about the museum's opening hours.",
+  ),
+  fillQM(
+    "The first month of the year, immediately before February, is ___.",
+    "The first month of the year, immediately before February, is January.",
+    "January",
+    "“January” = 一月。The first month of the year, immediately before February, is January.",
+  ),
+  chQM("选一个意思是“果汁”的单词完成句子：I drink orange ______ every morning.", ["July", "information", "June", "juice"], "juice", "“juice”的意思是“果汁”。例句：I drink orange juice every morning."),
+  matchQM(
+    [["interview", "采访；面试"], ["into", "进入……里面"], ["introduce", "介绍"], ["island", "岛"]],
+    ["采访；面试", "进入……里面", "介绍", "岛"],
+    "interview = 采访；面试 · into = 进入……里面 · introduce = 介绍 · island = 岛",
+  ),
+  fillQM(
+    "The fisherman lived on an ___ that could only be reached by boat.",
+    "The fisherman lived on an island that could only be reached by boat.",
+    "island",
+    "“island” = 岛。The fisherman lived on an island that could only be reached by boat.",
+  ),
+  chQM("选一个意思是“它（虚主语，不译）”的单词完成句子：_____ is a nice day.", ["jacket", "January", "it", "its"], "it", "“it”的意思是“它”。例句：It is a nice day."),
+  chQM("“jacket”是什么意思？", ["短外套", "工作", "一月", "牛仔裤"], "短外套", "“jacket”的意思是“短外套”。例句：Put on your jacket, it is cold."),
+  matchQM(
+    [["its", "它的"], ["jacket", "短外套"], ["January", "一月"], ["jeans", "牛仔裤"]],
+    ["它的", "短外套", "一月", "牛仔裤"],
+    "its = 它的 · jacket = 短外套 · January = 一月 · jeans = 牛仔裤",
+  ),
+  fillQM(
+    "Our class was listing months in order and wrote ___ straight after May.",
+    "Our class was listing months in order and wrote June straight after May.",
+    "June",
+    "“June” = 六月。Our class was listing months in order and wrote June straight after May.",
+  ),
+  chQM("“July”是什么意思？", ["六月", "七月", "兴趣", "信息"], "七月", "“July”的意思是“七月”。例句：We go on holiday in July."),
+];
+
+const CEFR_A1_L25_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“its”是什么意思？", ["短外套", "一月", "它的", "牛仔裤"], "它的", "“its”的意思是“它的”。例句：The dog wags its tail."),
+  fillQH(
+    "I connected my computer to the ___ so I could visit websites and send emails.",
+    "I connected my computer to the internet so I could visit websites and send emails.",
+    "internet",
+    "“internet” = 互联网。I connected my computer to the internet so I could visit websites and send emails.",
+  ),
+  chQH("选一个意思是“七月”的单词完成句子：We go on holiday in _____.", ["information", "June", "interest", "July"], "July", "“July”的意思是“七月”。例句：We go on holiday in July."),
+  fillQH(
+    "He has a new ___ at the hospital, where he works as a nurse.",
+    "He has a new job at the hospital, where he works as a nurse.",
+    "job",
+    "“job” = 工作。He has a new job at the hospital, where he works as a nurse.",
+  ),
+  fillQH(
+    "Looking one month ahead from May and one month back from July gives ___.",
+    "Looking one month ahead from May and one month back from July gives June.",
+    "June",
+    "“June” = 六月。Looking one month ahead from May and one month back from July gives June.",
+  ),
+  chQH("选一个意思是“信息”的单词完成句子：I need more _____ about the course.", ["interested", "interesting", "information", "interest"], "information", "“information”的意思是“信息”。例句：I need more information about the course."),
+  fillQH(
+    "His favourite ___ are made of dark blue denim and have two back pockets.",
+    "His favourite jeans are made of dark blue denim and have two back pockets.",
+    "jeans",
+    "“jeans” = 牛仔裤。His favourite jeans are made of dark blue denim and have two back pockets.",
+  ),
+  chQH("选一个意思是“一月”的单词完成句子：The year starts in _____.", ["January", "job", "jeans", "join"], "January", "“January”的意思是“一月”。例句：My birthday is in January."),
+  fillQH(
+    "He became ___ in music after hearing a famous pianist perform.",
+    "He became interested in music after hearing a famous pianist perform.",
+    "interested",
+    "“interested” = 感兴趣的。He became interested in music after hearing a famous pianist perform.",
+  ),
+  chQH("“interest”是什么意思？", ["有趣的", "兴趣", "感兴趣的", "互联网"], "兴趣", "“interest”的意思是“兴趣”。例句：She has a strong interest in music."),
+];
+
+const CEFR_A1_L25_PRON_EASY: string[] = ["journey", "juice", "interview", "jeans", "interesting", "information", "introduce"];
+const CEFR_A1_L25_PRON_MEDIUM: string[] = ["juice", "information", "June", "January", "jacket", "into", "job", "journey"];
+const CEFR_A1_L25_PRON_HARD: string[] = ["information", "June", "job", "January", "it", "introduce", "internet", "interested", "interview", "join"];
+
+const CEFR_A1_L26_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“large”是什么意思？", ["后来；以后", "大的", "晚的；迟的", "最后的；刚过去的"], "大的", "“large”的意思是“大的”。例句：They live in a large house."),
+  matchQM(
+    [["letter", "信；字母"], ["just", "刚刚；只是"], ["keep", "保留；保持"], ["key", "钥匙"]],
+    ["信；字母", "刚刚；只是", "保留；保持", "钥匙"],
+    "letter = 信；字母 · just = 刚刚；只是 · keep = 保留；保持 · key = 钥匙",
+  ),
+  fillQM(
+    "Turn to your ___ at the corner, not to your right.",
+    "Turn to your left at the corner, not to your right.",
+    "left",
+    "“left” = 左边的。Turn to your left at the corner, not to your right.",
+  ),
+  chQM("“kilometre”是什么意思？", ["厨房", "知道；认识", "公里", "善良的；种类"], "公里", "“kilometre”的意思是“公里”。例句：The school is two kilometres from my house."),
+  chQM("哪个单词的意思是“钥匙”？", ["key", "kilometre", "kind", "kitchen"], "key", "“key”的意思是“钥匙”。例句：I cannot find my car key."),
+  matchQM(
+    [["last", "最后的；刚过去的"], ["late", "晚的；迟的"], ["later", "后来；以后"], ["laugh", "笑"]],
+    ["最后的；刚过去的", "晚的；迟的", "后来；以后", "笑"],
+    "last = 最后的；刚过去的 · late = 晚的；迟的 · later = 后来；以后 · laugh = 笑",
+  ),
+  fillQM(
+    "We prepare food in the ___, where the oven and fridge are kept.",
+    "We prepare food in the kitchen, where the oven and fridge are kept.",
+    "kitchen",
+    "“kitchen” = 厨房。We prepare food in the kitchen, where the oven and fridge are kept.",
+  ),
+  fillQM(
+    "The dog put its front ___ on my knee and asked for food.",
+    "The dog put its front leg on my knee and asked for food.",
+    "leg",
+    "“leg” = 腿。The dog put its front leg on my knee and asked for food.",
+  ),
+  chQM("选一个意思是“晚的；迟的”的单词完成句子：I was _____ for school today.", ["later", "learn", "late", "laugh"], "late", "“late”的意思是“晚的；迟的”。例句：I was late for school today."),
+  matchQM(
+    [["language", "语言"], ["large", "大的"], ["last", "最后的；刚过去的"], ["late", "晚的；迟的"]],
+    ["语言", "大的", "最后的；刚过去的", "晚的；迟的"],
+    "language = 语言 · large = 大的 · last = 最后的；刚过去的 · late = 晚的；迟的",
+  ),
+  fillQM(
+    "After three days at sea, the sailors finally saw dry ___ ahead of them.",
+    "After three days at sea, the sailors finally saw dry land ahead of them.",
+    "land",
+    "“land” = 土地。After three days at sea, the sailors finally saw dry land ahead of them.",
+  ),
+  chQM("选一个意思是“知道；认识”的单词完成句子：I _____ the answer to this question.", ["large", "language", "land", "know"], "know", "“know”的意思是“知道；认识”。例句：I know the answer to this question."),
+  chQM("“learn”是什么意思？", ["学习", "腿", "左边的；左边", "离开；留下"], "学习", "“learn”的意思是“学习”。例句：I want to learn English."),
+  matchQM(
+    [["later", "后来；以后"], ["laugh", "笑"], ["learn", "学习"], ["leave", "离开；留下"]],
+    ["后来；以后", "笑", "学习", "离开；留下"],
+    "later = 后来；以后 · laugh = 笑 · learn = 学习 · leave = 离开；留下",
+  ),
+  fillQM(
+    "I have ___ finished my lunch, so I am not hungry yet.",
+    "I have just finished my lunch, so I am not hungry yet.",
+    "just",
+    "“just” = 刚刚。I have just finished my lunch, so I am not hungry yet.",
+  ),
+  chQM("“let”是什么意思？", ["保留；保持", "允许；让", "刚刚；只是", "信；字母"], "允许；让", "“let”的意思是“允许；让”。例句：Let me help you with that."),
+];
+
+const CEFR_A1_L26_PRACTICE_HARD: QuizQuestion[] = [
+  // 原站题库重复出题，照原样保留：与第 26 课中等第 1 题题干、选项、例句完全相同。
+  chQH("“large”是什么意思？", ["最后的；刚过去的", "大的", "后来；以后", "晚的；迟的"], "大的", "“large”的意思是“大的”。例句：They live in a large house."),
+  fillQH(
+    "She wants to ___ French so she can speak to people in Paris.",
+    "She wants to learn French so she can speak to people in Paris.",
+    "learn",
+    "“learn” = 学习。She wants to learn French so she can speak to people in Paris.",
+  ),
+  // 原站题库重复出题，照原样保留：与第 26 课中等第 9 题题干、选项、例句完全相同。
+  chQH("选一个意思是“晚的；迟的”的单词完成句子：I was ______ for school today.", ["laugh", "learn", "later", "late"], "late", "“late”的意思是“晚的；迟的”。例句：I was late for school today."),
+  fillQH(
+    "This table is broken: one ___ is shorter than the other three.",
+    "This table is broken: one leg is shorter than the other three.",
+    "leg",
+    "“leg” = 腿。This table is broken: one leg is shorter than the other three.",
+  ),
+  fillQH(
+    "Please ___ the door closed so the room stays warm.",
+    "Please keep the door closed so the room stays warm.",
+    "keep",
+    "“keep” = 保留。Please keep the door closed so the room stays warm.",
+  ),
+  chQH("选一个意思是“钥匙”的单词完成句子：I cannot find my car ______.", ["kind", "kitchen", "key", "kilometre"], "key", "“key”的意思是“钥匙”。例句：I cannot find my car key."),
+  fillQH(
+    "The piano ___ lasted forty minutes and ended with a new song.",
+    "The piano lesson lasted forty minutes and ended with a new song.",
+    "lesson",
+    "“lesson” = 课。The piano lesson lasted forty minutes and ended with a new song.",
+  ),
+  chQH("哪个单词的意思是“善良的；种类”？", ["kind", "know", "kitchen", "land"], "kind", "“kind”的意思是“善良的；种类”。例句：She is very kind to everyone."),
+  fillQH(
+    "The bus has ___ left the stop; it departed a few seconds ago.",
+    "The bus has just left the stop; it departed a few seconds ago.",
+    "just",
+    "“just” = 刚刚。The bus has just left the stop; it departed a few seconds ago.",
+  ),
+  // 原站题库重复出题，照原样保留：与第 26 课中等第 16 题题干、选项、例句完全相同。
+  chQH("“let”是什么意思？", ["刚刚；只是", "信；字母", "允许；让", "保留；保持"], "允许；让", "“let”的意思是“允许；让”。例句：Let me help you with that."),
+];
+
+const CEFR_A1_L26_PRON_EASY: string[] = ["large", "left", "keep", "last", "language", "kilometre", "lesson"];
+const CEFR_A1_L26_PRON_MEDIUM: string[] = ["just", "leave", "let", "left", "late", "last", "kind", "large"];
+const CEFR_A1_L26_PRON_HARD: string[] = ["late", "last", "land", "laugh", "left", "lesson", "letter", "learn", "kitchen", "language"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -9272,12 +9488,19 @@ function applyExtractedCefrA1() {
   const l25 = CEFR_LESSONS.find((s) => s.id === "c-a1-25");
   if (l25) {
     l25.words = CEFR_A1_L25_WORDS.map(ewToWord);
-    l25.blurb = "CEFR A1 第 25 课（原站内容）：20 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l25.blurb = "CEFR A1 第 25 课（原站内容）：20 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l25.extracted = {
       practiceEasy: CEFR_A1_L25_PRACTICE,
+      practiceMedium: CEFR_A1_L25_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L25_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L25_PRON_EASY,
+      pronMedium: CEFR_A1_L25_PRON_MEDIUM,
+      pronHard: CEFR_A1_L25_PRON_HARD,
       dictationWords: ["jacket", "journey", "June", "job", "internet", "into", "interest", "juice", "interested", "interview"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -9285,12 +9508,19 @@ function applyExtractedCefrA1() {
   const l26 = CEFR_LESSONS.find((s) => s.id === "c-a1-26");
   if (l26) {
     l26.words = CEFR_A1_L26_WORDS.map(ewToWord);
-    l26.blurb = "CEFR A1 第 26 课（原站内容）：21 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l26.blurb = "CEFR A1 第 26 课（原站内容）：21 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l26.extracted = {
       practiceEasy: CEFR_A1_L26_PRACTICE,
+      practiceMedium: CEFR_A1_L26_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L26_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L26_PRON_EASY,
+      pronMedium: CEFR_A1_L26_PRON_MEDIUM,
+      pronHard: CEFR_A1_L26_PRON_HARD,
       dictationWords: ["later", "leave", "laugh", "know", "letter", "keep", "kitchen", "leg", "learn", "key"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };

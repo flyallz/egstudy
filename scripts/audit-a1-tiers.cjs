@@ -121,6 +121,19 @@ const EXPECTED_IPA = {
   idea: '/aɪˈdɪə/', hundred: '/ˈhʌndrəd/', important: '/ɪmˈpɔːtənt/',
   if: '/ɪf/', hot: '/hɒt/', however: '/haʊˈevə/', how: '/haʊ/',
   improve: '/ɪmˈpruːv/',
+  jacket: '/ˈdʒækɪt/', information: '/ˌɪnfəˈmeɪʃn/', it: '/ɪt/',
+  into: '/ˈɪntuː/', interview: '/ˈɪntəvjuː/', June: '/dʒuːn/',
+  interested: '/ˈɪntrəstɪd/', jeans: '/dʒiːnz/',
+  interest: '/ˈɪntrəst/', journey: '/ˈdʒɜːni/',
+  interesting: '/ˈɪntrəstɪŋ/', introduce: '/ˌɪntrəˈdjuːs/',
+  internet: '/ˈɪntənet/', January: '/ˈdʒænjuəri/', job: '/dʒɒb/',
+  join: '/dʒɔɪn/', juice: '/dʒuːs/', July: '/dʒuˈlaɪ/',
+  left: '/left/', land: '/lænd/', last: '/lɑːst/', keep: '/kiːp/',
+  lesson: '/ˈlesn/', late: '/leɪt/', learn: '/lɜːn/',
+  large: '/lɑːdʒ/', letter: '/ˈletə/', language: '/ˈlæŋɡwɪdʒ/',
+  laugh: '/lɑːf/', kilometre: '/ˈkɪləmiːtə/', let: '/let/',
+  kitchen: '/ˈkɪtʃɪn/', just: '/dʒʌst/', leave: '/liːv/',
+  kind: '/kaɪnd/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -166,7 +179,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
