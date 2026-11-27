@@ -5759,6 +5759,119 @@ const CEFR_A1_L18_PRON_EASY: string[] = ["farmer", "father", "eye", "false", "fa
 const CEFR_A1_L18_PRON_MEDIUM: string[] = ["favourite", "fall", "fat", "February", "fantastic", "far", "face", "father"];
 const CEFR_A1_L18_PRON_HARD: string[] = ["fantastic", "explain", "face", "extra", "father", "farm", "eye", "fast", "favourite", "February"];
 
+// CEFR A1 第 19、20 课：2026-11-28 原站逐题提取——中等 16 题（选择 / 连线 / 填空）、困难 10 题（选择 / 填空），
+// 发音三档词表按原站呈现顺序。原站题干与反馈为越南语原文，此处译成中文；英文例句照录原站卡片 ex1；
+// 答案按答案文字定位，不按字母。第 19 课发音三档合起来漏 film、finish 与 flat，第 20 课漏 friendly、
+// foot 与 for（原站词表安排，不补编）。两处原站原文照录、不改动：第 19 课中等第 8 题算术推不出 fifty
+// （“10 人分派、5 人离开，剩下的人吃 fifty 块”无从推导）；第 20 课中等第 8 题例句语义不通
+// （“He took off his shoes before he stepped on the clean foot.”，应为 floor）。第 19 课困难第一遍 10/10
+// 原站未保存（路线图仍 2/3 星）、重做才记入，只收第一遍。
+const CEFR_A1_L19_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“fine”是什么意思？", ["第一；首先", "完成；结束", "好的；健康的", "火；火灾"], "好的；健康的", "“fine”的意思是“好的；健康的”。例句：How are you? I'm fine, thanks."),
+  matchQM(
+    [["fire", "火；火灾"], ["first", "第一；首先"], ["fish", "鱼"], ["five", "五（5）"]],
+    ["第一；首先", "鱼", "火；火灾", "五（5）"],
+    "fire = 火；火灾 · first = 第一；首先 · fish = 鱼 · five = 五（5）",
+  ),
+  fillQM("People filled the streets with music and dancing for the annual ____.", "People filled the streets with music and dancing for the annual festival.", "festival", "“festival”= 节日。People filled the streets with music and dancing for the annual festival."),
+  chQM("“few”是什么意思？", ["十五（15）", "五十（50）", "第五（序数词）", "少；几个"], "少；几个", "“few”的意思是“少；几个”。例句：I have a few friends here."),
+  chQM("哪个单词的意思是“最后的”？", ["finish", "fine", "find", "final"], "final", "“final”的意思是“最后的”。例句：This is the final question."),
+  matchQM(
+    [["five", "五（5）"], ["flat", "公寓（英式）"], ["feel", "感觉"], ["feeling", "感觉；情绪"]],
+    ["感觉；情绪", "五（5）", "感觉", "公寓（英式）"],
+    "five = 五（5） · flat = 公寓（英式） · feel = 感觉 · feeling = 感觉；情绪",
+  ),
+  fillQM("If a team scored 17 points but lost 2 for a mistake, its final score was ____.", "If a team scored 17 points but lost 2 for a mistake, its final score was fifteen.", "fifteen", "“fifteen”= 十五（15）。If a team scored 17 points but lost 2 for a mistake, its final score was fifteen."),
+  // 原站算术推不出 fifty（10 人分派、5 人离开，剩下的人吃 fifty 块），照原站收录。
+  fillQM("If you share a pie equally among ten people and five people leave, the rest eat ____ pieces.", "If you share a pie equally among ten people and five people leave, the rest eat fifty pieces.", "fifty", "“fifty”= 五十（50）。If you share a pie equally among ten people and five people leave, the rest eat fifty pieces."),
+  chQM("选一个意思是“电影（英式）”的单词完成句子：We watched a funny _____ last night.", ["fine", "final", "film", "find"], "film", "“film”的意思是“电影（英式）”。例句：We watched a funny film last night."),
+  matchQM(
+    [["feel", "感觉"], ["feeling", "感觉；情绪"], ["festival", "节日"], ["few", "少；几个"]],
+    ["感觉；情绪", "感觉", "少；几个", "节日"],
+    "feel = 感觉 · feeling = 感觉；情绪 · festival = 节日 · few = 少；几个",
+  ),
+  fillQM("They rented a small ____ near the station and moved in last week.", "They rented a small flat near the station and moved in last week.", "flat", "“flat”= 公寓（英式）。They rented a small flat near the station and moved in last week."),
+  chQM("哪个单词的意思是“完成；结束”？", ["first", "fire", "finish", "fish"], "finish", "“finish”的意思是“完成；结束”。例句：We need to finish the project before Friday."),
+  chQM("“first”是什么意思？", ["第一；首先", "五（5）", "公寓（英式）", "鱼"], "第一；首先", "“first”的意思是“第一；首先”。例句：She was the first to arrive."),
+  matchQM(
+    [["fill", "装满；填满"], ["film", "电影（英式）"], ["final", "最后的"], ["find", "找到；发现"]],
+    ["找到；发现", "装满；填满", "最后的", "电影（英式）"],
+    "fill = 装满；填满 · film = 电影（英式） · final = 最后的 · find = 找到；发现",
+  ),
+  fillQM("I lost my keys and could not ____ them anywhere in the house.", "I lost my keys and could not find them anywhere in the house.", "find", "“find”= 找到；发现。I lost my keys and could not find them anywhere in the house."),
+  chQM("“fifth”是什么意思？", ["第五（序数词）", "电影（英式）", "五十（50）", "装满；填满"], "第五（序数词）", "“fifth”的意思是“第五（序数词）”。例句：Today is the fifth of June."),
+];
+
+const CEFR_A1_L19_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“film”是什么意思？", ["好的；健康的", "电影（英式）", "找到；发现", "最后的"], "电影（英式）", "“film”的意思是“电影（英式）”。例句：We watched a funny film last night."),
+  fillQH("The teacher counted 14 pupils, then one more arrived, making ____ pupils.", "The teacher counted 14 pupils, then one more arrived, making fifteen pupils.", "fifteen", "“fifteen”= 十五（15）。The teacher counted 14 pupils, then one more arrived, making fifteen pupils."),
+  chQH("哪个单词的意思是“完成；结束”？", ["finish", "fine", "find", "first"], "finish", "“finish”的意思是“完成；结束”。例句：We need to finish the project before Friday."),
+  fillQH("They rented a small ____ near the station and moved in last week.", "They rented a small flat near the station and moved in last week.", "flat", "“flat”= 公寓（英式）。They rented a small flat near the station and moved in last week."),
+  fillQH("Happiness is a pleasant ____ that makes you want to smile.", "Happiness is a pleasant feeling that makes you want to smile.", "feeling", "“feeling”= 感觉；情绪。Happiness is a pleasant feeling that makes you want to smile."),
+  chQH("选一个意思是“最后的”的单词完成句子：This is the _____ question.", ["fish", "fifth", "flat", "final"], "final", "“final”的意思是“最后的”。例句：This is the final question."),
+  fillQH("Only a ____ students came to the first meeting, so the club waited a week.", "Only a few students came to the first meeting, so the club waited a week.", "few", "“few”= 少；几个。Only a few students came to the first meeting, so the club waited a week."),
+  chQH("哪个单词的意思是“五十（50）”？", ["fine", "fifty", "first", "fill"], "fifty", "“fifty”的意思是“五十（50）”。例句：There are fifty students in the class."),
+  fillQH("In a line of ten runners, Kate came after the fourth runner, finishing ____.", "In a line of ten runners, Kate came after the fourth runner, finishing fifth.", "fifth", "“fifth”= 第五（序数词）。In a line of ten runners, Kate came after the fourth runner, finishing fifth."),
+  chQH("哪个单词的意思是“好的；健康的”？", ["festival", "feel", "fifth", "fine"], "fine", "“fine”的意思是“好的；健康的”。例句：How are you? I'm fine, thanks."),
+];
+
+const CEFR_A1_L19_PRON_EASY: string[] = ["feeling", "fire", "fill", "feel", "fine", "few", "fifty"];
+const CEFR_A1_L19_PRON_MEDIUM: string[] = ["feel", "fire", "fifth", "find", "fifteen", "festival", "fish", "first"];
+const CEFR_A1_L19_PRON_HARD: string[] = ["first", "five", "fish", "few", "fifteen", "final", "feeling", "find", "fine", "feel"];
+
+const CEFR_A1_L20_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“for”是什么意思？", ["四十（40）", "忘记", "为；给；在（一段时间）", "表格"], "为；给；在（一段时间）", "“for”的意思是“为；给；在（一段时间）”。例句：This present is for you."),
+  matchQM(
+    [["Friday", "星期五"], ["friend", "朋友"], ["friendly", "友好的"], ["flight", "航班"]],
+    ["友好的", "朋友", "航班", "星期五"],
+    "Friday = 星期五 · friend = 朋友 · friendly = 友好的 · flight = 航班",
+  ),
+  fillQM("The children kicked a ball into the goal while playing ____.", "The children kicked a ball into the goal while playing football.", "football", "“football”= 足球。The children kicked a ball into the goal while playing football."),
+  chQM("“friendly”是什么意思？", ["花", "友好的", "地板；楼层", "航班"], "友好的", "“friendly”的意思是“友好的”。例句：The dog is very friendly."),
+  chQM("哪个单词的意思是“忘记”？", ["form", "forget", "forty", "four"], "forget", "“forget”的意思是“忘记”。例句：Don't forget your umbrella."),
+  matchQM(
+    [["flight", "航班"], ["floor", "地板；楼层"], ["flower", "花"], ["fly", "飞"]],
+    ["地板；楼层", "飞", "花", "航班"],
+    "flight = 航班 · floor = 地板；楼层 · flower = 花 · fly = 飞",
+  ),
+  fillQM("We have known each other for many years; he is a close ____.", "We have known each other for many years; he is a close friend.", "friend", "“friend”= 朋友。We have known each other for many years; he is a close friend."),
+  // 原站例句语义不通（“stepped on the clean foot” 应为 floor），照原站收录。
+  fillQM("He took off his shoes before he stepped on the clean ____.", "He took off his shoes before he stepped on the clean foot.", "foot", "“foot”= 脚。He took off his shoes before he stepped on the clean foot."),
+  chQM("选一个意思是“免费的；空闲的；自由的”的单词完成句子：The tickets are _____ for children.", ["Friday", "free", "friendly", "friend"], "free", "“free”的意思是“免费的；空闲的；自由的”。例句：The tickets are free for children."),
+  matchQM(
+    [["four", "四（4）"], ["fourteen", "十四（14）"], ["fourth", "第四（序数词）"], ["free", "免费的；空闲的；自由的"]],
+    ["第四（序数词）", "免费的；空闲的；自由的", "四（4）", "十四（14）"],
+    "four = 四（4） · fourteen = 十四（14） · fourth = 第四（序数词） · free = 免费的；空闲的；自由的",
+  ),
+  fillQM("Birds spread their wings to ____ across the sky.", "Birds spread their wings to fly across the sky.", "fly", "“fly”= 飞。Birds spread their wings to fly across the sky."),
+  chQM("选一个意思是“花”的单词完成句子：She gave me a beautiful _____.", ["follow", "fly", "food", "flower"], "flower", "“flower”的意思是“花”。例句：She gave me a beautiful flower."),
+  chQM("“floor”是什么意思？", ["跟随；跟在后面", "飞", "花", "地板；楼层"], "地板；楼层", "“floor”的意思是“地板；楼层”。例句：The children sat on the floor."),
+  matchQM(
+    [["food", "食物"], ["foot", "脚"], ["football", "足球"], ["for", "为；给；在（一段时间）"]],
+    ["脚", "食物", "足球", "为；给；在（一段时间）"],
+    "food = 食物 · foot = 脚 · football = 足球 · for = 为；给；在（一段时间）",
+  ),
+  fillQM("Walk behind me and ____ my steps so you don't get lost.", "Walk behind me and follow my steps so you don't get lost.", "follow", "“follow”= 跟随；跟在后面。Walk behind me and follow my steps so you don't get lost."),
+  chQM("“fourth”是什么意思？", ["第四（序数词）", "星期五", "朋友", "免费的；空闲的；自由的"], "第四（序数词）", "“fourth”的意思是“第四（序数词）”。例句：He came fourth in the race."),
+];
+
+const CEFR_A1_L20_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“friend”是什么意思？", ["友好的", "地板；楼层", "航班", "朋友"], "朋友", "“friend”的意思是“朋友”。例句：My friend is very kind."),
+  fillQH("You must fill in this ____ with your name, address and date of birth.", "You must fill in this form with your name, address and date of birth.", "form", "“form”= 表格。You must fill in this form with your name, address and date of birth."),
+  chQH("选一个意思是“第四（序数词）”的单词完成句子：He came _____ in the race.", ["Friday", "friend", "fourth", "free"], "fourth", "“fourth”的意思是“第四（序数词）”。例句：He came fourth in the race."),
+  fillQH("The museum costs nothing to enter on Sundays; admission is ____.", "The museum costs nothing to enter on Sundays; admission is free.", "free", "“free”= 免费的；空闲的；自由的。The museum costs nothing to enter on Sundays; admission is free."),
+  fillQH("We live on the second ____, so we walk up the stairs every day.", "We live on the second floor, so we walk up the stairs every day.", "floor", "“floor”= 地板；楼层。We live on the second floor, so we walk up the stairs every day."),
+  chQH("哪个单词的意思是“为；给；在（一段时间）”？", ["fly", "for", "food", "form"], "for", "“for”的意思是“为；给；在（一段时间）”。例句：This present is for you."),
+  fillQH("I wrote the appointment in my diary so that I would not ____ it.", "I wrote the appointment in my diary so that I would not forget it.", "forget", "“forget”= 忘记。I wrote the appointment in my diary so that I would not forget it."),
+  chQH("哪个单词的意思是“航班”？", ["fly", "floor", "flight", "flower"], "flight", "“flight”的意思是“航班”。例句：Our flight leaves at 6 a.m."),
+  fillQH("The children were told to ____ the path until they reached the old bridge.", "The children were told to follow the path until they reached the old bridge.", "follow", "“follow”= 跟随；跟在后面。The children were told to follow the path until they reached the old bridge."),
+  chQH("“friendly”是什么意思？", ["友好的", "花", "航班", "地板；楼层"], "友好的", "“friendly”的意思是“友好的”。例句：The dog is very friendly."),
+];
+
+const CEFR_A1_L20_PRON_EASY: string[] = ["form", "fly", "forty", "four", "Friday", "flight", "forget"];
+const CEFR_A1_L20_PRON_MEDIUM: string[] = ["forget", "food", "four", "fourth", "follow", "Friday", "form", "floor"];
+const CEFR_A1_L20_PRON_HARD: string[] = ["fourteen", "football", "fourth", "four", "food", "forget", "flower", "follow", "friend", "free"];
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -8709,12 +8822,19 @@ function applyExtractedCefrA1() {
   const l19 = CEFR_LESSONS.find((s) => s.id === "c-a1-19");
   if (l19) {
     l19.words = CEFR_A1_L19_WORDS.map(ewToWord);
-    l19.blurb = "CEFR A1 第 19 课（原站内容）：18 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l19.blurb = "CEFR A1 第 19 课（原站内容）：18 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l19.extracted = {
       practiceEasy: CEFR_A1_L19_PRACTICE,
+      practiceMedium: CEFR_A1_L19_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L19_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L19_PRON_EASY,
+      pronMedium: CEFR_A1_L19_PRON_MEDIUM,
+      pronHard: CEFR_A1_L19_PRON_HARD,
       dictationWords: ["festival", "finish", "find", "fifth", "film", "fine", "flat", "feel", "fifteen", "fifty"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -8722,12 +8842,19 @@ function applyExtractedCefrA1() {
   const l20 = CEFR_LESSONS.find((s) => s.id === "c-a1-20");
   if (l20) {
     l20.words = CEFR_A1_L20_WORDS.map(ewToWord);
-    l20.blurb = "CEFR A1 第 20 课（原站内容）：19 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l20.blurb = "CEFR A1 第 20 课（原站内容）：19 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l20.extracted = {
       practiceEasy: CEFR_A1_L20_PRACTICE,
+      practiceMedium: CEFR_A1_L20_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L20_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L20_PRON_EASY,
+      pronMedium: CEFR_A1_L20_PRON_MEDIUM,
+      pronHard: CEFR_A1_L20_PRON_HARD,
       dictationWords: ["flight", "flower", "free", "football", "friend", "fourteen", "for", "forty", "foot", "form"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };

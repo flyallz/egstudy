@@ -91,6 +91,17 @@ const EXPECTED_IPA = {
   explain: '/ɪkˈspleɪn/', fast: '/fɑːst/', face: '/feɪs/',
   fantastic: '/fænˈtæstɪk/', February: '/ˈfebruəri/', far: '/fɑː/',
   farm: '/fɑːm/', fall: '/fɔːl/',
+  fire: '/ˈfaɪə/', fish: '/fɪʃ/', five: '/faɪv/', film: '/fɪlm/',
+  find: '/faɪnd/', fill: '/fɪl/', fifty: '/ˈfɪfti/', fine: '/faɪn/',
+  feel: '/fiːl/', feeling: '/ˈfiːlɪŋ/', finish: '/ˈfɪnɪʃ/',
+  final: '/ˈfaɪnl/', fifteen: '/ˌfɪfˈtiːn/', festival: '/ˈfestɪvl/',
+  fifth: '/fɪfθ/', few: '/fjuː/', flat: '/flæt/', first: '/fɜːst/',
+  forget: '/fəˈɡet/', friendly: '/ˈfrendli/', follow: '/ˈfɒləʊ/',
+  fly: '/flaɪ/', floor: '/flɔː/', Friday: '/ˈfraɪdeɪ/',
+  flower: '/ˈflaʊə/', foot: '/fʊt/', forty: '/ˈfɔːti/',
+  fourth: '/fɔːθ/', for: '/fɔː/', food: '/fuːd/', form: '/fɔːm/',
+  friend: '/frend/', four: '/fɔː/', fourteen: '/ˌfɔːˈtiːn/',
+  football: '/ˈfʊtbɔːl/', flight: '/flaɪt/', free: '/friː/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -136,7 +147,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
