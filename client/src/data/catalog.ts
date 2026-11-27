@@ -7093,6 +7093,231 @@ const CEFR_A1_L32_PRON_MEDIUM: string[] = ["order", "out", "or", "own", "online"
 const CEFR_A1_L32_PRON_HARD: string[] = ["park", "onion", "opinion", "paragraph", "order", "paper", "parent", "open", "opposite", "out"];
 // 第 32 课发音三档合起来覆盖 17/23 词，漏 other、paint、outside、pair、painting、page（系原站词表安排、不补编）。
 
+// CEFR A1 第 33、34 课：2026-11-28 原站逐题提取——中等 16 题、困难 10 题、发音三档。
+// 只收每课第一遍（两课中等 16/16、困难 10/10）。词集与本地文件完全一致（第 33 课 23 词、
+// 第 34 课 24 词；第 33 课全部 6 档并集恰好等于预期词表，第 34 课 24 词中有 23 个出现、缺 post——
+// post 未出现在任何一道中级/高级题或任何一级发音列表中；两课均无站外词）。音标 0 处改动：两课
+// 发音三档全部 50 个词次的 IPA 均与本地 WORDS 一致。本轮的中等/困难说明是精确版，不再声称四种
+// 题型：“16 câu: 7 trắc nghiệm, 4 nối nghĩa và 5 điền từ. Qua màn nhận 2★.” / “10 câu: 5 trắc
+// nghiệm và 5 điền từ. Đúng 10/10 câu mới qua màn. Qua màn nhận 3★.”——与实际抽题构成一致。
+// 练习弹窗顶部统计：第 33 课 94%/15/16、第 34 课 100%/16/16，均为此前简单档成绩（第 33 课简单
+// 档曾错 1 题），中级/高级通过后统计未变——再次确认该统计是简单档的、非分档。发音：麦克风被拦截，
+// 词表逐词跳过查看所得；六档结果页均“CHƯA ĐẠT 80%”、+0 XP，达标数 6/7、7/8、8/10；本轮麦克风
+// 提示换了措辞：“Bạn chưa cho phép micro. Bấm vào micro rồi chọn Cho phép.”发音页加载画面又闪现
+// 无关占位卡“learn /lɜːn/”，非本课内容、不收录。路线图星数滞后：四次练习通过后第 33、34 课练习
+// 仍显示 1/3 星、总星 3/10，以结果页为准，首轮照常入站，未重做。第 33 课 photograph、phone 只
+// 出现在发音中、未出现在练习题中。重复题照原样保留：33 难 Q3 = 中 Q7（同句）、33 难 Q10 = 中
+// Q12、34 难 Q3 = 中 Q7（同句）、34 难 Q8 = 中 Q12。
+const CEFR_A1_L33_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“passport”是什么意思？", ["过去", "护照", "钢笔；圆珠笔", "付钱"], "护照", "“passport”的意思是“护照”。例句：Show me your passport, please."),
+  matchQM(
+    [["pepper", "胡椒；甜椒"], ["perfect", "完美的"], ["period", "一段时间；时期"], ["person", "人"]],
+    ["一段时间；时期", "完美的", "胡椒；甜椒", "人"],
+    "pepper = 胡椒；甜椒 · perfect = 完美的 · period = 一段时间；时期 · person = 人",
+  ),
+  fillQM(
+    "The ___ in the park are having a picnic with their families.",
+    "The people in the park are having a picnic with their families.",
+    "people",
+    "“people” = 人们。The people in the park are having a picnic with their families.",
+  ),
+  chQM("“phrase”是什么意思？", ["歌", "护照", "过去", "短语"], "短语", "“phrase”的意思是“短语”。例句：Thank you very much is a common phrase."),
+  chQM("哪个单词的意思是“完美的”？", ["perfect", "pig", "piece", "piano"], "perfect", "“perfect”的意思是“完美的”。例句：The weather is perfect today."),
+  matchQM(
+    [["piano", "钢琴"], ["picture", "图画；照片"], ["piece", "一块；一片"], ["pig", "猪"]],
+    ["图画；照片", "猪", "钢琴", "一块；一片"],
+    "piano = 钢琴 · picture = 图画；照片 · piece = 一块；一片 · pig = 猪",
+  ),
+  fillQM(
+    "I need to ___ for my ticket at the counter before I get on the train.",
+    "I need to pay for my ticket at the counter before I get on the train.",
+    "pay",
+    "“pay” = 付钱。I need to pay for my ticket at the counter before I get on the train.",
+  ),
+  fillQM(
+    "We are having a birthday ___ at home this Saturday.",
+    "We are having a birthday party at home this Saturday.",
+    "party",
+    "“party” = 聚会。We are having a birthday party at home this Saturday.",
+  ),
+  chQM("哪个单词的意思是“粉红色的”？", ["护照", "完美的", "pink", "人"], "pink", "“pink”的意思是“粉红色的”。例句：She wears a pink dress."),
+  matchQM(
+    [["pig", "猪"], ["pink", "粉红色的"], ["part", "部分"], ["partner", "伴侣；搭档"]],
+    ["部分", "粉红色的", "伴侣；搭档", "猪"],
+    "pig = 猪 · pink = 粉红色的 · part = 部分 · partner = 伴侣；搭档",
+  ),
+  fillQM(
+    "Please write your name and ___ information in this box.",
+    "Please write your name and personal information in this box.",
+    "personal",
+    "“personal” = 个人的；私人的。Please write your name and personal information in this box.",
+  ),
+  chQM("哪个单词的意思是“图画；照片”？", ["钢琴", "猪", "picture", "铅笔"], "picture", "“picture”的意思是“图画；照片”。例句：He drew a picture of his family."),
+  chQM("哪个单词的意思是“一块；一片”？", ["短语", "护照", "过去", "piece"], "piece", "“piece”的意思是“一块；一片”。例句：Can I have a piece of cake?"),
+  matchQM(
+    [["photo", "照片"], ["phrase", "短语"], ["piano", "钢琴"], ["piece", "一块；一片"]],
+    ["一块；一片", "钢琴", "照片", "短语"],
+    "photo = 照片 · phrase = 短语 · piano = 钢琴 · piece = 一块；一片",
+  ),
+  fillQM(
+    "This is my favourite book, and it is about a kind ___ who helps other people.",
+    "This is my favourite book, and it is about a kind person who helps other people.",
+    "person",
+    "“person” = 人。This is my favourite book, and it is about a kind person who helps other people.",
+  ),
+  chQM("哪个单词的意思是“伴侣；搭档”？", ["过去", "钢琴", "partner", "图画；照片"], "partner", "“partner”的意思是“伴侣；搭档”。例句：She dances with her partner."),
+];
+
+const CEFR_A1_L33_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“partner”是什么意思？", ["聚会", "护照", "伴侣；搭档", "过去"], "伴侣；搭档", "“partner”的意思是“伴侣；搭档”。例句：She dances with her partner."),
+  fillQH(
+    "I write with a ___ every day at school.",
+    "I write with a pen every day at school.",
+    "pen",
+    "“pen” = 钢笔；圆珠笔。I write with a pen every day at school.",
+  ),
+  // 与中等第 7 题同句（原站题库重复出题，照原样保留）。
+  chQH("选一个意思是“付钱”的单词完成句子：I need to ___ for my ticket at the counter before I get on the train.", ["pay", "pig", "piece", "people"], "pay", "“pay”的意思是“付钱”。例句：I will pay for the dinner."),
+  fillQH(
+    "I wrote the answer with a ___ so I could erase it if it was wrong.",
+    "I wrote the answer with a pencil so I could erase it if it was wrong.",
+    "pencil",
+    "“pencil” = 铅笔。I wrote the answer with a pencil so I could erase it if it was wrong.",
+  ),
+  fillQH(
+    "The students learned a useful ___ for asking directions politely.",
+    "The students learned a useful phrase for asking directions politely.",
+    "phrase",
+    "“phrase” = 短语。The students learned a useful phrase for asking directions politely.",
+  ),
+  chQH("哪个单词的意思是“人”？", ["person", "pig", "passport", "party"], "person", "“person”的意思是“人”。例句：She is a kind person."),
+  fillQH(
+    "You need a ___ to travel to another country.",
+    "You need a passport to travel to another country.",
+    "passport",
+    "“passport” = 护照。You need a passport to travel to another country.",
+  ),
+  chQH("哪个单词的意思是“胡椒；甜椒”？", ["完美的", "钢琴", "人", "pepper"], "pepper", "“pepper”的意思是“胡椒；甜椒”。例句：Add some salt and pepper to the soup."),
+  fillQH(
+    "There are many ___ in the street because it is a holiday.",
+    "There are many people in the street because it is a holiday.",
+    "people",
+    "“people” = 人们。There are many people in the street because it is a holiday.",
+  ),
+  // 与中等第 12 题同题（原站题库重复出题，照原样保留）。
+  chQH("哪个单词的意思是“图画；照片”？", ["护照", "短语", "聚会", "picture"], "picture", "“picture”的意思是“图画；照片”。例句：He drew a picture of his family."),
+];
+
+const CEFR_A1_L33_PRON_EASY: string[] = ["phone", "people", "pig", "pen", "photograph", "passport", "phrase"];
+const CEFR_A1_L33_PRON_MEDIUM: string[] = ["phone", "pepper", "photo", "piece", "passport", "pink", "past", "people"];
+const CEFR_A1_L33_PRON_HARD: string[] = ["phone", "partner", "period", "people", "phrase", "perfect", "pay", "past", "photo", "passport"];
+// 第 33 课发音三档合起来覆盖 16/23 词，漏 piano、picture、personal、party、person、pencil、part（系原站词表安排、不补编）。
+
+const CEFR_A1_L34_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“possible”是什么意思？", ["邮件；帖子", "土豆", "可能的", "英镑；磅"], "可能的", "“possible”的意思是“可能的”。例句：Is it possible to finish today?"),
+  matchQM(
+    [["plan", "计划"], ["plane", "飞机"], ["plant", "植物；种植"], ["play", "玩；扮演"]],
+    ["飞机", "植物；种植", "计划", "玩；扮演"],
+    "plan = 计划 · plane = 飞机 · plant = 植物；种植 · play = 玩；扮演",
+  ),
+  fillQM(
+    "We will meet at the meeting ___ at 10 a.m. on Monday.",
+    "We will meet at the meeting point at 10 a.m. on Monday.",
+    "point",
+    "“point” = 分数；要点；指向。We will meet at the meeting point at 10 a.m. on Monday.",
+  ),
+  chQM("哪个单词的意思是“积极的”？", ["英镑；磅", "positive", "邮件；帖子", "游泳池"], "positive", "“positive”的意思是“积极的”。例句：Try to stay positive."),
+  chQM("哪个单词的意思是“练习（动词，英式）”？", ["地方", "请", "可能的", "practise"], "practise", "“practise”的意思是“练习（动词，英式）”。例句：I practise English every day."),
+  matchQM(
+    [["pretty", "漂亮的"], ["pizza", "比萨"], ["place", "地方"], ["plan", "计划"]],
+    ["漂亮的", "计划", "地方", "比萨"],
+    "pretty = 漂亮的 · pizza = 比萨 · place = 地方 · plan = 计划",
+  ),
+  fillQM(
+    "Football ___ is on Monday at 4 p.m. at the school field.",
+    "Football practice is on Monday at 4 p.m. at the school field.",
+    "practice",
+    "“practice” = 练习。Football practice is on Monday at 4 p.m. at the school field.",
+  ),
+  fillQM(
+    "I want to cook a dish with chicken and ___ for dinner tonight.",
+    "I want to cook a dish with chicken and potato for dinner tonight.",
+    "potato",
+    "“potato” = 土豆。I want to cook a dish with chicken and potato for dinner tonight.",
+  ),
+  chQM("哪个单词的意思是“地方”？", ["英镑；磅", "请", "place", "可能的"], "place", "“place”的意思是“地方”。例句：This is a nice place to eat."),
+  matchQM(
+    [["police", "警察"], ["pool", "游泳池"], ["poor", "穷的"], ["popular", "受欢迎的"]],
+    ["警察", "游泳池", "穷的", "受欢迎的"],
+    "police = 警察 · pool = 游泳池 · poor = 穷的 · popular = 受欢迎的",
+  ),
+  fillQM(
+    "The ___ is ready, and we can board in ten minutes.",
+    "The plane is ready, and we can board in ten minutes.",
+    "plane",
+    "“plane” = 飞机。The plane is ready, and we can board in ten minutes.",
+  ),
+  chQM("哪个单词的意思是“游泳池”？", ["英镑；磅", "pool", "请", "地方"], "pool", "“pool”的意思是“游泳池”。例句：The children swim in the pool."),
+  chQM("哪个单词的意思是“准备”？", ["英镑；磅", "请", "地方", "prepare"], "prepare", "“prepare”的意思是“准备”。例句：I prepare dinner for my family."),
+  matchQM(
+    [["prefer", "更喜欢"], ["prepare", "准备"], ["present", "礼物（日常说法）"], ["pretty", "漂亮的"]],
+    ["更喜欢", "漂亮的", "准备", "礼物（日常说法）"],
+    "prefer = 更喜欢 · prepare = 准备 · present = 礼物（日常说法） · pretty = 漂亮的",
+  ),
+  fillQM(
+    "Many ___ families live in this small village without clean water.",
+    "Many poor families live in this small village without clean water.",
+    "poor",
+    "“poor” = 穷的。Many poor families live in this small village without clean water.",
+  ),
+  chQM("哪个单词的意思是“英镑；磅”？", ["pound", "请", "可能的", "练习（动词，英式）"], "pound", "“pound”的意思是“英镑；磅”。例句：This book costs ten pounds."),
+];
+
+const CEFR_A1_L34_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("哪个单词的意思是“计划”？", ["请", "邮件；帖子", "plan", "可能的"], "plan", "“plan”的意思是“计划”。例句：What is your plan for the weekend?"),
+  fillQH(
+    "They began to ___ the classroom for the school celebration.",
+    "They began to prepare the classroom for the school celebration.",
+    "prepare",
+    "“prepare” = 准备。They began to prepare the classroom for the school celebration.",
+  ),
+  // 与中等第 7 题同句（原站题库重复出题，照原样保留）。
+  chQH("选一个意思是“练习”的单词完成句子：Football ___ is on Monday at 4 p.m. at the school field.", ["practice", "邮件；帖子", "可能的", "英镑；磅"], "practice", "“practice”的意思是“练习”。例句：Football practice is on Monday."),
+  fillQH(
+    "The charity provided warm meals for ___ families who could not afford food.",
+    "The charity provided warm meals for poor families who could not afford food.",
+    "poor",
+    "“poor” = 穷的。The charity provided warm meals for poor families who could not afford food.",
+  ),
+  fillQH(
+    "I ___ tea to coffee because I enjoy its taste more.",
+    "I prefer tea to coffee because I enjoy its taste more.",
+    "prefer",
+    "“prefer” = 更喜欢。I prefer tea to coffee because I enjoy its taste more.",
+  ),
+  chQH("哪个单词的意思是“警察”？", ["请", "练习（动词，英式）", "英镑；磅", "police"], "police", "“police”的意思是“警察”。例句：Call the police now."),
+  fillQH(
+    "The best football ___ in our team scored three goals in the match.",
+    "The best football player in our team scored three goals in the match.",
+    "player",
+    "“player” = 玩家；球员。The best football player in our team scored three goals in the match.",
+  ),
+  // 与中等第 12 题同题（原站题库重复出题，照原样保留）。
+  chQH("哪个单词的意思是“游泳池”？", ["pool", "练习（动词，英式）", "请", "可能的"], "pool", "“pool”的意思是“游泳池”。例句：The children swim in the pool."),
+  fillQH(
+    "The park is my favourite ___ to relax because it is quiet and green.",
+    "The park is my favourite place to relax because it is quiet and green.",
+    "place",
+    "“place” = 地方。The park is my favourite place to relax because it is quiet and green.",
+  ),
+  chQH("哪个单词的意思是“植物；种植”？", ["英镑；磅", "plant", "请", "可能的"], "plant", "“plant”的意思是“植物；种植”。例句：She has many plants in her house."),
+];
+
+const CEFR_A1_L34_PRON_EASY: string[] = ["practice", "place", "poor", "player", "point", "potato", "play"];
+const CEFR_A1_L34_PRON_MEDIUM: string[] = ["popular", "possible", "practise", "pizza", "play", "pretty", "present", "place"];
+const CEFR_A1_L34_PRON_HARD: string[] = ["practice", "please", "potato", "present", "point", "place", "poor", "popular", "possible", "prefer"];
+// 第 34 课发音三档合起来覆盖 15/24 词，漏 plane、pool、police、plant、pound、plan、positive、post、prepare（系原站词表安排、不补编）；post 未出现在本课任何一档中。
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -10327,12 +10552,19 @@ function applyExtractedCefrA1() {
   const l33 = CEFR_LESSONS.find((s) => s.id === "c-a1-33");
   if (l33) {
     l33.words = CEFR_A1_L33_WORDS.map(ewToWord);
-    l33.blurb = "CEFR A1 第 33 课（原站内容）：23 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l33.blurb = "CEFR A1 第 33 课（原站内容）：23 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l33.extracted = {
       practiceEasy: CEFR_A1_L33_PRACTICE,
+      practiceMedium: CEFR_A1_L33_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L33_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L33_PRON_EASY,
+      pronMedium: CEFR_A1_L33_PRON_MEDIUM,
+      pronHard: CEFR_A1_L33_PRON_HARD,
       dictationWords: ["pig", "pencil", "partner", "people", "phone", "photograph", "photo", "period", "past", "pepper"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -10340,12 +10572,19 @@ function applyExtractedCefrA1() {
   const l34 = CEFR_LESSONS.find((s) => s.id === "c-a1-34");
   if (l34) {
     l34.words = CEFR_A1_L34_WORDS.map(ewToWord);
-    l34.blurb = "CEFR A1 第 34 课（原站内容）：24 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l34.blurb = "CEFR A1 第 34 课（原站内容）：24 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l34.extracted = {
       practiceEasy: CEFR_A1_L34_PRACTICE,
+      practiceMedium: CEFR_A1_L34_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L34_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L34_PRON_EASY,
+      pronMedium: CEFR_A1_L34_PRON_MEDIUM,
+      pronHard: CEFR_A1_L34_PRON_HARD,
       dictationWords: ["player", "prefer", "place", "practise", "prepare", "practice", "plan", "pretty", "plant", "pizza"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
