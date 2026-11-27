@@ -11637,6 +11637,68 @@ if (a2l30) {
   };
 }
 
+// CEFR A2 第 31 课（部分）：2026-11-28 原站逐题提取——单词卡 24 张、简单练习 16 题（第一遍 16/16）。
+// 只收第一遍。词集与本地文件完全一致（24/24）。音标按原站改 12 处（原站为准）：profile /ˈprəʊfaɪl/ →
+// /prəʊfaɪl/、program /ˈprəʊɡræm/ → /prəʊɡræm/、progress /ˈprəʊɡres/ → /prəʊɡres/、promise /ˈprɒmɪs/ →
+// /prɒmɪs/、public /ˈpʌblɪk/ → /pʌblɪk/、publish /ˈpʌblɪʃ/ → /pʌblɪʃ/、purpose /ˈpɜːpəs/ → /pɜːpəs/、
+// quality /ˈkwɒləti/ → /kwɒləti/、quantity /ˈkwɒntəti/ → /kwɒntəti/、quietly /ˈkwaɪətli/ → /kwaɪətli/、
+// rather /ˈrɑːðə/ → /rɑːðə/（全是去 ˈ）；另 react /riˈækt/ → /riːˈækt/（长元音 /iː/，是核对脚本跑出后
+// 才补上的，人工比对时漏了）。例句 0 处改动。简单练习结果页显示 1/3★、+50 XP、16/16、0 错
+// 题，未显示百分比通过线；计时：选择/判断 45 秒、填空 60 秒、连线不显示计时。原站未保存这遍成绩：两次
+// 全新加载路线图仍显示第 31 课 1/10 星、练习 0/3 星、听写锁定、总星 82/400（做卡 +1 已保存，练习应再
+// +1 未增加），第 31 课听写直达链接两次均被重定向回路线图，第 32 课全部锁定（学卡直达链接亦重定向）。
+// 按“只收第一遍”定规，这 16 题照常入站；听写与第 32 课待重派任务：先重做一次第 31 课简单练习触发保
+// 存（重做题不入站），再提听写与第 32 课。原站路线图现仍为 A2 30/40 课、82/400 星。
+const CEFR_A2_L31_PRACTICE: QuizQuestion[] = [
+  tfQ("“queen”的意思是“女王；王后”，对还是错？", "对", "“queen”的意思是“女王；王后”。"),
+  chQ("哪个单词的意思是“质量；品质”？", ["quantity", "quietly", "queen", "quality"], "quality", "“quality”的意思是“质量；品质”。例句：The quality of the food is excellent."),
+  matchQ(
+    [["rate", "比率；价格"], ["rather", "相当；有点儿"], ["reach", "到达；够到"], ["react", "反应；回应"]],
+    ["反应；回应", "到达；够到", "比率；价格", "相当；有点儿"],
+    "rate = 比率；价格 · rather = 相当；有点儿 · reach = 到达；够到 · react = 反应；回应",
+  ),
+  chQ("“pub”是什么意思？", ["出版；发表", "英式酒吧", "公共的；公众的", "拉；拖"], "英式酒吧", "“pub”的意思是“英式酒吧”。例句：We met at a pub near the station."),
+  tfQ("“quietly”的意思是“举起；抚养”，对还是错？", "错", "“quietly”的意思是“安静地；轻声地”。“举起；抚养”是“raise”的意思。"),
+  chQ("选一个意思是“相当；有点儿”的单词完成句子：It is _____ cold today.", ["profile", "rather", "react", "reach"], "rather", "“rather”的意思是“相当；有点儿”。例句：It is rather cold today."),
+  chQ("“race”是什么意思？", ["举起；抚养", "比赛；赛跑", "比率；价格", "铁路"], "比赛；赛跑", "“race”的意思是“比赛；赛跑”。例句：He won the race by two seconds."),
+  fillQ(
+    "Please ____ your hand if you know the answer.",
+    "Please raise your hand if you know the answer.",
+    "raise",
+    "“raise” = 举起；抚养。Please raise your hand if you know the answer.",
+  ),
+  tfQ("“provide”的意思是“提供；供应”，对还是错？", "对", "“provide”的意思是“提供；供应”。"),
+  chQ("“publish”是什么意思？", ["目的；意图", "拉；拖", "出版；发表", "推；推动"], "出版；发表", "“publish”的意思是“出版；发表”。例句：She published her first novel last year."),
+  matchQ(
+    [["protect", "保护"], ["provide", "提供；供应"], ["pub", "英式酒吧"], ["public", "公共的；公众的"]],
+    ["提供；供应", "保护", "英式酒吧", "公共的；公众的"],
+    "protect = 保护 · provide = 提供；供应 · pub = 英式酒吧 · public = 公共的；公众的",
+  ),
+  chQ("选一个意思是“公共的；公众的”的单词完成句子：_____ transport here is cheap.", ["pull", "public", "purpose", "publish"], "public", "“public”的意思是“公共的；公众的”。例句：Public transport here is cheap."),
+  tfQ("“push”的意思是“推；推动”，对还是错？", "对", "“push”的意思是“推；推动”。"),
+  chQ("哪个单词的意思是“到达；够到”？", ["profile", "program", "react", "reach"], "reach", "“reach”的意思是“到达；够到”。例句：We reached the village at noon."),
+  chQ("选一个意思是“铁路”的单词完成句子：The _____ connects the two cities.", ["rate", "raise", "railway", "rather"], "railway", "“railway”的意思是“铁路”。例句：The railway connects the two cities."),
+  fillQ(
+    "She changed the photograph on her social media ____.",
+    "She changed the photograph on her social media profile.",
+    "profile",
+    "“profile” = 个人资料；侧面轮廓。She changed the photograph on her social media profile.",
+  ),
+];
+
+const a2l31 = CEFR_LESSONS.find((s) => s.id === "c-a2-31");
+if (a2l31) {
+  a2l31.blurb = "CEFR A2 第 31 课（原站内容）：24 个词。词卡与简单练习（16 题）已按原站第一遍入站；听写待补——原站未保存该遍练习成绩，听写仍锁定，待重做触发保存后再提。";
+  a2l31.extracted = {
+    practiceEasy: CEFR_A2_L31_PRACTICE,
+    dictationWords: [],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;

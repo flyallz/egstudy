@@ -72,11 +72,19 @@ const EXPECTED_IPA = {
   printer: '/prɪntə/', prison: '/prɪzn/', prize: '/praɪz/',
   process: '/prəʊses/', produce: '/prəˈdjuːs/',
   professional: '/prəˈfeʃənl/', professor: '/prəˈfesə/',
+  profile: '/prəʊfaɪl/', program: '/prəʊɡræm/',
+  progress: '/prəʊɡres/', promise: '/prɒmɪs/',
+  pronounce: '/prəˈnaʊns/', protect: '/prəˈtekt/',
+  provide: '/prəˈvaɪd/', pub: '/pʌb/', public: '/pʌblɪk/',
+  publish: '/pʌblɪʃ/', pull: '/pʊl/', purpose: '/pɜːpəs/',
+  push: '/pʊʃ/', quality: '/kwɒləti/', quantity: '/kwɒntəti/',
+  queen: '/kwiːn/', quietly: '/kwaɪətli/', race: '/reɪs/',
+  railway: '/ˈreɪlweɪ/', raise: '/reɪz/', rate: '/reɪt/',
+  rather: '/rɑːðə/', reach: '/riːtʃ/', react: '/riːˈækt/',
 };
 
 const LESSONS = {
-  'c-a2-29': ['pilot', 'peace', 'pick', 'patient', 'particular', 'permission', 'petrol', 'per', 'per cent', 'perhaps'],
-  'c-a2-30': ['platform', 'possession', 'printer', 'prevent', 'produce', 'possibility', 'professor', 'president', 'pop', 'pleased'],
+  'c-a2-31': [],
 };
 
 function sentenceHasAnswer(sentence, answer) {
