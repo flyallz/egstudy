@@ -7995,6 +7995,229 @@ const CEFR_A1_L40_PRON_MEDIUM: string[] = ["television", "swim", "take", "tall",
 const CEFR_A1_L40_PRON_HARD: string[] = ["swim", "Sunday", "sugar", "sun", "sunny", "sweater", "telephone", "teenager", "supermarket", "take"];
 // 第 40 课发音三档合起来覆盖 15/26 词，漏 subject、team、tell、success、tea、sure、swimming、teacher、teach、style、taxi（系原站词表安排、不补编）；tell、teacher、teach 未出现在本课任何一档中。
 
+// CEFR A1 第 41、42 课：2026-11-28 原站逐题提取——中等 16 题、困难 10 题、发音三档。
+// 只收每课第一遍。两课中等均 16/16（+65 XP）、困难均 10/10（+80 XP），无失败、无
+// 保存故障、无跨课续练、无中断。词集与本地文件完全一致（第 41 课 26 词、第 42 课 26 词；
+// 第 41 课全部 5 档共出现 25 词——their 只作选项出现、从未当目标词，第 42 课共出现 22 词——
+// tomato 在任何一档中一次都没出现，toilet、tree、together 只作选项出现；两课均无站外词）。
+// 音标 0 处改动：两课发音三档全部 50 个词次的 IPA 均与本地 WORDS 一致。中等说明仍称四种
+// 题型（含 đúng/sai），抽题仍无判断题；中等计时选择 30 秒、填空 45 秒、连线不显示计时器，
+// 困难计时选择 20 秒、填空 30 秒；中等填空作答前均显示释义提示，困难填空均无提示。路线图
+// 仍滞后（通过后仍显示 Bài tập 1/3★），以结果页为准。发音：麦克风被拦截，词表逐词跳过
+// 查看所得；六档结果页均“CHƯA ĐẠT 80%”、+0 XP，达标数 6/7、7/8、8/10；第 41 课简单级
+// 首词需先点“Xem hướng dẫn micro”→“Bắt đầu đọc”才出现跳过流程（发音页新流程变体）。
+// 反馈例句与卡片例句不一致处（that、thirty、thank、them、thousand、than、three、ticket、
+// travel、train、true、try、tomorrow、title）一律用卡片 ex1 写解释，见各题注释。站内显示
+// 缺陷照原样记录：第 42 课中等第 10 题连线反馈解释文字只列三对、漏了 ticket = vé，但配对
+// 按钮显示 ticket–vé 已配对正确、判定语仍为“Ghép đúng cả bốn cặp”——本站解释按完整四对
+// 收录。数字填空（ten、thirteen）按 L29/L31 惯例作普通 fillQ。重复题照原样保留。
+const CEFR_A1_L41_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“thanks”是什么意思？", ["那个（指远处的东西）", "定冠词（指已确定的人或物）", "谢谢", "剧院"], "谢谢", "“thanks”的意思是“谢谢”。例句：Thanks for the gift!"),
+  matchQM(
+    [["this", "这个（指近处的东西）"], ["thousand", "一千"], ["three", "三（3）"], ["through", "穿过"]],
+    ["穿过", "三（3）", "一千", "这个（指近处的东西）"],
+    "this = 这个（指近处的东西） · thousand = 一千 · three = 三（3） · through = 穿过",
+  ),
+  fillQM(
+    "Five plus five equals ____.",
+    "Five plus five equals ten.",
+    "ten",
+    "“ten” = 十。Five plus five equals ten.",
+  ),
+  chQM("“they”是什么意思？", ["东西；事情", "他们／她们／它们（主格）", "第三（序数词）", "想"], "他们／她们／它们（主格）", "“they”的意思是“他们／她们／它们（主格）”。例句：They are my friends."),
+  chQM("哪个单词的意思是“那个（指远处的东西）”？", ["theatre", "the", "that", "their"], "that", "“that”的意思是“那个（指远处的东西）”。例句：That house is very big."),
+  matchQM(
+    [["through", "穿过"], ["ten", "十"], ["tennis", "网球"], ["terrible", "糟糕的"]],
+    ["网球", "十", "穿过", "糟糕的"],
+    "through = 穿过 · ten = 十 · tennis = 网球 · terrible = 糟糕的",
+  ),
+  fillQM(
+    "My sister is taller ____ I am.",
+    "My sister is taller than I am.",
+    "than",
+    "“than” = 比（用于比较）。My sister is taller than I am.",
+  ),
+  fillQM(
+    "One ____ is equal to 1,000.",
+    "One thousand is equal to 1,000.",
+    "thousand",
+    "“thousand” = 一千。One thousand is equal to 1,000.",
+  ),
+  chQM("选一个意思是“然后”的单词完成句子：We ate dinner, _____ watched TV.", ["there", "then", "they", "thing"], "then", "“then”的意思是“然后”。例句：We ate dinner, then watched TV."),
+  matchQM(
+    [["thing", "东西；事情"], ["think", "想"], ["third", "第三（序数词）"], ["thirsty", "口渴的"]],
+    ["东西；事情", "想", "口渴的", "第三（序数词）"],
+    "thing = 东西；事情 · think = 想 · third = 第三（序数词） · thirsty = 口渴的",
+  ),
+  fillQM(
+    "____ is a small village near the river.",
+    "There is a small village near the river.",
+    "there",
+    "“there” = 在那里。There is a small village near the river.",
+  ),
+  chQM("“thirty”是什么意思？", ["三十（30）", "十三（13）", "十", "他们／她们／它们的"], "三十（30）", "“thirty”的意思是“三十（30）”。例句：My father is thirty years old."),
+  chQM("哪个单词的意思是“感谢（动词，需要宾语）”？", ["定冠词（指已确定的人或物）", "剧院", "那个（指远处的东西）", "感谢（动词，需要宾语）"], "感谢（动词，需要宾语）", "“thank”的意思是“感谢（动词，需要宾语）”。例句：I want to thank you."),
+  matchQM(
+    [["third", "第三（序数词）"], ["thirsty", "口渴的"], ["thirteen", "十三（13）"], ["thirty", "三十（30）"]],
+    ["十三（13）", "三十（30）", "口渴的", "第三（序数词）"],
+    "third = 第三（序数词） · thirsty = 口渴的 · thirteen = 十三（13） · thirty = 三十（30）",
+  ),
+  fillQM(
+    "Twelve plus one is ____.",
+    "Twelve plus one is thirteen.",
+    "thirteen",
+    "“thirteen” = 十三（13）。Twelve plus one is thirteen.",
+  ),
+  chQM("“them”是什么意思？", ["他们／她们／它们（主格）", "他们／她们／它们的", "在那里；有（there is/are）", "他们／她们／它们（宾格）"], "他们／她们／它们（宾格）", "“them”的意思是“他们／她们／它们（宾格）”。例句：I can see them."),
+];
+
+const CEFR_A1_L41_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“through”是什么意思？", ["十", "穿过", "糟糕的", "网球"], "穿过", "“through”的意思是“穿过”。例句：We walked through the park."),
+  fillQH(
+    "First wash your hands, and ____ sit down to eat dinner.",
+    "First wash your hands, and then sit down to eat dinner.",
+    "then",
+    "“then” = 然后。First wash your hands, and then sit down to eat dinner.",
+  ),
+  chQH("哪个单词的意思是“一千”？", ["他们／她们／它们（宾格）", "想", "thousand", "第三（序数词）"], "thousand", "“thousand”的意思是“一千”。例句：A thousand people came to the show."),
+  fillQH(
+    "After her friend gave her a present, she smiled and said '____!'.",
+    "After her friend gave her a present, she smiled and said 'thanks!'.",
+    "thanks",
+    "“thanks” = 谢谢。After her friend gave her a present, she smiled and said 'thanks!'.",
+  ),
+  fillQH(
+    "The weather was ____, with heavy rain and strong winds all day.",
+    "The weather was terrible, with heavy rain and strong winds all day.",
+    "terrible",
+    "“terrible” = 糟糕的。The weather was terrible, with heavy rain and strong winds all day.",
+  ),
+  chQH("哪个单词的意思是“那个（指远处的东西）”？", ["他们／她们／它们（宾格）", "剧院", "that", "他们／她们／它们的"], "that", "“that”的意思是“那个（指远处的东西）”。例句：That house is very big."),
+  fillQH(
+    "The runner was ____ after the race and drank two glasses of water.",
+    "The runner was thirsty after the race and drank two glasses of water.",
+    "thirsty",
+    "“thirsty” = 口渴的。The runner was thirsty after the race and drank two glasses of water.",
+  ),
+  chQH("选一个意思是“比（用于比较）”的单词完成句子：She is taller _____ her brother.", ["them", "their", "than", "think"], "than", "“than”的意思是“比（用于比较）”。例句：He is taller than me."),
+  fillQH(
+    "The children wrote a letter to ____ their teacher for helping them.",
+    "The children wrote a letter to thank their teacher for helping them.",
+    "thank",
+    "“thank” = 感谢（动词，需要宾语）。The children wrote a letter to thank their teacher for helping them.",
+  ),
+  chQH("哪个单词的意思是“三（3）”？", ["十三（13）", "three", "三十（30）", "第三（序数词）"], "three", "“three”的意思是“三（3）”。例句：I have three brothers."),
+];
+
+const CEFR_A1_L41_PRON_EASY: string[] = ["theatre", "the", "thank", "third", "text", "thanks", "then"];
+const CEFR_A1_L41_PRON_MEDIUM: string[] = ["there", "thing", "thirsty", "thousand", "then", "tennis", "text", "ten"];
+const CEFR_A1_L41_PRON_HARD: string[] = ["then", "through", "third", "this", "thanks", "there", "thirsty", "thousand", "than", "test"];
+// 第 41 课发音三档合起来覆盖 17/26 词，漏 terrible、that、thirteen、three、them、think、they、their、thirty（系原站词表安排、不补编）；their 只作选项出现、从未当目标词。
+
+const CEFR_A1_L42_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“to”是什么意思？", ["厕所", "到（介词）", "一起", "今天"], "到（介词）", "“to”的意思是“到（介词）”。例句：I gave the keys to my brother."),
+  matchQM(
+    [["Tuesday", "星期二"], ["Thursday", "星期四"], ["ticket", "票"], ["time", "时间"]],
+    ["票", "时间", "星期四", "星期二"],
+    "Tuesday = 星期二 · Thursday = 星期四 · ticket = 票 · time = 时间",
+  ),
+  fillQM(
+    "They live in a small ____ near the river.",
+    "They live in a small town near the river.",
+    "town",
+    "“town” = 镇。They live in a small town near the river.",
+  ),
+  chQM("“ticket”是什么意思？", ["标题", "累的", "票", "时间"], "票", "“ticket”的意思是“票”。例句：I need a ticket for the bus."),
+  chQM("哪个单词的意思是“旅行”？", ["trip", "tree", "trousers", "travel"], "travel", "“travel”的意思是“旅行”。例句：I love to travel in summer."),
+  matchQM(
+    [["topic", "主题"], ["tourist", "游客"], ["town", "镇"], ["traffic", "交通"]],
+    ["镇", "交通", "游客", "主题"],
+    "topic = 主题 · tourist = 游客 · town = 镇 · traffic = 交通",
+  ),
+  fillQM(
+    "After a long day at work, I feel ____.",
+    "After a long day at work, I feel tired.",
+    "tired",
+    "“tired” = 累的。After a long day at work, I feel tired.",
+  ),
+  fillQM(
+    "We will watch a film ____.",
+    "We will watch a film tonight.",
+    "tonight",
+    "“tonight” = 今晚。We will watch a film tonight.",
+  ),
+  chQM("选一个意思是“星期四”的单词完成句子：I have a meeting on _____.", ["tired", "time", "ticket", "Thursday"], "Thursday", "“Thursday”的意思是“星期四”。例句：I have a meeting on Thursday."),
+  // 站内反馈解释文字只列三对、漏了 ticket = vé，但配对按钮显示 ticket–vé 已配对正确、判定语仍为“Ghép đúng cả bốn cặp”；本站解释按完整四对收录。
+  matchQM(
+    [["try", "试；努力"], ["Tuesday", "星期二"], ["Thursday", "星期四"], ["ticket", "票"]],
+    ["试；努力", "星期二", "票", "星期四"],
+    "try = 试；努力 · Tuesday = 星期二 · Thursday = 星期四 · ticket = 票",
+  ),
+  fillQM(
+    "My new ____ are blue.",
+    "My new trousers are blue.",
+    "trousers",
+    "“trousers” = 裤子。My new trousers are blue.",
+  ),
+  chQM("哪个单词的意思是“火车”？", ["train", "travel", "tree", "trip"], "train", "“train”的意思是“火车”。例句：I go to work by train."),
+  chQM("“true”是什么意思？", ["试；努力", "星期二", "星期四", "真的；正确的"], "真的；正确的", "“true”的意思是“真的；正确的”。例句：Is this story true?"),
+  matchQM(
+    [["tomorrow", "明天"], ["tonight", "今晚"], ["too", "也；太"], ["tooth", "牙"]],
+    ["也；太", "今晚", "明天", "牙"],
+    "tomorrow = 明天 · tonight = 今晚 · too = 也；太 · tooth = 牙",
+  ),
+  fillQM(
+    "What is the ____ of the book?",
+    "What is the title of the book?",
+    "title",
+    "“title” = 标题。What is the title of the book?",
+  ),
+  chQM("“traffic”是什么意思？", ["交通", "火车", "旅行", "树"], "交通", "“traffic”的意思是“交通”。例句：There is a lot of traffic today."),
+];
+
+const CEFR_A1_L42_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“try”是什么意思？", ["试；努力", "票", "星期二", "星期四"], "试；努力", "“try”的意思是“试；努力”。例句：I want to try this cake."),
+  fillQH(
+    "He put on a pair of black ____ that covered both legs.",
+    "He put on a pair of black trousers that covered both legs.",
+    "trousers",
+    "“trousers” = 裤子。He put on a pair of black trousers that covered both legs.",
+  ),
+  chQH("选一个意思是“主题”的单词完成句子：Our _____ today is food.", ["traffic", "tourist", "topic", "town"], "topic", "“topic”的意思是“主题”。例句：Our topic today is food."),
+  fillQH(
+    "There was so much ____ on the road that cars moved very slowly.",
+    "There was so much traffic on the road that cars moved very slowly.",
+    "traffic",
+    "“traffic” = 交通。There was so much traffic on the road that cars moved very slowly.",
+  ),
+  fillQH(
+    "She checked the ____ on her watch because she did not want to be late.",
+    "She checked the time on her watch because she did not want to be late.",
+    "time",
+    "“time” = 时间。She checked the time on her watch because she did not want to be late.",
+  ),
+  chQH("选一个意思是“票”的单词完成句子：I need a _____ for the bus.", ["time", "title", "tired", "ticket"], "ticket", "“ticket”的意思是“票”。例句：I need a ticket for the bus."),
+  fillQH(
+    "The ____ arrived at platform four and passengers began to get on.",
+    "The train arrived at platform four and passengers began to get on.",
+    "train",
+    "“train” = 火车。The train arrived at platform four and passengers began to get on.",
+  ),
+  chQH("哪个单词的意思是“明天”？", ["tonight", "tomorrow", "tooth", "too"], "tomorrow", "“tomorrow”的意思是“明天”。例句：I will call you tomorrow."),
+  fillQH(
+    "The school organised a ____ to the zoo for the younger pupils.",
+    "The school organised a trip to the zoo for the younger pupils.",
+    "trip",
+    "“trip” = 旅行。The school organised a trip to the zoo for the younger pupils.",
+  ),
+  chQH("“title”是什么意思？", ["到（介词）", "标题", "今天", "一起"], "标题", "“title”的意思是“标题”。例句：What is the title of this book?"),
+];
+
+const CEFR_A1_L42_PRON_EASY: string[] = ["too", "traffic", "topic", "true", "train", "try", "tooth"];
+const CEFR_A1_L42_PRON_MEDIUM: string[] = ["time", "tourist", "title", "tooth", "town", "Thursday", "traffic", "try"];
+const CEFR_A1_L42_PRON_HARD: string[] = ["tourist", "ticket", "Tuesday", "today", "topic", "too", "to", "traffic", "town", "trip"];
+// 第 42 课发音三档合起来覆盖 17/26 词，漏 toilet、trousers、tree、together、tonight、tomato、travel、tired、tomorrow（系原站词表安排、不补编）；tomato 在本课任何一档中一次都没出现，toilet、tree、together 只作选项出现。
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -11389,12 +11612,19 @@ function applyExtractedCefrA1() {
   const l41 = CEFR_LESSONS.find((s) => s.id === "c-a1-41");
   if (l41) {
     l41.words = CEFR_A1_L41_WORDS.map(ewToWord);
-    l41.blurb = "CEFR A1 第 41 课（原站内容）：26 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l41.blurb = "CEFR A1 第 41 课（原站内容）：26 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l41.extracted = {
       practiceEasy: CEFR_A1_L41_PRACTICE,
+      practiceMedium: CEFR_A1_L41_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L41_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L41_PRON_EASY,
+      pronMedium: CEFR_A1_L41_PRON_MEDIUM,
+      pronHard: CEFR_A1_L41_PRON_HARD,
       dictationWords: ["third", "thirty", "thirsty", "than", "text", "think", "test", "this", "three", "thing"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -11402,12 +11632,19 @@ function applyExtractedCefrA1() {
   const l42 = CEFR_LESSONS.find((s) => s.id === "c-a1-42");
   if (l42) {
     l42.words = CEFR_A1_L42_WORDS.map(ewToWord);
-    l42.blurb = "CEFR A1 第 42 课（原站内容）：26 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l42.blurb = "CEFR A1 第 42 课（原站内容）：26 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l42.extracted = {
       practiceEasy: CEFR_A1_L42_PRACTICE,
+      practiceMedium: CEFR_A1_L42_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L42_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L42_PRON_EASY,
+      pronMedium: CEFR_A1_L42_PRON_MEDIUM,
+      pronHard: CEFR_A1_L42_PRON_HARD,
       dictationWords: ["title", "trip", "too", "travel", "topic", "toilet", "try", "together", "train", "trousers"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
