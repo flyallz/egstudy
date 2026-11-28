@@ -13814,6 +13814,67 @@ if (a2l32) {
   };
 }
 
+// CEFR A2 第 33 课：2026-11-28 原站逐题提取——单词卡 25 张、简单练习 16 题（第一遍 16/16）、
+// 听写待补（简单练习通过未保存，听写仍锁定）。只收第一遍。词集与本地文件完全一致（25/25）。
+// 音标按原站改 6 处（原站为准，全是去首音节重音 ˈ）：sadly /ˈsædli/ → /sædli/、sailing
+// /ˈseɪlɪŋ/ → /seɪlɪŋ/、rubbish /ˈrʌbɪʃ/ → /rʌbɪʃ/、salary /ˈsæləri/ → /sæləri/、
+// running /ˈrʌnɪŋ/ → /rʌnɪŋ/、runner /ˈrʌnə/ → /rʌnə/。例句 0 处改动（反馈例句与卡片例句
+// 一致：第 4 题反馈例句用复数 rocks，与卡片例句 1 “The path is covered with rocks.” 一致）。
+// 学卡第一次 25/25 未保存，第二次重做后在结业屏点“Làm bài tập →”才保存成功（学卡不属于
+// 练习/听写“pass”，不适用不重做规则；第一次学卡内容照原样入站）。简单练习结果页显示 1/3★、
+// +50 XP、16/16，但路线图与历史页复核均无保存记录（仍 1/10 星、练习 0/3 星、听写锁定，
+// A2 总星 87/400），按规矩不重做，第一遍 16 题照原样入站。简单练习介绍页本次显示及格线 60%，
+// 介绍称“仅一题打字”但本套有两题打字填空（第 8、16 题），与介绍不符，照实记录。
+const CEFR_A2_L33_PRACTICE: QuizQuestion[] = [
+  tfQ("“sailing”的意思是“调味汁；酱汁”，对还是错？", "错", "“sailing”的意思是“帆船运动；航行”。“调味汁；酱汁”是“sauce”的意思。"),
+  chQ("哪个单词的意思是“角色；作用”？", ["role", "route", "roof", "round"], "role", "“role”的意思是“角色；作用”。例句：She plays an important role in the team."),
+  matchQ(
+    [["rise", "上升；升起"], ["rock", "岩石；石块；摇滚乐"], ["role", "角色；作用"], ["roof", "屋顶"]],
+    ["上升；升起", "岩石；石块；摇滚乐", "屋顶", "角色；作用"],
+    "rise = 上升；升起 · rock = 岩石；石块；摇滚乐 · role = 角色；作用 · roof = 屋顶",
+  ),
+  chQ("“rock”是什么意思？", ["圆形的", "角色；作用", "岩石；石块；摇滚乐", "屋顶"], "岩石；石块；摇滚乐", "“rock”的意思是“岩石；石块；摇滚乐”。例句：The path is covered with rocks."),
+  tfQ("“running”的意思是“乘船航行；扬帆”，对还是错？", "错", "“running”的意思是“跑步；赛跑”。“乘船航行；扬帆”是“sail”的意思。"),
+  chQ("选一个意思是“垃圾；废物”的单词完成句子：Put the _____ in the bin.", ["rubbish", "rude", "runner", "running"], "rubbish", "“rubbish”的意思是“垃圾；废物”。例句：Put the rubbish in the bin."),
+  chQ("“salary”是什么意思？", ["薪水；工资", "出售；减价销售", "调味汁；酱汁", "节省；拯救；保存"], "薪水；工资", "“salary”的意思是“薪水；工资”。例句：Her salary rose by ten per cent."),
+  fillQ(
+    "The little girl was ___ when she heard thunder at night.",
+    "The little girl was scared when she heard thunder at night.",
+    "scared",
+    "“scared” = 害怕的；恐惧的。The little girl was scared when she heard thunder at night.",
+  ),
+  tfQ("“round”的意思是“圆形的”，对还是错？", "对", "“round”的意思是“圆形的”。"),
+  chQ("“route”是什么意思？", ["跑步者；赛跑运动员", "粗鲁的；无礼的", "路线；线路", "垃圾；废物"], "路线；线路", "“route”的意思是“路线；线路”。例句：This is the shortest route to the sea."),
+  matchQ(
+    [["runner", "跑步者；赛跑运动员"], ["running", "跑步；赛跑"], ["sadly", "悲伤地；令人遗憾地"], ["safe", "安全的"]],
+    ["跑步者；赛跑运动员", "安全的", "悲伤地；令人遗憾地", "跑步；赛跑"],
+    "runner = 跑步者；赛跑运动员 · running = 跑步；赛跑 · sadly = 悲伤地；令人遗憾地 · safe = 安全的",
+  ),
+  chQ("哪个单词的意思是“节省；拯救；保存”？", ["respond", "save", "scared", "researcher"], "save", "“save”的意思是“节省；拯救；保存”。例句：She saves money every month."),
+  tfQ("“response”的意思是“戒指；圆圈”，对还是错？", "错", "“response”的意思是“答复；反应”。“戒指；圆圈”是“ring”的意思。"),
+  chQ("哪个单词的意思是“屋顶”？", ["route", "rubbish", "round", "roof"], "roof", "“roof”的意思是“屋顶”。例句：The storm damaged the roof."),
+  chQ("选一个意思是“出售；减价销售”的单词完成句子：The house is for _____.", ["scared", "sauce", "save", "sale"], "sale", "“sale”的意思是“出售；减价销售”。例句：The house is for sale."),
+  fillQ(
+    "He poured tomato ___ over his pasta before eating.",
+    "He poured tomato sauce over his pasta before eating.",
+    "sauce",
+    "“sauce” = 调味汁；酱汁。He poured tomato sauce over his pasta before eating.",
+  ),
+];
+
+const a2l33 = CEFR_LESSONS.find((s) => s.id === "c-a2-33");
+if (a2l33) {
+  a2l33.blurb = "CEFR A2 第 33 课（原站内容）：25 个词。先学完词卡，再做练习（简单档）；听写待补（原站未保存简单练习通过，听写仍锁定）；中等、困难档与发音待补。";
+  a2l33.extracted = {
+    practiceEasy: CEFR_A2_L33_PRACTICE,
+    dictationWords: [],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
 for (const [index, sourceWords] of [B1_FIRST_LESSON, B1_SECOND_LESSON, B1_THIRD_LESSON, B1_FOURTH_LESSON, B1_FIFTH_LESSON, B1_SIXTH_LESSON, B1_SEVENTH_LESSON, B1_EIGHTH_LESSON, B1_NINTH_LESSON, B1_TENTH_LESSON, B1_ELEVENTH_LESSON, B1_TWELFTH_LESSON, B1_THIRTEENTH_LESSON, B1_FOURTEENTH_LESSON, B1_FIFTEENTH_LESSON, B1_SIXTEENTH_LESSON, B1_SEVENTEENTH_LESSON, B1_EIGHTEENTH_LESSON, B1_NINETEENTH_LESSON, B1_TWENTIETH_LESSON, B1_TWENTY_FIRST_LESSON, B1_TWENTY_SECOND_LESSON, B1_TWENTY_THIRD_LESSON, B1_TWENTY_FOURTH_LESSON, B1_TWENTY_FIFTH_LESSON, B1_TWENTY_SIXTH_LESSON, B1_TWENTY_SEVENTH_LESSON, B1_TWENTY_EIGHTH_LESSON, B1_TWENTY_NINTH_LESSON, B1_THIRTIETH_LESSON, B1_THIRTY_FIRST_LESSON, B1_THIRTY_SECOND_LESSON, B1_THIRTY_THIRD_LESSON, B1_THIRTY_FOURTH_LESSON].entries()) {
   const set = CEFR_LESSONS.find((item) => item.id === `c-b1-${index + 1}`);
   if (!set) continue;

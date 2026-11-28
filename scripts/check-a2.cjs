@@ -90,11 +90,22 @@ const EXPECTED_IPA = {
   relationship: '/rɪˈleɪʃnʃɪp/', remove: '/rɪˈmuːv/', repair: '/rɪˈpeə/',
   replace: '/rɪˈpleɪs/', reporter: '/rɪˈpɔːtə/', request: '/rɪˈkwest/',
   research: '/rɪˈsɜːtʃ/', reply: '/rɪˈplaɪ/',
+  researcher: '/rɪˈsɜːtʃə/', respond: '/rɪˈspɒnd/',
+  response: '/rɪˈspɒns/', rest: '/rest/',
+  review: '/rɪˈvjuː/', ring: '/rɪŋ/',
+  rise: '/raɪz/', rock: '/rɒk/',
+  role: '/rəʊl/', roof: '/ruːf/',
+  round: '/raʊnd/', route: '/ruːt/',
+  rubbish: '/rʌbɪʃ/', rude: '/ruːd/',
+  runner: '/rʌnə/', running: '/rʌnɪŋ/',
+  sadly: '/sædli/', safe: '/seɪf/',
+  sail: '/seɪl/', sailing: '/seɪlɪŋ/',
+  salary: '/sæləri/', sale: '/seɪl/',
+  sauce: '/sɔːs/', save: '/seɪv/', scared: '/skeəd/',
 };
 
 const LESSONS = {
-  'c-a2-31': ["quantity", "purpose", "raise", "provide", "rate", "queen", "push", "program", "pronounce", "public"],
-  'c-a2-32': ["recognize", "record", "recording", "region", "replace", "recently", "regular", "realize", "relationship", "reporter"],
+  'c-a2-33': [],
 };
 
 function sentenceHasAnswer(sentence, answer) {

@@ -1,4 +1,4 @@
-// A2 第 1–40 课：词条、词性、英文例句按原站 CSV 核对；课次边界按原站每课词数重排；第 1–10 课音标已按原站卡片正面逐张核对（2026-11-28），第 11–40 课音标待核。
+// A2 第 1–40 课：词条、词性、英文例句按原站 CSV 核对；课次边界按原站每课词数重排；第 1–33 课音标已按原站逐张核对（2026-11-28），第 34–40 课音标待核。
 // 释义与用法译自原站越南语字段。原站学卡顺序每次进入会重排，故这里按词库顺序存储。
 export type OriginalA2Word = [string, string, string, string, string, string, string];
 
@@ -696,15 +696,15 @@ export const A2_THIRTY_THIRD_LESSON: OriginalA2Word[] = [
   ["roof", "/ruːf/", "名词", "屋顶", "可数名词；复数 roofs", "The storm damaged the roof.", "Birds sat on the roof."],
   ["round", "/raʊnd/", "形容词", "圆形的", "描述物体形状", "The table is round.", "She has a round face."],
   ["route", "/ruːt/", "名词", "路线；线路", "可数名词", "This is the shortest route to the sea.", "The bus route changed last month."],
-  ["rubbish", "/ˈrʌbɪʃ/", "名词", "垃圾；废物", "不可数名词；英式英语用 rubbish，美式英语常用 garbage", "Put the rubbish in the bin.", "They collect the rubbish on Tuesdays."],
+  ["rubbish", "/rʌbɪʃ/", "名词", "垃圾；废物", "不可数名词；英式英语用 rubbish，美式英语常用 garbage", "Put the rubbish in the bin.", "They collect the rubbish on Tuesdays."],
   ["rude", "/ruːd/", "形容词", "粗鲁的；无礼的", "反义词 polite", "It is rude to interrupt.", "He was rude to the waiter."],
-  ["runner", "/ˈrʌnə/", "名词", "跑步者；赛跑运动员", "指跑步的人", "The runner finished in two hours.", "She is the fastest runner in school."],
-  ["running", "/ˈrʌnɪŋ/", "名词", "跑步；赛跑", "不可数名词；go running = 去跑步", "Running keeps me healthy.", "He took up running last year."],
-  ["sadly", "/ˈsædli/", "副词", "悲伤地；令人遗憾地", "sad 的副词形式", "Sadly, the old tree had to be cut down.", "She smiled sadly and said goodbye."],
+  ["runner", "/rʌnə/", "名词", "跑步者；赛跑运动员", "指跑步的人", "The runner finished in two hours.", "She is the fastest runner in school."],
+  ["running", "/rʌnɪŋ/", "名词", "跑步；赛跑", "不可数名词；go running = 去跑步", "Running keeps me healthy.", "He took up running last year."],
+  ["sadly", "/sædli/", "副词", "悲伤地；令人遗憾地", "sad 的副词形式", "Sadly, the old tree had to be cut down.", "She smiled sadly and said goodbye."],
   ["safe", "/seɪf/", "形容词", "安全的", "反义词 dangerous", "This street is safe at night.", "Keep your passport in a safe place."],
   ["sail", "/seɪl/", "动词", "乘船航行；扬帆", "sail to a place = 乘船前往某地", "They sailed to the island.", "The ship sails at dawn."],
-  ["sailing", "/ˈseɪlɪŋ/", "名词", "帆船运动；航行", "不可数名词；go sailing = 去玩帆船", "Sailing is popular on this lake.", "We went sailing last Sunday."],
-  ["salary", "/ˈsæləri/", "名词", "薪水；工资", "通常指按月或按年支付的工资；复数 salaries", "Her salary rose by ten per cent.", "The job offers a good salary."],
+  ["sailing", "/seɪlɪŋ/", "名词", "帆船运动；航行", "不可数名词；go sailing = 去玩帆船", "Sailing is popular on this lake.", "We went sailing last Sunday."],
+  ["salary", "/sæləri/", "名词", "薪水；工资", "通常指按月或按年支付的工资；复数 salaries", "Her salary rose by ten per cent.", "The job offers a good salary."],
   ["sale", "/seɪl/", "名词", "出售；减价销售", "for sale = 待售；in the sale = 在促销活动中", "The house is for sale.", "I bought this coat in the sale."],
   ["sauce", "/sɔːs/", "名词", "调味汁；酱汁", "可数或不可数名词", "Add tomato sauce to the pasta.", "This fish sauce is from Phu Quoc."],
   ["save", "/seɪv/", "动词", "节省；拯救；保存", "save money = 存钱；save a file = 保存文件", "She saves money every month.", "Save the file before you close it."],
