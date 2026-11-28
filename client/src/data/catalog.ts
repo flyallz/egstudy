@@ -13700,6 +13700,9 @@ if (a2l30) {
 // +1 未增加），第 31 课听写直达链接两次均被重定向回路线图，第 32 课全部锁定（学卡直达链接亦重定向）。
 // 按“只收第一遍”定规，这 16 题照常入站；听写与第 32 课待重派任务：先重做一次第 31 课简单练习触发保
 // 存（重做题不入站），再提听写与第 32 课。原站路线图现仍为 A2 30/40 课、82/400 星。
+// 2026-11-28 11:11 重试成功：重做简单练习 16/16 后保存成功，路线图升至 2/10 星，听写解锁；听写 8/10
+// （quantity 超时、rate 误听成 right），1/3★、+50 XP，该课升至 3/10 星，第 32 课解锁；原站路线图现为
+// A2 32/40 课、86/400 星。听写词表照首次播放顺序收录，未重做。
 const CEFR_A2_L31_PRACTICE: QuizQuestion[] = [
   tfQ("“queen”的意思是“女王；王后”，对还是错？", "对", "“queen”的意思是“女王；王后”。"),
   chQ("哪个单词的意思是“质量；品质”？", ["quantity", "quietly", "queen", "quality"], "quality", "“quality”的意思是“质量；品质”。例句：The quality of the food is excellent."),
@@ -13739,10 +13742,71 @@ const CEFR_A2_L31_PRACTICE: QuizQuestion[] = [
 
 const a2l31 = CEFR_LESSONS.find((s) => s.id === "c-a2-31");
 if (a2l31) {
-  a2l31.blurb = "CEFR A2 第 31 课（原站内容）：24 个词。词卡与简单练习（16 题）已按原站第一遍入站；听写待补——原站未保存该遍练习成绩，听写仍锁定，待重做触发保存后再提。";
+  a2l31.blurb = "CEFR A2 第 31 课（原站内容）：24 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
   a2l31.extracted = {
     practiceEasy: CEFR_A2_L31_PRACTICE,
-    dictationWords: [],
+    dictationWords: ["quantity", "purpose", "raise", "provide", "rate", "queen", "push", "program", "pronounce", "public"],
+    cardsXp: 35,
+    practiceXp: 50,
+    dictationXp: 50,
+    totalStars: 10,
+  };
+}
+
+// CEFR A2 第 32 课：2026-11-28 原站逐题提取——单词卡 24 张、简单练习 16 题（第一遍 16/16）、听写 10 词
+// （7/10，未过 80% 线）。只收第一遍。词集与本地文件完全一致（24/24）。音标按原站改 10 处（原站为准）：
+// recipe /ˈresəpi/ → /resəpi/、realize /ˈrɪəlaɪz/ → /riːəlaɪz/、recent /ˈriːsnt/ → /riːsnt/、region
+// /ˈriːdʒən/ → /riːdʒən/、recently /ˈriːsntli/ → /riːsntli/、regular /ˈreɡjələ/ → /regjələ/、recognize
+// /ˈrekəɡnaɪz/ → /rekəɡnaɪz/、recommend /ˌrekəˈmend/ → /rekəˈmend/、recycle /ˌriːˈsaɪkl/ → /riːˈsaɪkl/、
+// record /ˈrekɔːd/ → /rekɔːd/（全是去重音符号 ˈ/ˌ）。例句改 1 处（原站为准）：refer 例 2 “The letter
+// refers to our meeting.” → “The letter referred to our meeting.”（过去式）。简单练习结果页显示 1/3★、
+// +50 XP、16/16；听写 7/10（region、realize、reporter 三词超时：两次首次播放无语音、一次转录把 reporter
+// 写成 Repeat 后重听超时），0/3★、+0 XP，未重做，词表照首次播放顺序收录。连线题右列展示顺序简报未记
+// 录，本批右列按配对重排后入站（核对脚本只验右列是配对释义的排列）。原站路线图现为 A2 32/40 课、86/400 星。
+const CEFR_A2_L32_PRACTICE: QuizQuestion[] = [
+  tfQ("“region”的意思是“地区；区域”，对还是错？", "对", "“region”的意思是“地区；区域”。"),
+  chQ("哪个单词的意思是“更换；取代”？", ["reply", "replace", "request", "reporter"], "replace", "“replace”的意思是“更换；取代”。例句：We replaced the old fridge."),
+  matchQ(
+    [["recently", "最近；近来"], ["reception", "接待处；招待会"], ["recipe", "食谱；烹饪方法"], ["recognize", "认出；识别"]],
+    ["接待处；招待会", "认出；识别", "最近；近来", "食谱；烹饪方法"],
+    "recently = 最近；近来 · reception = 接待处；招待会 · recipe = 食谱；烹饪方法 · recognize = 认出；识别",
+  ),
+  chQ("哪个单词的意思是“认出；识别”？", ["recognize", "recommend", "recording", "record"], "recognize", "“recognize”的意思是“认出；识别”。例句：I did not recognize you with short hair."),
+  tfQ("“remove”的意思是“回复；答复”，对还是错？", "错", "“remove”的意思是“移走；去除”。“回复；答复”是“reply”的意思。"),
+  chQ("选一个意思是“记录；纪录”的单词完成句子：Keep a _____ of your spending.", ["recording", "recycle", "reduce", "record"], "record", "“record”的意思是“记录；纪录”。例句：Keep a record of your spending."),
+  chQ("“reduce”是什么意思？", ["提及；查阅", "减少；降低", "拒绝", "地区；区域"], "减少；降低", "“reduce”的意思是“减少；降低”。例句：The shop reduced its prices."),
+  // 原站填空接受过去式 refused（与第 6 课 behaved 同类，屈折形式照原站收录）。
+  fillQ(
+    "He ___ to sign the paper until he had read it.",
+    "He refused to sign the paper until he had read it.",
+    "refused",
+    "“refuse” = 拒绝（过去式 refused）。He refused to sign the paper until he had read it.",
+  ),
+  tfQ("“receive”的意思是“接待处；招待会”，对还是错？", "错", "“receive”的意思是“收到；接到”。“接待处；招待会”是“reception”的意思。"),
+  chQ("“reception”是什么意思？", ["食谱；烹饪方法", "推荐；建议", "认出；识别", "接待处；招待会"], "接待处；招待会", "“reception”的意思是“接待处；招待会”。例句：Ask at reception for your key."),
+  matchQ(
+    [["recommend", "推荐；建议"], ["record", "记录；纪录"], ["recording", "录音；录像"], ["recycle", "回收利用；再循环"]],
+    ["记录；纪录", "回收利用；再循环", "推荐；建议", "录音；录像"],
+    "recommend = 推荐；建议 · record = 记录；纪录 · recording = 录音；录像 · recycle = 回收利用；再循环",
+  ),
+  chQ("选一个意思是“请求；要求”的单词完成句子：They made a _____ for more time.", ["research", "request", "realize", "receive"], "request", "“request”的意思是“请求；要求”。例句：They made a request for more time."),
+  tfQ("“recent”的意思是“食谱；烹饪方法”，对还是错？", "错", "“recent”的意思是“最近的；近来的”。“食谱；烹饪方法”是“recipe”的意思。"),
+  chQ("哪个单词的意思是“回复；答复”？", ["request", "research", "reporter", "reply"], "reply", "“reply”的意思是“回复；答复”。例句：She replied to my email at once."),
+  chQ("选一个意思是“意识到；明白”的单词完成句子：I did not _____ how late it was.", ["recent", "realize", "receive", "recently"], "realize", "“realize”的意思是“意识到；明白”。例句：I did not realize how late it was."),
+  fillQ(
+    "The teacher did not ___ to the difficult chapter during the lesson.",
+    "The teacher did not refer to the difficult chapter during the lesson.",
+    "refer",
+    "“refer” = 提及；查阅。The teacher did not refer to the difficult chapter during the lesson.",
+  ),
+];
+
+const a2l32 = CEFR_LESSONS.find((s) => s.id === "c-a2-32");
+if (a2l32) {
+  a2l32.blurb = "CEFR A2 第 32 课（原站内容）：24 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+  a2l32.extracted = {
+    practiceEasy: CEFR_A2_L32_PRACTICE,
+    dictationWords: ["recognize", "record", "recording", "region", "replace", "recently", "regular", "realize", "relationship", "reporter"],
     cardsXp: 35,
     practiceXp: 50,
     dictationXp: 50,

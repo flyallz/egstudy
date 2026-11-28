@@ -3,8 +3,9 @@
 // keep this in the repo so it survives. Extend LESSONS for each new round.)
 // Validates: 16 easy questions (choice 12 = tfQ 4 + chQ 8, match 2, blank 2),
 // choice answers resolve by text, match right columns are exact permutations,
-// fillQ answers are lesson words with the answer (or an inflected form) in the
-// sentence, dictation lists byte-identical to the brief, XP/star 35/50/50/10,
+// fillQ answers are lesson words (or an inflected form of one, e.g. L6 behaved /
+// L32 refused) with the answer form present in the sentence, dictation lists
+// byte-identical to the brief, XP/star 35/50/50/10,
 // no Vietnamese characters in the new blocks, and every lesson word's stored
 // phonetic matches the brief's site IPA.
 const path = require('path');
@@ -81,10 +82,19 @@ const EXPECTED_IPA = {
   queen: '/kwiːn/', quietly: '/kwaɪətli/', race: '/reɪs/',
   railway: '/ˈreɪlweɪ/', raise: '/reɪz/', rate: '/reɪt/',
   rather: '/rɑːðə/', reach: '/riːtʃ/', react: '/riːˈækt/',
+  realize: '/riːəlaɪz/', receive: '/rɪˈsiːv/', recent: '/riːsnt/',
+  recently: '/riːsntli/', recipe: '/resəpi/', recognize: '/rekəɡnaɪz/',
+  recommend: '/rekəˈmend/', record: '/rekɔːd/', recording: '/rɪˈkɔːdɪŋ/',
+  recycle: '/riːˈsaɪkl/', reduce: '/rɪˈdjuːs/', refer: '/rɪˈfɜː/',
+  refuse: '/rɪˈfjuːz/', region: '/riːdʒən/', regular: '/regjələ/',
+  relationship: '/rɪˈleɪʃnʃɪp/', remove: '/rɪˈmuːv/', repair: '/rɪˈpeə/',
+  replace: '/rɪˈpleɪs/', reporter: '/rɪˈpɔːtə/', request: '/rɪˈkwest/',
+  research: '/rɪˈsɜːtʃ/', reply: '/rɪˈplaɪ/',
 };
 
 const LESSONS = {
-  'c-a2-31': [],
+  'c-a2-31': ["quantity", "purpose", "raise", "provide", "rate", "queen", "push", "program", "pronounce", "public"],
+  'c-a2-32': ["recognize", "record", "recording", "region", "replace", "recently", "regular", "realize", "relationship", "reporter"],
 };
 
 function sentenceHasAnswer(sentence, answer) {
@@ -125,7 +135,8 @@ async function main() {
         if ((q.pairs ?? []).length !== 4) errors.push(`Q${n} match pairs != 4`);
       } else if (kind === 'blank') {
         const a = (q.answerText ?? '').toLowerCase();
-        if (!lessonWords.has(a)) errors.push(`Q${n} fill answer not a lesson word: ${q.answerText}`);
+        const baseForms = [a, a.replace(/ed$/, ''), a.replace(/d$/, ''), a.replace(/es$/, ''), a.replace(/s$/, '')];
+        if (!baseForms.some((f) => lessonWords.has(f))) errors.push(`Q${n} fill answer not a lesson word: ${q.answerText}`);
         if (!sentenceHasAnswer(q.sentence ?? '', a)) errors.push(`Q${n} fill answer not in sentence`);
       }
       if (VIETNAMESE.test(JSON.stringify(q))) errors.push(`Q${n} contains Vietnamese`);
