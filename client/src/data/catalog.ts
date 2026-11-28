@@ -7541,6 +7541,226 @@ const CEFR_A1_L36_PRON_MEDIUM: string[] = ["right", "room", "Saturday", "report"
 const CEFR_A1_L36_PRON_HARD: string[] = ["road", "river", "relax", "sad", "ride", "Saturday", "sandwich", "say", "routine", "report"];
 // 第 36 课发音三档合起来覆盖 17/24 词，漏 run、rule、salad、result、restaurant、repeat、remember（系原站词表安排、不补编）。
 
+// CEFR A1 第 37、38 课：2026-11-28 原站逐题提取——中等 16 题、困难 10 题、发音三档。
+// 只收每课第一遍（两课中等 16/16、困难 10/10）。词集与本地文件完全一致（两课各 25 词；
+// 第 37 课全部 5 档共出现 25 词，第 38 课共出现 23 词——soon 与 sleep 只作为干扰项出现、
+// 从未作为目标词；两课均无站外词）。音标 0 处改动：两课发音三档全部 50 个词次的 IPA 均与本地
+// WORDS 一致。中等说明仍称四种题型（含 đúng/sai），抽题仍无判断题；困难计时器在反馈页仍继续
+// 走（不影响答题）。练习弹窗统计仍是此前简单档成绩（100%/16/16/1 次完成），中级/高级通过后
+// 未变。发音：麦克风被拦截，词表逐词跳过查看所得；六档结果页均“CHƯA ĐẠT 80%”、+0 XP，达标
+// 数 6/7、7/8、8/10；麦克风提示为旧措辞（“Bạn đã chặn quyền micro cho trang này…”）；跳过
+// 按钮需先点一次麦克风才会出现。路线图星数滞后：四次练习通过后两课练习仍显示 1/3 星，以结果
+// 页为准，首轮照常入站，未重做。本轮十档各只做一次完整通过，无中断、无自动恢复干扰、无标签页
+// 读取失败。反馈例句与卡片例句不一致处（school、sell、sea、snow、sixty、something、slow）
+// 一律用卡片 ex1 写解释，见各题注释。第 37 课 science 只作为干扰项出现（中 Q4、Q12、难 Q6
+// 的选项），从未作为目标词。重复题照原样保留：37 难 Q1 = 中 Q1（选项顺序不同）。
+const CEFR_A1_L37_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“section”是什么意思？", ["部分", "卖", "发送；寄出", "看见；见面"], "部分", "“section”的意思是“部分”。例句：Read the first section of the book."),
+  matchQM(
+    [["seventeen", "十七（17）"], ["seventy", "七十（70）"], ["share", "分享"], ["she", "她"]],
+    ["十七（17）", "七十（70）", "她", "分享"],
+    "seventeen = 十七（17） · seventy = 七十（70） · share = 分享 · she = 她",
+  ),
+  fillQM(
+    "We spent the afternoon ____, looking for shoes and clothes in several stores.",
+    "We spent the afternoon shopping, looking for shoes and clothes in several stores.",
+    "shopping",
+    "“shopping” = 购物。We spent the afternoon shopping, looking for shoes and clothes in several stores.",
+  ),
+  chQM("“school”是什么意思？", ["科学", "科学家", "海", "学校"], "学校", "“school”的意思是“学校”。例句：I go to school at seven."),
+  chQM("哪个单词的意思是“衬衫”？", ["shopping", "shop", "shirt", "shoe"], "shirt", "“shirt”的意思是“衬衫”。例句：He is wearing a white shirt."),
+  matchQM(
+    [["shoe", "鞋"], ["shop", "商店（英式）"], ["shopping", "购物"], ["short", "短的；矮的"]],
+    ["商店（英式）", "购物", "鞋", "短的；矮的"],
+    "shoe = 鞋 · shop = 商店（英式） · shopping = 购物 · short = 短的；矮的",
+  ),
+  fillQM(
+    "Seven groups of ten children make ____ children.",
+    "Seven groups of ten children make seventy children.",
+    "seventy",
+    "“seventy” = 七十（70）。Seven groups of ten children make seventy children.",
+  ),
+  fillQM(
+    "Marie Curie was a famous ____ who studied physics and chemistry.",
+    "Marie Curie was a famous scientist who studied physics and chemistry.",
+    "scientist",
+    "“scientist” = 科学家。Marie Curie was a famous scientist who studied physics and chemistry.",
+  ),
+  chQM("选一个意思是“淋浴喷头；淋浴”的单词完成句子：I take a _____ every morning.", ["shower", "sick", "science", "school"], "shower", "“shower”的意思是“淋浴喷头；淋浴”。例句：I take a shower every morning."),
+  matchQM(
+    [["short", "短的；矮的"], ["should", "应该"], ["show", "给看；指给"], ["shower", "淋浴喷头；淋浴"]],
+    ["淋浴喷头；淋浴", "应该", "短的；矮的", "给看；指给"],
+    "short = 短的；矮的 · should = 应该 · show = 给看；指给 · shower = 淋浴喷头；淋浴",
+  ),
+  fillQM(
+    "My sister is thirteen, and ____ likes playing tennis.",
+    "My sister is thirteen, and she likes playing tennis.",
+    "she",
+    "“she” = 她。My sister is thirteen, and she likes playing tennis.",
+  ),
+  chQM("选一个意思是“生病的”的单词完成句子：I feel _____ today.", ["science", "school", "sick", "scientist"], "sick", "“sick”的意思是“生病的”。例句：I feel sick today."),
+  chQM("“September”是什么意思？", ["九月", "七十（70）", "十七（17）", "七（7）"], "九月", "“September”的意思是“九月”。例句：School starts in September."),
+  matchQM(
+    [["send", "发送；寄出"], ["sentence", "句子"], ["September", "九月"], ["seven", "七（7）"]],
+    ["九月", "七（7）", "发送；寄出", "句子"],
+    "send = 发送；寄出 · sentence = 句子 · September = 九月 · seven = 七（7）",
+  ),
+  fillQM(
+    "You ____ drink more water if you are thirsty; it is a good idea.",
+    "You should drink more water if you are thirsty; it is a good idea.",
+    "should",
+    "“should” = 应该。You should drink more water if you are thirsty; it is a good idea.",
+  ),
+  chQM("“sell”是什么意思？", ["卖", "发送；寄出", "看见；见面", "部分"], "卖", "“sell”的意思是“卖”。例句：They sell fresh fruit here."),
+];
+
+const CEFR_A1_L37_PRACTICE_HARD: QuizQuestion[] = [
+  // 与中等第 1 题同题、选项顺序不同（原站题库重复出题，照原样保留）。
+  chQH("“section”是什么意思？", ["看见；见面", "卖", "发送；寄出", "部分"], "部分", "“section”的意思是“部分”。例句：Read the first section of the book."),
+  fillQH(
+    "The farmer watched a white ____ eating grass and growing wool.",
+    "The farmer watched a white sheep eating grass and growing wool.",
+    "sheep",
+    "“sheep” = 绵羊。The farmer watched a white sheep eating grass and growing wool.",
+  ),
+  chQH("选一个意思是“给看；指给”的单词完成句子：Please ___ me your photos.", ["sell", "show", "see", "send"], "show", "“show”的意思是“给看；指给”。例句：Please show me your photos."),
+  fillQH(
+    "He felt ____ and stayed in bed because he had a fever.",
+    "He felt sick and stayed in bed because he had a fever.",
+    "sick",
+    "“sick” = 生病的。He felt sick and stayed in bed because he had a fever.",
+  ),
+  fillQH(
+    "My sister and I ____ a room, so we sleep in the same bedroom.",
+    "My sister and I share a room, so we sleep in the same bedroom.",
+    "share",
+    "“share” = 分享。My sister and I share a room, so we sleep in the same bedroom.",
+  ),
+  chQH("选一个意思是“短的；矮的”的单词完成句子：My brother is very _____.", ["school", "short", "science", "sell"], "short", "“short”的意思是“短的；矮的”。例句：My brother is very short."),
+  fillQH(
+    "He forgot to ____ his homework by email before the deadline.",
+    "He forgot to send his homework by email before the deadline.",
+    "send",
+    "“send” = 发送。He forgot to send his homework by email before the deadline.",
+  ),
+  chQH("哪个单词的意思是“海”？", ["see", "sell", "section", "sea"], "sea", "“sea”的意思是“海”。例句：We swim in the sea."),
+  fillQH(
+    "He ironed his ____ before going to the job interview.",
+    "He ironed his shirt before going to the job interview.",
+    "shirt",
+    "“shirt” = 衬衫。He ironed his shirt before going to the job interview.",
+  ),
+  chQH("“seventeen”是什么意思？", ["十七（17）", "七（7）", "七十（70）", "绵羊"], "十七（17）", "“seventeen”的意思是“十七（17）”。例句：She is seventeen years old."),
+];
+
+const CEFR_A1_L37_PRON_EASY: string[] = ["sick", "school", "shower", "shop", "see", "show", "section"];
+const CEFR_A1_L37_PRON_MEDIUM: string[] = ["should", "sentence", "sell", "share", "shoe", "seventy", "shirt", "show"];
+const CEFR_A1_L37_PRON_HARD: string[] = ["shirt", "send", "seven", "sick", "shop", "share", "seventy", "seventeen", "sheep", "shoe"];
+// 第 37 课发音三档合起来覆盖 18/25 词，漏 science、shopping、short、scientist、she、September、sea（系原站词表安排、不补编）。
+
+const CEFR_A1_L38_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“snake”是什么意思？", ["一些", "雪", "蛇", "所以"], "蛇", "“snake”的意思是“蛇”。例句：The snake is long and green."),
+  matchQM(
+    [["small", "小的"], ["snake", "蛇"], ["snow", "雪"], ["so", "所以"]],
+    ["小的", "蛇", "雪", "所以"],
+    "small = 小的 · snake = 蛇 · snow = 雪 · so = 所以",
+  ),
+  fillQM(
+    "If you add 15 and 1, the answer is ____.",
+    "If you add 15 and 1, the answer is sixteen.",
+    "sixteen",
+    "“sixteen” = 十六（16）。If you add 15 and 1, the answer is sixteen.",
+  ),
+  chQM("“something”是什么意思？", ["歌", "儿子", "有时", "某物"], "某物", "“something”的意思是“某物”。例句：I want something to eat."),
+  chQM("哪个单词的意思是“有时”？", ["son", "song", "soon", "sometimes"], "sometimes", "“sometimes”的意思是“有时”。例句：Sometimes I walk to school."),
+  matchQM(
+    [["six", "六（6）"], ["sixteen", "十六（16）"], ["sixty", "六十（60）"], ["skill", "技能"]],
+    ["技能", "六（6）", "十六（16）", "六十（60）"],
+    "six = 六（6） · sixteen = 十六（16） · sixty = 六十（60） · skill = 技能",
+  ),
+  fillQM(
+    "She wore a short blue ____ that reached her knees.",
+    "She wore a short blue skirt that reached her knees.",
+    "skirt",
+    "“skirt” = 裙子。She wore a short blue skirt that reached her knees.",
+  ),
+  fillQM(
+    "She developed the ____ of drawing by practising for an hour each day.",
+    "She developed the skill of drawing by practising for an hour each day.",
+    "skill",
+    "“skill” = 技能。She developed the skill of drawing by practising for an hour each day.",
+  ),
+  chQM("哪个单词的意思是“某人（中性，书面语也用）”？", ["situation", "sister", "someone", "somebody"], "someone", "“someone”的意思是“某人（中性，书面语也用）”。例句：Someone called you this morning."),
+  matchQM(
+    [["so", "所以"], ["some", "一些"], ["somebody", "某人（常用于口语）"], ["something", "某物"]],
+    ["所以", "某人（常用于口语）", "一些", "某物"],
+    "so = 所以 · some = 一些 · somebody = 某人（常用于口语） · something = 某物",
+  ),
+  fillQM(
+    "Please ____ on that chair rather than standing by the door.",
+    "Please sit on that chair rather than standing by the door.",
+    "sit",
+    "“sit” = 坐。Please sit on that chair rather than standing by the door.",
+  ),
+  chQM("选一个意思是“歌手”的单词完成句子：That _____ has a beautiful voice.", ["sleep", "small", "slow", "singer"], "singer", "“singer”的意思是“歌手”。例句：That singer has a beautiful voice."),
+  chQM("“snow”是什么意思？", ["姐姐；妹妹", "慢的", "雪", "唱歌"], "雪", "“snow”的意思是“雪”。例句：The snow is white and cold."),
+  matchQM(
+    [["somebody", "某人（常用于口语）"], ["something", "某物"], ["sometimes", "有时"], ["son", "儿子"]],
+    ["某人（常用于口语）", "某物", "有时", "儿子"],
+    "somebody = 某人（常用于口语） · something = 某物 · sometimes = 有时 · son = 儿子",
+  ),
+  fillQM(
+    "Could I have ____ water, please, just a little to drink?",
+    "Could I have some water, please, just a little to drink?",
+    "some",
+    "“some” = 一些。Could I have some water, please, just a little to drink?",
+  ),
+  chQM("“sixty”是什么意思？", ["坐", "十六（16）", "六十（60）", "姐姐；妹妹"], "六十（60）", "“sixty”的意思是“六十（60）”。例句：My grandfather is sixty."),
+];
+
+const CEFR_A1_L38_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“similar”是什么意思？", ["姐姐；妹妹", "相似的", "唱歌", "歌手"], "相似的", "“similar”的意思是“相似的”。例句：Our bags are similar."),
+  fillQH(
+    "The choir will ____ at the school concert next week.",
+    "The choir will sing at the school concert next week.",
+    "sing",
+    "“sing” = 唱歌。The choir will sing at the school concert next week.",
+  ),
+  chQH("哪个单词的意思是“某人（常用于口语）”？", ["somebody", "someone", "sit", "six"], "somebody", "“somebody”的意思是“某人（常用于口语）”。例句：Somebody is knocking at the door."),
+  fillQH(
+    "Their ____ is eight years old and loves football.",
+    "Their son is eight years old and loves football.",
+    "son",
+    "“son” = 儿子。Their son is eight years old and loves football.",
+  ),
+  fillQH(
+    "The long ____ moved across the ground without legs and used its tongue to sense smells.",
+    "The long snake moved across the ground without legs and used its tongue to sense smells.",
+    "snake",
+    "“snake” = 蛇。The long snake moved across the ground without legs and used its tongue to sense smells.",
+  ),
+  chQH("哪个单词的意思是“某物”？", ["sing", "sleep", "something", "sister"], "something", "“something”的意思是“某物”。例句：I want something to eat."),
+  fillQH(
+    "We did not know what to do in such an unexpected ____.",
+    "We did not know what to do in such an unexpected situation.",
+    "situation",
+    "“situation” = 情况。We did not know what to do in such an unexpected situation.",
+  ),
+  chQH("哪个单词的意思是“雪”？", ["snow", "slow", "small", "sit"], "snow", "“snow”的意思是“雪”。例句：The snow is white and cold."),
+  fillQH(
+    "I do not walk to school every day, but I ____ go on foot when the weather is good.",
+    "I do not walk to school every day, but I sometimes go on foot when the weather is good.",
+    "sometimes",
+    "“sometimes” = 有时。I do not walk to school every day, but I sometimes go on foot when the weather is good.",
+  ),
+  chQH("“slow”是什么意思？", ["有时", "姐姐；妹妹", "慢的", "六十（60）"], "慢的", "“slow”的意思是“慢的”。例句：The bus is very slow."),
+];
+
+const CEFR_A1_L38_PRON_EASY: string[] = ["six", "situation", "small", "snake", "sister", "slow", "sometimes"];
+const CEFR_A1_L38_PRON_MEDIUM: string[] = ["situation", "song", "so", "singer", "six", "sister", "skill", "snow"];
+const CEFR_A1_L38_PRON_HARD: string[] = ["somebody", "sometimes", "skill", "something", "some", "small", "sixteen", "sit", "singer", "sister"];
+// 第 38 课发音三档合起来覆盖 17/25 词，漏 sing、soon、sleep、sixty、someone、son、skirt、similar（系原站词表安排、不补编）。
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -10855,12 +11075,19 @@ function applyExtractedCefrA1() {
   const l37 = CEFR_LESSONS.find((s) => s.id === "c-a1-37");
   if (l37) {
     l37.words = CEFR_A1_L37_WORDS.map(ewToWord);
-    l37.blurb = "CEFR A1 第 37 课（原站内容）：25 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l37.blurb = "CEFR A1 第 37 课（原站内容）：25 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l37.extracted = {
       practiceEasy: CEFR_A1_L37_PRACTICE,
+      practiceMedium: CEFR_A1_L37_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L37_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L37_PRON_EASY,
+      pronMedium: CEFR_A1_L37_PRON_MEDIUM,
+      pronHard: CEFR_A1_L37_PRON_HARD,
       dictationWords: ["short", "sick", "sell", "shirt", "science", "September", "shoe", "see", "sheep", "she"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -10868,12 +11095,19 @@ function applyExtractedCefrA1() {
   const l38 = CEFR_LESSONS.find((s) => s.id === "c-a1-38");
   if (l38) {
     l38.words = CEFR_A1_L38_WORDS.map(ewToWord);
-    l38.blurb = "CEFR A1 第 38 课（原站内容）：25 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l38.blurb = "CEFR A1 第 38 课（原站内容）：25 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l38.extracted = {
       practiceEasy: CEFR_A1_L38_PRACTICE,
+      practiceMedium: CEFR_A1_L38_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L38_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L38_PRON_EASY,
+      pronMedium: CEFR_A1_L38_PRON_MEDIUM,
+      pronHard: CEFR_A1_L38_PRON_HARD,
       dictationWords: ["somebody", "skill", "slow", "son", "sixteen", "someone", "song", "sixty", "some", "six"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };

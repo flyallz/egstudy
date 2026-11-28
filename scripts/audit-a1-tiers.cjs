@@ -200,6 +200,20 @@ const EXPECTED_IPA = {
   relax: '/rɪˈlæks/', rich: '/rɪtʃ/', river: '/ˈrɪvə/',
   ride: '/raɪd/', sandwich: '/ˈsænwɪdʒ/',
   say: '/seɪ/', routine: '/ruːˈtiːn/',
+  sick: '/sɪk/', school: '/skuːl/', shower: '/ˈʃaʊə/',
+  shop: '/ʃɒp/', see: '/siː/', show: '/ʃəʊ/',
+  section: '/ˈsekʃn/', should: '/ʃʊd/',
+  sentence: '/ˈsentəns/', sell: '/sel/', share: '/ʃeə/',
+  shoe: '/ʃuː/', seventy: '/ˈsevnti/', shirt: '/ʃɜːt/',
+  send: '/send/', seven: '/ˈsevn/',
+  seventeen: '/ˌsevnˈtiːn/', sheep: '/ʃiːp/',
+  six: '/sɪks/', situation: '/ˌsɪtʃuˈeɪʃn/',
+  small: '/smɔːl/', snake: '/sneɪk/', sister: '/ˈsɪstə/',
+  slow: '/sləʊ/', sometimes: '/ˈsʌmtaɪmz/',
+  song: '/sɒŋ/', so: '/səʊ/', singer: '/ˈsɪŋə/',
+  skill: '/skɪl/', snow: '/snəʊ/',
+  somebody: '/ˈsʌmbədi/', something: '/ˈsʌmθɪŋ/',
+  some: '/sʌm/', sixteen: '/ˌsɪksˈtiːn/', sit: '/sɪt/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -245,7 +259,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26', 'c-a1-27', 'c-a1-28', 'c-a1-29', 'c-a1-30', 'c-a1-31', 'c-a1-32', 'c-a1-33', 'c-a1-34', 'c-a1-35', 'c-a1-36']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26', 'c-a1-27', 'c-a1-28', 'c-a1-29', 'c-a1-30', 'c-a1-31', 'c-a1-32', 'c-a1-33', 'c-a1-34', 'c-a1-35', 'c-a1-36', 'c-a1-37', 'c-a1-38']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
