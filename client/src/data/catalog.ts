@@ -8449,6 +8449,128 @@ const CEFR_A1_L44_PRON_MEDIUM: string[] = ["when", "wife", "water", "watch", "we
 const CEFR_A1_L44_PRON_HARD: string[] = ["wear", "weekend", "wall", "walk", "west", "Wednesday", "well", "wake", "which", "week"];
 // 第 44 课发音三档合起来覆盖 19/27 词，漏 who、what、warm、white、want、why、way、weather（系原站词表安排、不补编）；what、want 全程未出现。
 
+// CEFR A1 第 45 课（A1 最后一课）：2026-11-28 原站逐题提取——中等 16 题、困难 10 题、发音三档。
+// 只收每课第一遍。中等 16/16（+65 XP）、困难 10/10（+80 XP），无失败、无保存故障、
+// 无跨课续练、无中断。词集与本地文件完全一致（27 词；全部 5 档共出现 24 词——worker
+// 只在中等第 13 题作干扰选项释义，yes 只在中等第 4 题作干扰选项释义，write 只在困难第 10 题
+// 作干扰选项，从未当目标词；无站外词）。音标 7 处改动（站内为准）：woman、writer、
+// wonderful、yellow、window、writing、yesterday 共 7 个词补首音节重音 ˈ（人工逐词比对时
+// 又漏了，审计脚本第一遍查出——第 43–44 课刚吃过同一亏）；其余 18 个词次与本地一致。
+// 中等说明仍称四种题型（含 đúng/sai），抽题仍无判断题；中等计时选择 30 秒、
+// 填空 45 秒、连线不显示计时器，困难计时选择 20 秒、填空 30 秒；中等填空作答前均显示释义
+// 提示，困难填空均无提示。路线图仍滞后（通过后仍 2/10 星、Bài tập 1/3★），以结果页为准；
+// 弹窗统计再次显示简单档的 16/16（中等通过前已有一条 100% 记录，即简单档成绩；困难弹窗
+// 显示的也是同一组 16/16 统计）。发音：麦克风被拦截，词表逐词跳过查看所得；三档结果页
+// 均“CHƯA ĐẠT 80%”、+0 XP，达标数 6/7、7/8、8/10；简报算了一笔账：简单档结果页要求
+// 6/7（85.7%）与弹窗说的 70%（应为 5/7）不符，困难档要求 8/10（80%）与弹窗说的 85%
+// （应为 9/10）不符——站内显示不一致，站内规则不变。反馈例句与卡片例句不一致处（year、
+// your、wonderful、with、yellow、world）一律用卡片 ex1 写解释，见各题注释。本轮简报未截
+// 断任何句子（“不许截断、原句写全”的要求起了作用）。小显示问题：困难第 10 题作答后正确
+// 选项按钮只显示释义加对勾、未显示字母 A（其余选项仍有 B、C、D），反馈内容一致，答案按文
+// 字取。重复题照原样保留：中等第 8 题与困难第 5 题同句。
+const CEFR_A1_L45_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“writer”是什么意思？", ["作家", "错的", "写作；文章", "嗯；是啊（口语）"], "作家", "“writer”的意思是“作家”。例句：She is a famous writer."),
+  matchQM(
+    [["young", "年轻的"], ["your", "你的"], ["yourself", "你自己"], ["will", "将；会"]],
+    ["你的", "年轻的", "将；会", "你自己"],
+    "young = 年轻的 · your = 你的 · yourself = 你自己 · will = 将；会",
+  ),
+  fillQM(
+    "The internet allows people in different parts of the ___ to communicate.",
+    "The internet allows people in different parts of the world to communicate.",
+    "world",
+    "“world” = 世界。The internet allows people in different parts of the world to communicate.",
+  ),
+  chQM("“year”是什么意思？", ["昨天", "是；好的", "黄色的", "年"], "年", "“year”的意思是“年”。例句：My brother is nine years old."),
+  chQM("哪个单词的意思是“你的”？", ["your", "yourself", "win", "will"], "your", "“your”的意思是“你的”。例句：Is this your bag?"),
+  matchQM(
+    [["yourself", "你自己"], ["will", "将；会"], ["win", "赢；获胜"], ["window", "窗户"]],
+    ["将；会", "赢；获胜", "你自己", "窗户"],
+    "yourself = 你自己 · will = 将；会 · win = 赢；获胜 · window = 窗户",
+  ),
+  fillQM(
+    "The restaurant served a glass of white ___ made from grapes.",
+    "The restaurant served a glass of white wine made from grapes.",
+    "wine",
+    "“wine” = 葡萄酒。The restaurant served a glass of white wine made from grapes.",
+  ),
+  fillQM(
+    "I ___ call you tomorrow; I promise to do it then.",
+    "I will call you tomorrow; I promise to do it then.",
+    "will",
+    "“will” = 将。I will call you tomorrow; I promise to do it then.",
+  ),
+  chQM("选一个意思是“你；你们”的单词完成句子：Can _____ swim?", ["yourself", "you", "your", "young"], "you", "“you”的意思是“你；你们”。例句：Can you swim?"),
+  matchQM(
+    [["without", "没有"], ["woman", "女人"], ["wonderful", "极好的；美妙的"], ["word", "单词；话"]],
+    ["没有", "单词；话", "女人", "极好的；美妙的"],
+    "without = 没有 · woman = 女人 · wonderful = 极好的；美妙的 · word = 单词；话",
+  ),
+  fillQM(
+    "I looked out of the ___ and saw that it was snowing.",
+    "I looked out of the window and saw that it was snowing.",
+    "window",
+    "“window” = 窗户。I looked out of the window and saw that it was snowing.",
+  ),
+  chQM("选一个意思是“黄色的”的单词完成句子：The sun is _____.", ["wrong", "with", "word", "yellow"], "yellow", "“yellow”的意思是“黄色的”。例句：The sun is yellow."),
+  chQM("“wonderful”是什么意思？", ["工作", "工人", "极好的；美妙的", "单词；话"], "极好的；美妙的", "“wonderful”的意思是“极好的；美妙的”。例句：We had a wonderful time."),
+  matchQM(
+    [["winter", "冬天"], ["with", "和；一起"], ["without", "没有"], ["woman", "女人"]],
+    ["和；一起", "女人", "冬天", "没有"],
+    "winter = 冬天 · with = 和；一起 · without = 没有 · woman = 女人",
+  ),
+  fillQM(
+    "An elderly ___ was helping a child cross the road.",
+    "An elderly woman was helping a child cross the road.",
+    "woman",
+    "“woman” = 女人。An elderly woman was helping a child cross the road.",
+  ),
+  chQM("“with”是什么意思？", ["没有", "极好的；美妙的", "女人", "和；一起"], "和；一起", "“with”的意思是“和；一起”。例句：Come with me."),
+];
+
+const CEFR_A1_L45_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“your”是什么意思？", ["赢；获胜", "你自己", "你的", "将；会"], "你的", "“your”的意思是“你的”。例句：Is this your bag?"),
+  fillQH(
+    "Although she is still ____, she has already learned three languages.",
+    "Although she is still young, she has already learned three languages.",
+    "young",
+    "“young” = 年轻的。Although she is still young, she has already learned three languages.",
+  ),
+  chQH("选一个意思是“嗯；是啊（口语）”的单词完成句子：_____, I agree.", ["yesterday", "year", "yellow", "yeah"], "yeah", "“yeah”的意思是“嗯；是啊（口语）”。例句：Yeah, I agree."),
+  fillQH(
+    "The cat watched the birds from the ___ beside the sofa.",
+    "The cat watched the birds from the window beside the sofa.",
+    "window",
+    "“window” = 窗户。The cat watched the birds from the window beside the sofa.",
+  ),
+  fillQH(
+    "I ___ call you tomorrow; I promise to do it then.",
+    "I will call you tomorrow; I promise to do it then.",
+    "will",
+    "“will” = 将。I will call you tomorrow; I promise to do it then.",
+  ),
+  chQH("选一个意思是“写作；文章”的单词完成句子：Her _____ is very clear.", ["wrong", "writing", "yeah", "year"], "writing", "“writing”的意思是“写作；文章”。例句：Her writing is very clear."),
+  fillQH(
+    "She does not ____ on Fridays, so she stays at home with her children.",
+    "She does not work on Fridays, so she stays at home with her children.",
+    "work",
+    "“work” = 工作。She does not work on Fridays, so she stays at home with her children.",
+  ),
+  chQH("哪个单词的意思是“黄色的”？", ["window", "win", "yellow", "writer"], "yellow", "“yellow”的意思是“黄色的”。例句：The sun is yellow."),
+  fillQH(
+    "The famous ___ published many novels and short stories.",
+    "The famous writer published many novels and short stories.",
+    "writer",
+    "“writer” = 作家。The famous writer published many novels and short stories.",
+  ),
+  chQH("“world”是什么意思？", ["世界", "作家", "写", "将；会"], "世界", "“world”的意思是“世界”。例句：English is spoken around the world."),
+];
+
+const CEFR_A1_L45_PRON_EASY: string[] = ["without", "young", "you", "woman", "wrong", "your", "writer"];
+const CEFR_A1_L45_PRON_MEDIUM: string[] = ["your", "year", "would", "yourself", "with", "wonderful", "work", "writer"];
+const CEFR_A1_L45_PRON_HARD: string[] = ["wrong", "word", "yellow", "window", "win", "writer", "will", "writing", "work", "yesterday"];
+// 第 45 课发音三档合起来覆盖 20/27 词，漏 worker、wine、world、yeah、yes、write、winter（系原站词表安排、不补编）；worker、yes 只作干扰选项释义，write 只在困难第 10 题作干扰选项，从未当目标词。
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -10980,22 +11102,22 @@ const CEFR_A1_L45_WORDS: EW[] = [
   ["yeah", "/jeə/", "感叹词", "嗯；是啊（口语）", "yeah = yes 的口语说法，更随意", "Yeah, I agree.", "Yeah, that sounds good."],
   ["your", "/jɔː/", "限定词", "你的", "your = you 的所有格", "Is this your bag?", "I like your shoes."],
   ["would", "/wʊd/", "情态动词", "会；想要（客气说法）", "would like = 想要，比 want 更客气（I would like a cup of tea）；like 表示一般的喜好（I like tea）。Would you…? 是客气的请求。", "I would like a cup of tea.", "Would you help me, please?"],
-  ["yellow", "/jeləʊ/", "形容词", "黄色的", "表示颜色：黄色", "The sun is yellow.", "She has a yellow dress."],
-  ["woman", "/wʊmən/", "名词", "女人", "复数：women", "The woman is reading a book.", "That woman is my teacher."],
+  ["yellow", "/ˈjeləʊ/", "形容词", "黄色的", "表示颜色：黄色", "The sun is yellow.", "She has a yellow dress."],
+  ["woman", "/ˈwʊmən/", "名词", "女人", "复数：women", "The woman is reading a book.", "That woman is my teacher."],
   ["yes", "/jes/", "感叹词", "是；好的", "yes 比 yeah 更正式", "Yes, I can help you.", "Yes, this is my book."],
   ["without", "/wɪˈðaʊt/", "介词", "没有", "without = 没有（with 的反义词）", "I can't see without my glasses.", "She left without a word."],
-  ["window", "/wɪndəʊ/", "名词", "窗户", "open/close the window = 打开/关上窗户", "Please open the window.", "The cat is near the window."],
+  ["window", "/ˈwɪndəʊ/", "名词", "窗户", "open/close the window = 打开/关上窗户", "Please open the window.", "The cat is near the window."],
   ["write", "/raɪt/", "动词", "写", "write a letter/email = 写信/写邮件", "I write a letter to my friend.", "Please write your name here."],
   ["word", "/wɜːd/", "名词", "单词；话", "a new word = 新单词；in other words = 换句话说", "This word is difficult.", "I learn ten new words a day."],
   ["work", "/wɜːk/", "动词", "工作", "动词：工作（work in a shop, work hard = 在商店工作、努力工作）。作名词是不可数名词，指工作本身（a lot of work = 很多工作）；具体的一份工作说 a job，不说 a work。", "I work in an office.", "She works every day."],
   ["winter", "/wɪntə/", "名词", "冬天", "in winter = 在冬天", "It is cold in winter.", "I love the winter snow."],
   ["year", "/jɪə/", "名词", "年", "this year = 今年；every year = 每年", "My brother is nine years old.", "We meet once a year."],
-  ["writing", "/raɪtɪŋ/", "名词", "写作；文章", "practice writing = 练习写作", "Her writing is very clear.", "I enjoy writing in English."],
+  ["writing", "/ˈraɪtɪŋ/", "名词", "写作；文章", "practice writing = 练习写作", "Her writing is very clear.", "I enjoy writing in English."],
   ["wrong", "/rɒŋ/", "形容词", "错的", "right or wrong = 对还是错", "This answer is wrong.", "You have the wrong number."],
-  ["wonderful", "/wʌndəfl/", "形容词", "极好的；美妙的", "a wonderful day/idea = 美好的一天/绝妙的主意", "We had a wonderful time.", "What a wonderful idea!"],
+  ["wonderful", "/ˈwʌndəfl/", "形容词", "极好的；美妙的", "a wonderful day/idea = 美好的一天/绝妙的主意", "We had a wonderful time.", "What a wonderful idea!"],
   ["will", "/wɪl/", "情态动词", "将；会", "will + 动词原形（将来时）", "We will travel next month.", "She will be happy."],
-  ["writer", "/raɪtə/", "名词", "作家", "a famous writer = 著名作家", "She is a famous writer.", "The writer lives in London."],
-  ["yesterday", "/jestədeɪ/", "副词", "昨天", "yesterday 与过去时连用", "I saw her yesterday.", "We played football yesterday."],
+  ["writer", "/ˈraɪtə/", "名词", "作家", "a famous writer = 著名作家", "She is a famous writer.", "The writer lives in London."],
+  ["yesterday", "/ˈjestədeɪ/", "副词", "昨天", "yesterday 与过去时连用", "I saw her yesterday.", "We played football yesterday."],
 ];
 
 const CEFR_A1_L45_PRACTICE: QuizQuestion[] = [
@@ -11923,12 +12045,19 @@ function applyExtractedCefrA1() {
   const l45 = CEFR_LESSONS.find((s) => s.id === "c-a1-45");
   if (l45) {
     l45.words = CEFR_A1_L45_WORDS.map(ewToWord);
-    l45.blurb = "CEFR A1 第 45 课（原站内容）：27 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l45.blurb = "CEFR A1 第 45 课（原站内容）：27 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l45.extracted = {
       practiceEasy: CEFR_A1_L45_PRACTICE,
+      practiceMedium: CEFR_A1_L45_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L45_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L45_PRON_EASY,
+      pronMedium: CEFR_A1_L45_PRON_MEDIUM,
+      pronHard: CEFR_A1_L45_PRON_HARD,
       dictationWords: ["wonderful", "you", "yellow", "will", "yesterday", "year", "yeah", "your", "worker", "yes"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
