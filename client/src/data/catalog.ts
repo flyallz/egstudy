@@ -7761,6 +7761,240 @@ const CEFR_A1_L38_PRON_MEDIUM: string[] = ["situation", "song", "so", "singer", 
 const CEFR_A1_L38_PRON_HARD: string[] = ["somebody", "sometimes", "skill", "something", "some", "small", "sixteen", "sit", "singer", "sister"];
 // 第 38 课发音三档合起来覆盖 17/25 词，漏 sing、soon、sleep、sixty、someone、son、skirt、similar（系原站词表安排、不补编）。
 
+// CEFR A1 第 39、40 课：2026-11-28 原站逐题提取——中等 16 题、困难 10 题、发音三档。
+// 只收每课第一遍。第 39 课中等 16/16（+65 XP）；第 39 课困难首轮在第 9 题答错（浏览器填了
+// stop，正确答案 station），原站因困难须满分直接结束本轮，第 10 题未出现——首轮抽题不完整，
+// 未入站；重做任务一次通过取回完整 10 题抽题（10/10，+80 XP），以下第 39 课困难即重做抽题。
+// 第 40 课中等 16/16（+65 XP）、困难 10/10（+80 XP）。词集与本地文件完全一致（第 39 课 25 词、第 40 课
+// 26 词；第 39 课全部 5 档共出现 23 词——sound、study 未出现在任何一档，第 40 课共出现 23 词——
+// tell、teacher、teach 未出现在任何一档；两课均无站外词）。音标 0 处改动：两课发音三档全部 50
+// 个词次的 IPA 均与本地 WORDS 一致。中等说明仍称四种题型（含 đúng/sai），抽题仍无判断题；
+// 本轮中等弹窗写通过线“Đúng từ 70% trở lên”（此前各轮或不写百分比、或写 80%——弹窗文本
+// 本来就不稳定；站内中等通过仍按 80%，不改代码）。练习弹窗统计仍是此前简单档成绩（100%/
+// 16/16/1 次完成），中级/高级通过后未变；路线图总星仍停在 154/450，以结果页为准。发音：
+// 麦克风被拦截，词表逐词跳过查看所得；六档结果页均“CHƯA ĐẠT 80%”、+0 XP，达标数 6/7、
+// 7/8、8/10。反馈例句与卡片例句不一致处（spell、street、start、story、south、space、
+// student、television、tea、team、table、take、success、swimming、swim）一律用卡片 ex1
+// 写解释，见各题注释。两个中文同形词组按惯例加词性括号区分：spell（动词）/ spelling（名词）
+// ——越语区分 đánh vần 与 chính tả, cách đánh vần，中文都作“拼写”；swim（动词）/ swimming
+// （名词）——越语区分 bơi 与 việc bơi, môn bơi lội，中文都作“游泳”。第 40 课中等第 7 题
+// taxi 的答前释义提示在题面显示被截断（“xe …”），反馈给完整版“xe taxi”，按 WORDS 形式
+// 收录；第 14 题连线反馈顶行被截断（“take” = lấy, cầm; mang đi;），解释框为完整版，按
+// 完整版收录。重复题照原样保留：40 难 Q1 = 中 Q1（选项顺序不同）。
+const CEFR_A1_L39_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“soup”是什么意思？", ["汤", "空间；宇宙", "南方", "说（一种语言）"], "汤", "“soup”的意思是“汤”。例句：The soup is hot."),
+  matchQM(
+    [["stay", "停留；待着"], ["still", "还"], ["stop", "停下"], ["story", "故事"]],
+    ["还", "停留；待着", "故事", "停下"],
+    "stay = 停留；待着 · still = 还 · stop = 停下 · story = 故事",
+  ),
+  fillQM(
+    "Could you ____ more slowly so that I can understand your words?",
+    "Could you speak more slowly so that I can understand your words?",
+    "speak",
+    "“speak” = 说（一种语言）。Could you speak more slowly so that I can understand your words?",
+  ),
+  // spell 与 spelling 在越语里区分（đánh vần / chính tả, cách đánh vần），中文都作“拼写”，选项加词性括号区分。
+  chQM("“spell”是什么意思？", ["运动", "花（钱）；花（时间）", "拼写（动词）", "拼写（名词）"], "拼写（动词）", "“spell”的意思是“拼写”。例句：Can you spell your name?"),
+  chQM("哪个单词的意思是“街道”？", ["station", "street", "start", "star"], "street", "“street”的意思是“街道”。例句：There are many cars on the street."),
+  matchQM(
+    [["statement", "声明"], ["station", "车站"], ["stay", "停留；待着"], ["still", "还"]],
+    ["还", "停留；待着", "车站", "声明"],
+    "statement = 声明 · station = 车站 · stay = 停留；待着 · still = 还",
+  ),
+  fillQM(
+    "Could you ___ making so much noise because the baby is trying to sleep?",
+    "Could you stop making so much noise because the baby is trying to sleep?",
+    "stop",
+    "“stop” = 停下。Could you stop making so much noise because the baby is trying to sleep?",
+  ),
+  fillQM(
+    "The train will arrive at the ___ at 6:30.",
+    "The train will arrive at the station at 6:30.",
+    "station",
+    "“station” = 车站。The train will arrive at the station at 6:30.",
+  ),
+  chQM("选一个意思是“站”的单词完成句子：Please _____ up.", ["statement", "stand", "star", "start"], "stand", "“stand”的意思是“站”。例句：Please stand up."),
+  matchQM(
+    [["star", "星星"], ["start", "开始"], ["statement", "声明"], ["station", "车站"]],
+    ["声明", "星星", "开始", "车站"],
+    "star = 星星 · start = 开始 · statement = 声明 · station = 车站",
+  ),
+  fillQM(
+    "Her smile is ___ because it makes everyone feel happy.",
+    "Her smile is special because it makes everyone feel happy.",
+    "special",
+    "“special” = 特别的。Her smile is special because it makes everyone feel happy.",
+  ),
+  chQM("哪个单词的意思是“开始”？", ["start", "strong", "speak", "south"], "start", "“start”的意思是“开始”。例句：The movie starts at seven."),
+  chQM("“story”是什么意思？", ["声明", "故事", "车站", "拼写（名词）"], "故事", "“story”的意思是“故事”。例句：My mother tells me a story at night."),
+  matchQM(
+    [["still", "还"], ["stop", "停下"], ["story", "故事"], ["street", "街道"]],
+    ["还", "街道", "故事", "停下"],
+    "still = 还 · stop = 停下 · story = 故事 · street = 街道",
+  ),
+  fillQM(
+    "The coffee is too ___ for me because I prefer a light taste.",
+    "The coffee is too strong for me because I prefer a light taste.",
+    "strong",
+    "“strong” = 强壮的。The coffee is too strong for me because I prefer a light taste.",
+  ),
+  chQM("“south”是什么意思？", ["空间；宇宙", "运动", "南方", "北方"], "南方", "“south”的意思是“南方”。例句：The birds fly to the south in winter."),
+];
+
+// 第 39 课困难：首轮在第 9 题答错（填 stop，正确答案 station）后本轮结束、第 10 题
+// 未出现，抽题不完整；以下为重做任务一次通过的完整 10 题抽题（10/10，+80 XP），首轮
+// 9 题未入站，记录见 DATA-PLAN。重做抽题与首轮抽题不同属正常（原站每轮随机抽题）。
+const CEFR_A1_L39_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“strong”是什么意思？", ["强壮的", "学生", "抱歉；遗憾", "学习；研究"], "强壮的", "“strong”的意思是“强壮的”。例句：My father is very strong."),
+  fillQH(
+    "The driver had to ___ the car when the traffic light turned red.",
+    "The driver had to stop the car when the traffic light turned red.",
+    "stop",
+    "“stop” = 停下。The driver had to stop the car when the traffic light turned red.",
+  ),
+  chQH("哪个单词的意思是“星星”？", ["station", "statement", "start", "star"], "star", "“star”的意思是“星星”。例句：I can see many stars tonight."),
+  fillQH(
+    "My grandmother told us a ___ about a brave child and a lost dog.",
+    "My grandmother told us a story about a brave child and a lost dog.",
+    "story",
+    "“story” = 故事。My grandmother told us a story about a brave child and a lost dog.",
+  ),
+  fillQH(
+    "The birds returned to the garden in ___ when the weather grew warmer.",
+    "The birds returned to the garden in spring when the weather grew warmer.",
+    "spring",
+    "“spring” = 春天。The birds returned to the garden in spring when the weather grew warmer.",
+  ),
+  chQH("选一个意思是“声明”的单词完成句子：He made a short _____.", ["stand", "stay", "statement", "still"], "statement", "“statement”的意思是“声明”。例句：He made a short statement."),
+  fillQH(
+    "The waiter served a bowl of tomato ___ with bread.",
+    "The waiter served a bowl of tomato soup with bread.",
+    "soup",
+    "“soup” = 汤。The waiter served a bowl of tomato soup with bread.",
+  ),
+  chQH("哪个单词的意思是“说（一种语言）”？", ["speak", "still", "spring", "sorry"], "speak", "“speak”的意思是“说（一种语言）”。例句：I speak a little French."),
+  fillQH(
+    "It is already midnight, but my brother is ___ awake and reading.",
+    "It is already midnight, but my brother is still awake and reading.",
+    "still",
+    "“still” = 还。It is already midnight, but my brother is still awake and reading.",
+  ),
+  chQH("“stay”是什么意思？", ["停留；待着", "说；发表；陈述（信息）；发音", "学习；研究", "汤"], "停留；待着", "“stay”的意思是“停留；待着”。例句：Please stay here with me."),
+];
+
+const CEFR_A1_L39_PRON_EASY: string[] = ["station", "stand", "student", "start", "stay", "star", "spelling"];
+const CEFR_A1_L39_PRON_MEDIUM: string[] = ["spring", "spend", "stand", "sorry", "spell", "star", "start", "special"];
+const CEFR_A1_L39_PRON_HARD: string[] = ["stand", "special", "sorry", "south", "street", "space", "speak", "spell", "strong", "student"];
+// 第 39 课发音三档合起来覆盖 17/25 词，漏 still、sport、sound、stop、statement、story、soup、study（系原站词表安排、不补编）；sound、study 未出现在本课任何一档中。
+
+const CEFR_A1_L40_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“subject”是什么意思？", ["成功（名词）", "糖", "科目；主题", "夏天"], "科目；主题", "“subject”的意思是“科目；主题”。例句：Maths is my favourite subject."),
+  matchQM(
+    [["supermarket", "超市"], ["sure", "确定的"], ["sweater", "毛衣"], ["swim", "游泳（动词）"]],
+    ["确定的", "毛衣", "游泳（动词）", "超市"],
+    "supermarket = 超市 · sure = 确定的 · sweater = 毛衣 · swim = 游泳（动词）",
+  ),
+  fillQM(
+    "The old ___ on the desk rang many times yesterday.",
+    "The old telephone on the desk rang many times yesterday.",
+    "telephone",
+    "“telephone” = 电话。The old telephone on the desk rang many times yesterday.",
+  ),
+  chQM("“television”是什么意思？", ["告诉；讲述", "电视", "风格", "科目；主题"], "电视", "“television”的意思是“电视”。例句：We watch television after dinner."),
+  chQM("哪个单词的意思是“茶”？", ["tea", "talk", "teach", "tell"], "tea", "“tea”的意思是“茶”。例句：I drink a cup of tea in the morning."),
+  matchQM(
+    [["sugar", "糖"], ["summer", "夏天"], ["sun", "太阳"], ["Sunday", "星期天"]],
+    ["太阳", "星期天", "夏天", "糖"],
+    "sugar = 糖 · summer = 夏天 · sun = 太阳 · Sunday = 星期天",
+  ),
+  // 站内答前释义提示在题面显示被截断（“xe …”），反馈给完整版“xe taxi”，按 WORDS 形式收录。
+  fillQM(
+    "We called a ___ to take us to the hotel when no buses were running.",
+    "We called a taxi to take us to the hotel when no buses were running.",
+    "taxi",
+    "“taxi” = 出租车。We called a taxi to take us to the hotel when no buses were running.",
+  ),
+  fillQM(
+    "We went to the beach because the day was warm and ___.",
+    "We went to the beach because the day was warm and sunny.",
+    "sunny",
+    "“sunny” = 晴朗的。We went to the beach because the day was warm and sunny.",
+  ),
+  chQM("哪个单词的意思是“队伍；团队”？", ["television", "teacher", "team", "tell"], "team", "“team”的意思是“队伍；团队”。例句：Our team won the game."),
+  matchQM(
+    [["summer", "夏天"], ["sun", "太阳"], ["Sunday", "星期天"], ["sunny", "晴朗的"]],
+    ["太阳", "星期天", "夏天", "晴朗的"],
+    "summer = 夏天 · sun = 太阳 · Sunday = 星期天 · sunny = 晴朗的",
+  ),
+  fillQM(
+    "The ___ rose in the east and filled the sky with bright light.",
+    "The sun rose in the east and filled the sky with bright light.",
+    "sun",
+    "“sun” = 太阳。The sun rose in the east and filled the sky with bright light.",
+  ),
+  chQM("哪个单词的意思是“桌子”？", ["table", "teacher", "team", "telephone"], "table", "“table”的意思是“桌子”。例句：Put the plates on the table."),
+  chQM("“take”是什么意思？", ["拿", "高的（人、树）", "出租车", "谈话"], "拿", "“take”的意思是“拿”。例句：Please take this bag."),
+  // swim 与 swimming 在越语里区分（bơi / việc bơi, môn bơi lội），中文都作“游泳”，选项加词性括号区分。
+  // 反馈顶行被截断（“take” = lấy, cầm; mang đi;），解释框为完整版，按完整版收录。
+  matchQM(
+    [["swim", "游泳（动词）"], ["swimming", "游泳（名词）"], ["table", "桌子"], ["take", "拿"]],
+    ["拿", "桌子", "游泳（名词）", "游泳（动词）"],
+    "swim = 游泳（动词） · swimming = 游泳（名词） · table = 桌子 · take = 拿",
+  ),
+  fillQM(
+    "We like to ___ about our day while eating dinner together.",
+    "We like to talk about our day while eating dinner together.",
+    "talk",
+    "“talk” = 谈话。We like to talk about our day while eating dinner together.",
+  ),
+  chQM("“success”是什么意思？", ["糖", "成功（名词）", "太阳", "夏天"], "成功（名词）", "“success”的意思是“成功（名词）”。例句：The show was a great success."),
+];
+
+const CEFR_A1_L40_PRACTICE_HARD: QuizQuestion[] = [
+  // 与中等第 1 题同题、选项顺序不同（原站题库重复出题，照原样保留）。
+  chQH("“subject”是什么意思？", ["糖", "科目；主题", "成功（名词）", "夏天"], "科目；主题", "“subject”的意思是“科目；主题”。例句：Maths is my favourite subject."),
+  fillQH(
+    "The ___ disappeared behind the clouds, making the afternoon cooler.",
+    "The sun disappeared behind the clouds, making the afternoon cooler.",
+    "sun",
+    "“sun” = 太阳。The sun disappeared behind the clouds, making the afternoon cooler.",
+  ),
+  chQH("选一个意思是“队伍；团队”的单词完成句子：Our _____ won the game.", ["telephone", "team", "teenager", "television"], "team", "“team”的意思是“队伍；团队”。例句：Our team won the game."),
+  fillQH(
+    "The concert was a huge ___ because every ticket was sold.",
+    "The concert was a huge success because every ticket was sold.",
+    "success",
+    "“success” = 成功（名词）。The concert was a huge success because every ticket was sold.",
+  ),
+  fillQH(
+    "I checked the answer twice, so I am ___ that it is correct.",
+    "I checked the answer twice, so I am sure that it is correct.",
+    "sure",
+    "“sure” = 确定的。I checked the answer twice, so I am sure that it is correct.",
+  ),
+  chQH("选一个意思是“拿”的单词完成句子：Please _____ this bag.", ["taxi", "take", "talk", "tall"], "take", "“take”的意思是“拿”。例句：Please take this bag."),
+  fillQH(
+    "She likes a simple clothing ___ with plain shirts and dark trousers.",
+    "She likes a simple clothing style with plain shirts and dark trousers.",
+    "style",
+    "“style” = 风格。She likes a simple clothing style with plain shirts and dark trousers.",
+  ),
+  chQH("哪个单词的意思是“游泳（名词）”？", ["swimming", "swim", "teacher", "talk"], "swimming", "“swimming”的意思是“游泳”。例句：Swimming is good for your health."),
+  fillQH(
+    "My brother is fifteen, so he is a ___ rather than a young child or an adult.",
+    "My brother is fifteen, so he is a teenager rather than a young child or an adult.",
+    "teenager",
+    "“teenager” = 青少年。My brother is fifteen, so he is a teenager rather than a young child or an adult.",
+  ),
+  chQH("“swim”是什么意思？", ["游泳（动词）", "桌子", "拿", "游泳（名词）"], "游泳（动词）", "“swim”的意思是“游泳”。例句：He learned to swim last summer."),
+];
+
+const CEFR_A1_L40_PRON_EASY: string[] = ["television", "take", "Sunday", "summer", "swim", "talk", "sweater"];
+const CEFR_A1_L40_PRON_MEDIUM: string[] = ["television", "swim", "take", "tall", "summer", "supermarket", "talk", "table"];
+const CEFR_A1_L40_PRON_HARD: string[] = ["swim", "Sunday", "sugar", "sun", "sunny", "sweater", "telephone", "teenager", "supermarket", "take"];
+// 第 40 课发音三档合起来覆盖 15/26 词，漏 subject、team、tell、success、tea、sure、swimming、teacher、teach、style、taxi（系原站词表安排、不补编）；tell、teacher、teach 未出现在本课任何一档中。
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -11115,12 +11349,19 @@ function applyExtractedCefrA1() {
   const l39 = CEFR_LESSONS.find((s) => s.id === "c-a1-39");
   if (l39) {
     l39.words = CEFR_A1_L39_WORDS.map(ewToWord);
-    l39.blurb = "CEFR A1 第 39 课（原站内容）：25 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l39.blurb = "CEFR A1 第 39 课（原站内容）：25 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l39.extracted = {
       practiceEasy: CEFR_A1_L39_PRACTICE,
+      practiceMedium: CEFR_A1_L39_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L39_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L39_PRON_EASY,
+      pronMedium: CEFR_A1_L39_PRON_MEDIUM,
+      pronHard: CEFR_A1_L39_PRON_HARD,
       dictationWords: ["stand", "still", "spelling", "special", "study", "statement", "sport", "story", "sorry", "stay"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -11128,12 +11369,19 @@ function applyExtractedCefrA1() {
   const l40 = CEFR_LESSONS.find((s) => s.id === "c-a1-40");
   if (l40) {
     l40.words = CEFR_A1_L40_WORDS.map(ewToWord);
-    l40.blurb = "CEFR A1 第 40 课（原站内容）：26 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l40.blurb = "CEFR A1 第 40 课（原站内容）：26 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l40.extracted = {
       practiceEasy: CEFR_A1_L40_PRACTICE,
+      practiceMedium: CEFR_A1_L40_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L40_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L40_PRON_EASY,
+      pronMedium: CEFR_A1_L40_PRON_MEDIUM,
+      pronHard: CEFR_A1_L40_PRON_HARD,
       dictationWords: ["table", "take", "television", "swim", "style", "talk", "teacher", "swimming", "supermarket", "sweater"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
