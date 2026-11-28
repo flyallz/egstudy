@@ -7318,6 +7318,229 @@ const CEFR_A1_L34_PRON_MEDIUM: string[] = ["popular", "possible", "practise", "p
 const CEFR_A1_L34_PRON_HARD: string[] = ["practice", "please", "potato", "present", "point", "place", "poor", "popular", "possible", "prefer"];
 // 第 34 课发音三档合起来覆盖 15/24 词，漏 plane、pool、police、plant、pound、plan、positive、post、prepare（系原站词表安排、不补编）；post 未出现在本课任何一档中。
 
+// CEFR A1 第 35、36 课：2026-11-28 原站逐题提取——中等 16 题、困难 10 题、发音三档。
+// 只收每课第一遍（两课中等 16/16、困难 10/10）。词集与本地文件完全一致（两课各 24 词；
+// 第 35 课全部 5 档共出现 23 词、缺 radio，第 36 课共出现 22 词、缺 rule 与 restaurant——这
+// 3 个词未出现在任何一道中级/高级题或任何一级发音列表中；两课均无站外词）。音标 0 处改动：两课
+// 发音三档全部 50 个词次的 IPA 均与本地 WORDS 一致（发音页截图上重音符号较淡，报告以页面文本
+// 为准，已与本地词库逐词核对无误）。本轮中等说明又回到四种题型声称（含 đúng/sai），与第 33–
+// 34 课的精确版不一致——说明文本在各轮之间本来就不稳定；抽题仍无判断题。中等弹窗统计仍是此前
+// 简单档成绩（100%/16/16/1 次完成），中级/高级通过后未变。发音：麦克风被拦截，词表逐词跳过查看
+// 所得；六档结果页均“CHƯA ĐẠT 80%”、+0 XP，达标数 6/7、7/8、8/10；本轮麦克风提示是旧措辞：
+// “Bạn đã chặn quyền micro cho trang này. Mở phần quyền của trình duyệt, cho phép micro rồi tải
+// lại trang.”（第 33–34 课是另一版措辞，措辞本身不稳定）。路线图星数滞后：四次练习通过后
+// 第 35、36 课练习仍显示 1/3 星、总星 3/10，以结果页为准，首轮照常入站，未重做。反馈例句与卡片
+// 例句不一致处（reading、quickly、quick、price、quarter、road、result、routine、sandwich、
+// right、salt）一律用卡片 ex1 写解释，见各题注释。重复题照原样保留：35 难 Q1 = 中 Q1（选项
+// 顺序不同）；36 难 Q10 = 中 Q9（同题，不同选项顺序）。
+const CEFR_A1_L35_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“product”是什么意思？", ["紫色的", "项目", "产品", "节目（英式：电视、活动）"], "产品", "“product”的意思是“产品”。例句：This product is very cheap."),
+  matchQM(
+    [["quarter", "四分之一；15 分钟"], ["question", "问题"], ["quick", "快的"], ["quickly", "快速地"]],
+    ["四分之一；15 分钟", "问题", "快的", "快速地"],
+    "quarter = 四分之一；15 分钟 · question = 问题 · quick = 快的 · quickly = 快速地",
+  ),
+  fillQM(
+    "I have a ____ with my computer: the screen is black and nothing works.",
+    "I have a problem with my computer: the screen is black and nothing works.",
+    "problem",
+    "“problem” = 问题。I have a problem with my computer: the screen is black and nothing works.",
+  ),
+  chQM("“reading”是什么意思？", ["真的", "阅读；阅读材料", "准备好的", "真实的"], "阅读；阅读材料", "“reading”的意思是“阅读；阅读材料”。例句：Reading is my favourite hobby."),
+  chQM("哪个单词的意思是“读”？", ["read", "ready", "reader", "reading"], "read", "“read”的意思是“读”。例句：I read a book every night."),
+  matchQM(
+    [["reason", "原因"], ["red", "红色的"], ["price", "价格"], ["probably", "大概"]],
+    ["价格", "红色的", "大概", "原因"],
+    "reason = 原因 · red = 红色的 · price = 价格 · probably = 大概",
+  ),
+  fillQM(
+    "The baby was sleeping, so everybody tried to remain ____.",
+    "The baby was sleeping, so everybody tried to remain quiet.",
+    "quiet",
+    "“quiet” = 安静的。The baby was sleeping, so everybody tried to remain quiet.",
+  ),
+  fillQM(
+    "I ____ enjoyed the concert; it was one of the best evenings of my life.",
+    "I really enjoyed the concert; it was one of the best evenings of my life.",
+    "really",
+    "“really” = 真的。I really enjoyed the concert; it was one of the best evenings of my life.",
+  ),
+  chQM("选一个意思是“大概”的单词完成句子：It will _____ rain today.", ["programme", "probably", "product", "problem"], "probably", "“probably”的意思是“大概”。例句：It will probably rain today."),
+  matchQM(
+    [["purple", "紫色的"], ["put", "放"], ["quarter", "四分之一；15 分钟"], ["question", "问题"]],
+    ["四分之一；15 分钟", "问题", "紫色的", "放"],
+    "purple = 紫色的 · put = 放 · quarter = 四分之一；15 分钟 · question = 问题",
+  ),
+  fillQM(
+    "The tomato was bright ____ when it was ready to eat.",
+    "The tomato was bright red when it was ready to eat.",
+    "red",
+    "“red” = 红色的。The tomato was bright red when it was ready to eat.",
+  ),
+  chQM("选一个意思是“节目（英式：电视、活动）”的单词完成句子：I watch this TV ______ every week.", ["programme", "put", "purple", "project"], "programme", "“programme”的意思是“节目（英式：电视、活动）”。例句：I watch this TV programme every week."),
+  chQM("“quickly”是什么意思？", ["相当", "安静的", "收音机", "快速地"], "快速地", "“quickly”的意思是“快速地”。例句：Please come here quickly."),
+  matchQM(
+    [["put", "放"], ["quarter", "四分之一；15 分钟"], ["question", "问题"], ["quick", "快的"]],
+    ["四分之一；15 分钟", "问题", "快的", "放"],
+    "put = 放 · quarter = 四分之一；15 分钟 · question = 问题 · quick = 快的",
+  ),
+  fillQM(
+    "The picnic was cancelled because heavy ____ continued all morning.",
+    "The picnic was cancelled because heavy rain continued all morning.",
+    "rain",
+    "“rain” = 雨（名词）。The picnic was cancelled because heavy rain continued all morning.",
+  ),
+  chQM("“quick”是什么意思？", ["相当", "快的", "安静的", "快速地"], "快的", "“quick”的意思是“快的”。例句：He is a quick runner."),
+];
+
+const CEFR_A1_L35_PRACTICE_HARD: QuizQuestion[] = [
+  // 与中等第 1 题同题、选项顺序不同（原站题库重复出题，照原样保留）。
+  chQH("“product”是什么意思？", ["紫色的", "产品", "节目（英式：电视、活动）", "项目"], "产品", "“product”的意思是“产品”。例句：This product is very cheap."),
+  fillQH(
+    "I have packed my bag and put on my coat, so I am ____ to leave.",
+    "I have packed my bag and put on my coat, so I am ready to leave.",
+    "ready",
+    "“ready” = 准备好的。I have packed my bag and put on my coat, so I am ready to leave.",
+  ),
+  chQH("选一个意思是“安静的”的单词完成句子：The library is very _____.", ["quiet", "rain", "radio", "quite"], "quiet", "“quiet”的意思是“安静的”。例句：The library is very quiet."),
+  fillQH(
+    "Heavy ____ fell from the clouds, and everyone opened their umbrellas.",
+    "Heavy rain fell from the clouds, and everyone opened their umbrellas.",
+    "rain",
+    "“rain” = 雨（名词）。Heavy rain fell from the clouds, and everyone opened their umbrellas.",
+  ),
+  fillQH(
+    "My favourite radio ____ includes interviews with interesting people.",
+    "My favourite radio programme includes interviews with interesting people.",
+    "programme",
+    "“programme” = 节目（英式：电视、活动）。My favourite radio programme includes interviews with interesting people.",
+  ),
+  chQH("选一个意思是“真实的”的单词完成句子：Is this a _____ diamond?", ["real", "red", "reason", "really"], "real", "“real”的意思是“真实的”。例句：Is this a real diamond?"),
+  fillQH(
+    "She is a keen ____ who finishes a new novel almost every week.",
+    "She is a keen reader who finishes a new novel almost every week.",
+    "reader",
+    "“reader” = 读者。She is a keen reader who finishes a new novel almost every week.",
+  ),
+  chQH("哪个单词的意思是“价格”？", ["probably", "price", "problem", "product"], "price", "“price”的意思是“价格”。例句：What is the price of this bag?"),
+  fillQH(
+    "She gave a ____ reply because she had very little time to think.",
+    "She gave a quick reply because she had very little time to think.",
+    "quick",
+    "“quick” = 快的。She gave a quick reply because she had very little time to think.",
+  ),
+  chQH("“quarter”是什么意思？", ["快的", "快速地", "问题", "四分之一；15 分钟"], "四分之一；15 分钟", "“quarter”的意思是“四分之一；15 分钟”。例句：It is a quarter past six."),
+];
+
+const CEFR_A1_L35_PRON_EASY: string[] = ["real", "project", "red", "price", "quickly", "reader", "problem"];
+const CEFR_A1_L35_PRON_MEDIUM: string[] = ["purple", "quick", "reading", "red", "question", "quiet", "really", "problem"];
+const CEFR_A1_L35_PRON_HARD: string[] = ["ready", "product", "question", "quickly", "quiet", "quite", "rain", "really", "quick", "programme"];
+// 第 35 课发音三档合起来覆盖 18/24 词，漏 radio、read、reason、probably、put、quarter（系原站词表安排、不补编）。
+
+const CEFR_A1_L36_PRACTICE_MEDIUM: QuizQuestion[] = [
+  chQM("“room”是什么意思？", ["规则", "跑", "房间", "日常习惯"], "房间", "“room”的意思是“房间”。例句：My room is small."),
+  matchQM(
+    [["return", "回来；归还"], ["rice", "米饭；大米；稻谷"], ["rich", "富有的"], ["ride", "骑；乘"]],
+    ["米饭；大米；稻谷", "富有的", "回来；归还", "骑；乘"],
+    "return = 回来；归还 · rice = 米饭；大米；稻谷 · rich = 富有的 · ride = 骑；乘",
+  ),
+  fillQM(
+    "He likes to ____ around the park every morning before work.",
+    "He likes to run around the park every morning before work.",
+    "run",
+    "“run” = 跑。He likes to run around the park every morning before work.",
+  ),
+  chQM("“road”是什么意思？", ["规则", "房间", "路", "日常习惯"], "路", "“road”的意思是“路”。例句：Cross the road carefully."),
+  chQM("哪个单词的意思是“结果”？", ["rich", "return", "result", "rice"], "result", "“result”的意思是“结果”。例句：I am happy with my test result."),
+  matchQM(
+    [["sad", "难过的"], ["salad", "沙拉"], ["salt", "盐"], ["same", "相同的"]],
+    ["沙拉", "难过的", "相同的", "盐"],
+    "sad = 难过的 · salad = 沙拉 · salt = 盐 · same = 相同的",
+  ),
+  fillQM(
+    "Our teacher asked which day comes just before Sunday, and we said ____.",
+    "Our teacher asked which day comes just before Sunday, and we said Saturday.",
+    "Saturday",
+    "“Saturday” = 星期六。Our teacher asked which day comes just before Sunday, and we said Saturday.",
+  ),
+  fillQM(
+    "The answer is ____, because two plus three really does equal five.",
+    "The answer is right, because two plus three really does equal five.",
+    "right",
+    "“right” = 对的。The answer is right, because two plus three really does equal five.",
+  ),
+  chQM("选一个意思是“盐”的单词完成句子：Please pass the _____.", ["Saturday", "same", "sandwich", "salt"], "salt", "“salt”的意思是“盐”。例句：Please pass the salt."),
+  matchQM(
+    [["say", "说"], ["relax", "放松"], ["remember", "记得"], ["repeat", "重复"]],
+    ["说", "重复", "记得", "放松"],
+    "say = 说 · relax = 放松 · remember = 记得 · repeat = 重复",
+  ),
+  fillQM(
+    "Please ____ to lock the door when you leave the house.",
+    "Please remember to lock the door when you leave the house.",
+    "remember",
+    "“remember” = 记得。Please remember to lock the door when you leave the house.",
+  ),
+  chQM("选一个意思是“报告”的单词完成句子：I wrote a _____ for school.", ["result", "return", "report", "restaurant"], "report", "“report”的意思是“报告”。例句：I wrote a report for school."),
+  chQM("“routine”是什么意思？", ["规则", "难过的", "日常习惯", "跑"], "日常习惯", "“routine”的意思是“日常习惯”。例句：I follow the same routine every day."),
+  matchQM(
+    [["relax", "放松"], ["remember", "记得"], ["repeat", "重复"], ["report", "报告"]],
+    ["重复", "记得", "放松", "报告"],
+    "relax = 放松 · remember = 记得 · repeat = 重复 · report = 报告",
+  ),
+  fillQM(
+    "The children were asked to ____ the new word aloud three times.",
+    "The children were asked to repeat the new word aloud three times.",
+    "repeat",
+    "“repeat” = 重复。The children were asked to repeat the new word aloud three times.",
+  ),
+  chQM("“rice”是什么意思？", ["米饭；大米；稻谷", "对的；右边的", "富有的", "骑；乘"], "米饭；大米；稻谷", "“rice”的意思是“米饭；大米；稻谷”。例句：I eat rice every day."),
+];
+
+const CEFR_A1_L36_PRACTICE_HARD: QuizQuestion[] = [
+  chQH("“sandwich”是什么意思？", ["说", "星期六", "三明治", "放松"], "三明治", "“sandwich”的意思是“三明治”。例句：I have a cheese sandwich."),
+  fillQH(
+    "My bedroom is a small ____, with a bed, a desk and one window.",
+    "My bedroom is a small room, with a bed, a desk and one window.",
+    "room",
+    "“room” = 房间。My bedroom is a small room, with a bed, a desk and one window.",
+  ),
+  chQH("选一个意思是“沙拉”的单词完成句子：I eat a green _____ for lunch.", ["salt", "salad", "same", "sandwich"], "salad", "“salad”的意思是“沙拉”。例句：I eat a green salad for lunch."),
+  fillQH(
+    "We cooked white ____ in boiling water and served it with vegetables.",
+    "We cooked white rice in boiling water and served it with vegetables.",
+    "rice",
+    "“rice” = 米饭。We cooked white rice in boiling water and served it with vegetables.",
+  ),
+  fillQH(
+    "If today is Sunday, yesterday was ____.",
+    "If today is Sunday, yesterday was Saturday.",
+    "Saturday",
+    "“Saturday” = 星期六。If today is Sunday, yesterday was Saturday.",
+  ),
+  chQH("选一个意思是“跑”的单词完成句子：I ____ in the park every morning.", ["sad", "salt", "run", "salad"], "run", "“run”的意思是“跑”。例句：I run in the park every morning."),
+  fillQH(
+    "Workers closed the ____ after a large tree fell across it.",
+    "Workers closed the road after a large tree fell across it.",
+    "road",
+    "“road” = 路。Workers closed the road after a large tree fell across it.",
+  ),
+  chQH("哪个单词的意思是“对的；右边的”？", ["river", "road", "room", "right"], "right", "“right”的意思是“对的；右边的”。例句：You are right."),
+  fillQH(
+    "He wants to ____ a horse across the open field one day.",
+    "He wants to ride a horse across the open field one day.",
+    "ride",
+    "“ride” = 骑。He wants to ride a horse across the open field one day.",
+  ),
+  // 正确选项的无障碍名称被截断（未含字母 C），屏幕可见选项为 C 盐，无冲突，按文字收录。
+  chQH("“salt”是什么意思？", ["三明治", "星期六", "盐", "相同的"], "盐", "“salt”的意思是“盐”。例句：Please pass the salt."),
+];
+
+const CEFR_A1_L36_PRON_EASY: string[] = ["sad", "same", "road", "return", "rice", "salt", "right"];
+const CEFR_A1_L36_PRON_MEDIUM: string[] = ["right", "room", "Saturday", "report", "same", "relax", "rich", "return"];
+const CEFR_A1_L36_PRON_HARD: string[] = ["road", "river", "relax", "sad", "ride", "Saturday", "sandwich", "say", "routine", "report"];
+// 第 36 课发音三档合起来覆盖 17/24 词，漏 run、rule、salad、result、restaurant、repeat、remember（系原站词表安排、不补编）。
+
 const CEFR_A1_L3_WORDS: EW[] = [
   ["anything", "/ˈeniθɪŋ/", "代词", "任何东西；任何事", "代词，常用于疑问句和否定句", "Do you want anything to eat?", "I can't hear anything."],
   ["answer", "/ˈɑːnsə/", "名词", "回答；答案", "名词，也用作动词：answer a question", "I don't know the answer.", "She gave the right answer."],
@@ -10592,12 +10815,19 @@ function applyExtractedCefrA1() {
   const l35 = CEFR_LESSONS.find((s) => s.id === "c-a1-35");
   if (l35) {
     l35.words = CEFR_A1_L35_WORDS.map(ewToWord);
-    l35.blurb = "CEFR A1 第 35 课（原站内容）：24 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l35.blurb = "CEFR A1 第 35 课（原站内容）：24 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l35.extracted = {
       practiceEasy: CEFR_A1_L35_PRACTICE,
+      practiceMedium: CEFR_A1_L35_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L35_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L35_PRON_EASY,
+      pronMedium: CEFR_A1_L35_PRON_MEDIUM,
+      pronHard: CEFR_A1_L35_PRON_HARD,
       dictationWords: ["red", "programme", "really", "put", "quarter", "product", "real", "problem", "quite", "reader"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
@@ -10605,12 +10835,19 @@ function applyExtractedCefrA1() {
   const l36 = CEFR_LESSONS.find((s) => s.id === "c-a1-36");
   if (l36) {
     l36.words = CEFR_A1_L36_WORDS.map(ewToWord);
-    l36.blurb = "CEFR A1 第 36 课（原站内容）：24 个词。先学完词卡，再做练习（简单档），做完练习解锁听写；中等、困难档与发音待补。";
+    l36.blurb = "CEFR A1 第 36 课（原站内容）：24 个词。词卡 +35 XP；练习分简单 / 中等 / 困难三档（简单 +50 XP、中等 +65 XP、困难 +80 XP，困难须满分），做完简单档解锁听写（+50 XP）；发音分简单 / 中等 / 困难三档（每词达标 ≥70% / ≥80% / ≥85%），每档 1 星，XP 原站未显示、不计分。";
     l36.extracted = {
       practiceEasy: CEFR_A1_L36_PRACTICE,
+      practiceMedium: CEFR_A1_L36_PRACTICE_MEDIUM,
+      practiceHard: CEFR_A1_L36_PRACTICE_HARD,
+      pronEasy: CEFR_A1_L36_PRON_EASY,
+      pronMedium: CEFR_A1_L36_PRON_MEDIUM,
+      pronHard: CEFR_A1_L36_PRON_HARD,
       dictationWords: ["sandwich", "rule", "rice", "run", "sad", "Saturday", "salt", "rich", "report", "relax"],
       cardsXp: 35,
       practiceXp: 50,
+      mediumXp: 65,
+      hardXp: 80,
       dictationXp: 50,
       totalStars: 10,
     };
