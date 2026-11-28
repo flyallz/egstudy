@@ -244,6 +244,23 @@ const EXPECTED_IPA = {
   town: '/taʊn/', Thursday: '/ˈθɜːzdeɪ/',
   ticket: '/ˈtɪkɪt/', Tuesday: '/ˈtjuːzdeɪ/',
   today: '/təˈdeɪ/', to: '/tuː/', trip: '/trɪp/',
+  upstairs: '/ˌʌpˈsteəz/', useful: '/ˈjuːsfl/',
+  use: '/juːz/', up: '/ʌp/',
+  understand: '/ˌʌndəˈstænd/', umbrella: '/ʌmˈbrelə/',
+  vacation: '/veɪˈkeɪʃn/', visit: '/ˈvɪzɪt/',
+  under: '/ˈʌndə/', uncle: '/ˈʌŋkl/',
+  two: '/tuː/', very: '/ˈveri/',
+  turn: '/tɜːn/', waiter: '/ˈweɪtə/',
+  vegetable: '/ˈvedʒtəbl/', us: '/ʌs/',
+  watch: '/wɒtʃ/', water: '/ˈwɔːtə/',
+  website: '/ˈwebsaɪt/', wear: '/weə/',
+  wall: '/wɔːl/', where: '/weə/',
+  west: '/west/', when: '/wen/',
+  wife: '/waɪf/', we: '/wiː/',
+  which: '/wɪtʃ/', wash: '/wɒʃ/',
+  welcome: '/ˈwelkəm/', weekend: '/ˌwiːkˈend/',
+  walk: '/wɔːk/', Wednesday: '/ˈwenzdeɪ/',
+  well: '/wel/', wake: '/weɪk/', week: '/wiːk/',
 };
 
 const VIETNAMESE = /[àáảãạăắằẳẵặâấầẩẫậèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵđĐ]/;
@@ -289,7 +306,7 @@ function checkQuestions(label, questions, lessonWords, expectedDifficulty) {
 async function main() {
   const { CEFR_LESSONS } = await loadCatalog();
   let failures = 0;
-  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26', 'c-a1-27', 'c-a1-28', 'c-a1-29', 'c-a1-30', 'c-a1-31', 'c-a1-32', 'c-a1-33', 'c-a1-34', 'c-a1-35', 'c-a1-36', 'c-a1-37', 'c-a1-38', 'c-a1-39', 'c-a1-40', 'c-a1-41', 'c-a1-42']) {
+  for (const id of ['c-a1-1', 'c-a1-2', 'c-a1-3', 'c-a1-4', 'c-a1-5', 'c-a1-6', 'c-a1-7', 'c-a1-8', 'c-a1-9', 'c-a1-10', 'c-a1-11', 'c-a1-12', 'c-a1-13', 'c-a1-14', 'c-a1-15', 'c-a1-16', 'c-a1-17', 'c-a1-18', 'c-a1-19', 'c-a1-20', 'c-a1-21', 'c-a1-22', 'c-a1-23', 'c-a1-24', 'c-a1-25', 'c-a1-26', 'c-a1-27', 'c-a1-28', 'c-a1-29', 'c-a1-30', 'c-a1-31', 'c-a1-32', 'c-a1-33', 'c-a1-34', 'c-a1-35', 'c-a1-36', 'c-a1-37', 'c-a1-38', 'c-a1-39', 'c-a1-40', 'c-a1-41', 'c-a1-42', 'c-a1-43', 'c-a1-44']) {
     const lesson = CEFR_LESSONS.find((s) => s.id === id);
     const ex = lesson.extracted;
     const lessonWords = new Set(lesson.words.map((w) => w.word.toLowerCase()));
